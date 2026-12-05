@@ -1,0 +1,36 @@
+{
+  "artifact": "rl/checkpoints/jetbot_ppo_best_policy.pt",
+  "sha256": "92ec05d0085a52a8e02985c39f9dc66149194f2382c9d91b544641534a18eb47",
+  "checkpoint_role": "Isaac PPO best_policy selected at 2816 of 4096 online PhysX transitions",
+  "initialization": "A83_e1",
+  "training_seed": 71,
+  "training_environment": "Isaac Sim 4.5 PR8 warehouse, PhysX pose, ideal 1440-ray scan, no ROS/AMCL",
+  "observation": {
+    "dimensions": 148,
+    "layout": ["72 sector min ranges / 5m", "72 sector coverage flags", "body-frame route lookahead x/y / 0.7m", "measured body linear/angular velocity / CASE limits"],
+    "sector_count": 72,
+    "range_scale_m": 5.0,
+    "route_lookahead_m": 0.7,
+    "training_coverage": "all sectors known; incomplete scans are out of distribution and deployment node publishes zero"
+  },
+  "action": {
+    "network": "tanh Gaussian mean, deterministic deployment",
+    "dimension": 2,
+    "mapping": "R040 physical_action with wheel-speed coupling",
+    "units": "linear m/s and angular rad/s in TwistStamped"
+  },
+  "expected_limits": {
+    "max_linear_m_s": 0.8,
+    "max_angular_rad_s": 0.6,
+    "wheel_radius_m": 0.1005,
+    "wheel_base_m": 0.2802,
+    "max_wheel_rad_s": 12.560000333031704,
+    "footprint_radius_m": 0.34,
+    "scan_clearance_m": 0.4
+  },
+  "evaluation": {
+    "new_layout_screen": "best_policy 5/6 goals; 1 protective clearance stop; 0 PhysX obstacle contact reports",
+    "A83_e1_paired_screen": "5/6 goals; same adjacent-lane reverse single-box case stopped; 0 PhysX obstacle contact reports",
+    "limitations": ["small six-layout screen", "same fixed-map PR8 task family", "no ROS localization/controller end-to-end acceptance"]
+  }
+}
