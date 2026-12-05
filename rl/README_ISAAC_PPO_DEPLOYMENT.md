@@ -17,23 +17,40 @@ The project standard for the current warehouse integration is the frozen **3x Je
 
 There is a small wheel-radius number difference between the training adapter and the current frozen 3x CASE: PPO used 0.1005 m to convert normalized actions; the measured current 3x CASE uses 0.1008658983 m. Both use 0.2802 m wheelbase, 0.8 m/s, 0.6 rad/s and the same 0.34/0.40 m footprint/protection values. The deployment node preserves the training action conversion; the downstream velocity gate applies the exact active CASE wheel coupling and limits. CASE validation accepts the current 3x measurement and rejects the legacy 1x geometry. This small adapter difference still needs the live gate check described below.
 
-The model was not trained on FAST-LIVO/AMCL localization or physical Hesai scan/dropout distribution. The node publishes explicit physical zero while waiting for fresh data, TF, or complete scans. Unknown sectors are never filled as free space; incomplete scans cause a zero proposal because they are outside the checkpoint's scan training distribution.
+The model was not trained on FAST-LIVO/AMCL localization or physical Hesai scan/dropout distribution. The node publishes explicit physical zero while waiting for fresh data, TF, or complete scans. Unknown sectors are never filled as free space; incomplete scans cause a zero proposal because they are outside the checkpoint's scan training distribution. This matters for the current repository pipeline: `sensor_bridge.py` initializes all 1440 scan bins to NaN and only fills bins with height-filtered point returns. Therefore a live scan is likely to contain unknown sectors, and this deployment may safely remain at zero instead of driving. Before treating the policy as usable with the current ROS sensor stack, measure scan coverage in the target CASE. If any of the 72 PPO sectors is unknown, do not weaken the zero-output rule or synthesize free-space readings; adapt/retrain against the actual scan distribution, then re-evaluate.
 
-Use the actual generated simulation `CASE.json` with `simulation_only=true`, `command_mux=true`, and `control_source="ppo"`, under the current `jetbot_3x_nav_v2_r040_20261101` profile. Do not use the checkpoint with the legacy 1x case or on a physical robot.
+Use the actual generated simulation `CASE.json` with `simulation_only=true`, `navigation.extensions.command_mux=true`, and `navigation.extensions.control_source="ppo"`, under the current `jetbot_3x_nav_v2_r040_20261101` profile. The existing Nav2 planner remains enabled to produce `/plan`; the mux selects PPO proposals for motion. Do not use the checkpoint with the legacy 1x case or on a physical robot.
 
 ## Run in an isolated Isaac ROS case
 
-First create a fresh simulation case with the team's existing `manage_jetbot.sh`, choosing the PPO mux source and this interface configuration. Confirm the case is IDLE and its `ROS_DOMAIN_ID` is dedicated. In a terminal using the same ROS/Isaac Python environment (which must import `rclpy`, `torch`, `numpy`, `tf2_ros`, and the declared message packages), run:
+Create a fresh case from one of the current 3x v2 navigation configs. For example, on the team's Isaac host, derive a PPO-source copy of the accepted BA route config and start it in Nav2 mode (Nav2 is needed for the global plan even though its velocity proposals are unselected):
+
+```bash
+cd /home/admin/jetbot-warehouse
+python3 - <<'PY'
+import json
+from pathlib import Path
+source = Path("/path/to/isaacsim-jetbot-nav/isaac_sim/jetbot_fastlivo/warehouse_soft040_BA_20261101.json")
+target = Path("/tmp/warehouse_soft040_ppo.json")
+config = json.loads(source.read_text())
+config.setdefault("extensions", {})["command_mux"] = True
+config["extensions"]["control_source"] = "ppo"
+target.write_text(json.dumps(config, indent=2) + "\n")
+print(target)
+PY
+isaac_sim/jetbot_fastlivo/manage_jetbot.sh start ppo_ba_01 600 nav2 stationary /tmp/warehouse_soft040_ppo.json
+```
+
+Use the actual generated case path printed by `manage_jetbot.sh` and confirm `CASE.json` has `simulation_only: true`, `robot_variant.scale: 3.0`, current 3x motion limits, `navigation.extensions.command_mux: true`, and `navigation.extensions.control_source: "ppo"`. The managed launcher isolates ROS with `ROS_DOMAIN_ID=51`; keep that value for this case and do not run another case on the same domain. Confirm the case is idle before starting the policy. In a terminal using the same ROS/Isaac Python environment (which must import `rclpy`, `torch`, `numpy`, `tf2_ros`, and the declared message packages), run:
 
 ```bash
 source /path/to/the/team/ROS-setup.sh
 export ROS_DOMAIN_ID=<the value in CASE.json>
-PPO_CASE=/path/to/the/active/case/CASE.json \
-PPO_CHECKPOINT="$PWD/rl/checkpoints/jetbot_ppo_best_policy.pt" \
-PPO_PYTHON=python3 bash rl/run_ppo_policy.sh
+PPO_CASE=/home/admin/jetbot-warehouse/artifacts/ppo_ba_01/CASE.json \
+PPO_PYTHON=python3 bash /path/to/isaacsim-jetbot-nav/rl/run_ppo_policy.sh
 ```
 
-The node requires `/jetbot/scan`, `/jetbot/odom`, `/plan`, `/clock` and the timestamped transform from the path frame to `chassis`. It emits `TwistStamped` with `frame_id=chassis`, simulation-clock stamps, and physical m/s / rad/s values at 5 Hz. Stop it with Ctrl-C; shutdown publishes a zero proposal. The existing mux/gate remains responsible for final safety limits and actuator output.
+The script defaults to the checkpoint committed beside it; set `PPO_CHECKPOINT` only when deliberately selecting another file. The node requires `/jetbot/scan`, `/jetbot/odom`, `/plan`, `/clock` and the timestamped transform from the path frame to `chassis`. It emits `TwistStamped` with `frame_id=chassis`, simulation-clock stamps, and physical m/s / rad/s values at 5 Hz. Stop the policy with Ctrl-C before stopping the managed case; shutdown publishes a zero proposal. The existing mux/gate remains responsible for final safety limits and actuator output.
 
 Start the policy in a new disarmed/idle case. Verify mux ownership, proposal freshness, velocity-gate output and normal case shutdown before claiming integrated navigation. A clean node startup or nonzero proposal alone is not navigation acceptance.
 
