@@ -141,8 +141,10 @@ class JetBotPpoPolicy(Node):
                 self.scan_msg.range_min, self.scan_msg.range_max)
             # The training observations used complete ideal scans. Missing/invalid sectors
             # are out of distribution, so do not reinterpret them as free space.
-            if not np_all_one(coverage):
-                raise ValueError("scan has unknown sectors; checkpoint was trained on complete scans")
+            known_sectors = sum(float(value) >= 1.0-1e-6 for value in coverage)
+            if known_sectors != 72:
+                raise ValueError(
+                    f"scan has {known_sectors}/72 known sectors; checkpoint was trained on complete scans")
             velocity = (self.odom_msg.twist.twist.linear.x, self.odom_msg.twist.twist.angular.z)
             obs = observation(normalized, coverage, target, velocity)
             # Match the training adapter's action conversion. The real CASE-specific
@@ -163,10 +165,6 @@ class JetBotPpoPolicy(Node):
 
     def stop(self):
         self._zero("node shutdown")
-
-
-def np_all_one(values) -> bool:
-    return len(values) == 72 and all(float(v) >= 1.0-1e-6 for v in values)
 
 
 def main(args=None):
