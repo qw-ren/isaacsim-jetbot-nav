@@ -8,7 +8,8 @@ import numpy as np
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from ppo_policy_core import (EXPECTED_CHECKPOINT_SHA256, load_policy, normalized_action,
-    observation, path_target_in_chassis, physical_action, scan_to_sectors)
+    CURRENT_PROJECT_3X_LIMITS, EXPECTED_LIMITS, observation, path_target_in_chassis,
+    physical_action, scan_to_sectors, validate_case_limits)
 
 
 class PolicyCoreTests(unittest.TestCase):
@@ -46,6 +47,15 @@ class PolicyCoreTests(unittest.TestCase):
         linear, angular = physical_action((-1., 0.))
         self.assertEqual(linear, 0.)
         self.assertEqual(angular, 0.)
+
+    def test_current_3x_case_is_accepted_and_legacy_1x_is_rejected(self):
+        validate_case_limits(CURRENT_PROJECT_3X_LIMITS)
+        legacy_1x = dict(CURRENT_PROJECT_3X_LIMITS, max_linear_m_s=.37,
+                         wheel_radius_m=.03, wheel_base_m=.1125)
+        with self.assertRaises(ValueError):
+            validate_case_limits(legacy_1x)
+        self.assertAlmostEqual(EXPECTED_LIMITS['wheel_radius_m'], .1005)
+        self.assertNotEqual(EXPECTED_LIMITS['wheel_radius_m'], CURRENT_PROJECT_3X_LIMITS['wheel_radius_m'])
 
 
 if __name__ == '__main__':

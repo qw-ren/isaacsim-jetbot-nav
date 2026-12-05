@@ -15,6 +15,7 @@ DISTANCE_SCALE_M = 5.0
 LOOKAHEAD_M = 0.7
 TARGET_SCALE_M = 0.7
 EXPECTED_LIMITS = {
+    # Exact inverse-action geometry used by the PR8 PPO training adapter.
     "max_linear_m_s": 0.8,
     "max_angular_rad_s": 0.6,
     "wheel_radius_m": 0.1005,
@@ -22,6 +23,11 @@ EXPECTED_LIMITS = {
     "max_wheel_rad_s": 12.560000333031704,
     "footprint_radius_m": 0.34,
     "scan_clearance_m": 0.4,
+}
+CURRENT_PROJECT_3X_LIMITS = {
+    **EXPECTED_LIMITS,
+    # Current frozen v2 3x CASE reports the measured official-asset wheel radius.
+    "wheel_radius_m": 0.10086589826198145,
 }
 EXPECTED_MAP_SHA256 = "d42be37e98acac1017e473188ad1f69bd8f202818d985ed9976450a9e8aed4d0"
 EXPECTED_CHECKPOINT_SHA256 = "92ec05d0085a52a8e02985c39f9dc66149194f2382c9d91b544641534a18eb47"
@@ -65,13 +71,13 @@ def load_policy(path: str | Path, *, verify_hash: bool = True) -> tuple[ActorCri
 
 
 def validate_case_limits(limits: dict, tolerance: float = 1e-6) -> None:
-    """Reject robot/CASE geometry that differs from this checkpoint's training action scale."""
-    for name, expected in EXPECTED_LIMITS.items():
+    """Accept the current 3x profile and reject legacy 1x / other robot CASE files."""
+    for name, expected in CURRENT_PROJECT_3X_LIMITS.items():
         actual = limits.get(name)
         if isinstance(actual, bool) or not isinstance(actual, (int, float)) or not math.isfinite(actual):
             raise ValueError(f"CASE motion limit missing/invalid: {name}")
         if abs(float(actual) - expected) > tolerance:
-            raise ValueError(f"CASE {name}={actual} differs from checkpoint training value {expected}")
+            raise ValueError(f"CASE {name}={actual} differs from current project 3x value {expected}")
 
 
 def scan_to_sectors(ranges, angle_min: float, angle_increment: float,

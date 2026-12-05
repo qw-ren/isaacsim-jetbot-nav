@@ -4,7 +4,8 @@
   "checkpoint_role": "Isaac PPO best_policy selected at 2816 of 4096 online PhysX transitions",
   "initialization": "A83_e1",
   "training_seed": 71,
-  "training_environment": "Isaac Sim 4.5 PR8 warehouse, PhysX pose, ideal 1440-ray scan, no ROS/AMCL",
+  "robot_scale": 3.0,
+  "training_environment": "Isaac Sim 4.5 PR8 warehouse with the project 3x-scale JetBot asset, PhysX pose, ideal 1440-ray scan, no ROS/AMCL",
   "observation": {
     "dimensions": 148,
     "layout": ["72 sector min ranges / 5m", "72 sector coverage flags", "body-frame route lookahead x/y / 0.7m", "measured body linear/angular velocity / CASE limits"],
@@ -19,10 +20,19 @@
     "mapping": "R040 physical_action with wheel-speed coupling",
     "units": "linear m/s and angular rad/s in TwistStamped"
   },
-  "expected_limits": {
+  "training_action_limits": {
     "max_linear_m_s": 0.8,
     "max_angular_rad_s": 0.6,
     "wheel_radius_m": 0.1005,
+    "wheel_base_m": 0.2802,
+    "max_wheel_rad_s": 12.560000333031704,
+    "footprint_radius_m": 0.34,
+    "scan_clearance_m": 0.4
+  },
+  "current_project_3x_case_limits": {
+    "max_linear_m_s": 0.8,
+    "max_angular_rad_s": 0.6,
+    "wheel_radius_m": 0.10086589826198145,
     "wheel_base_m": 0.2802,
     "max_wheel_rad_s": 12.560000333031704,
     "footprint_radius_m": 0.34,

@@ -145,10 +145,12 @@ class JetBotPpoPolicy(Node):
                 raise ValueError("scan has unknown sectors; checkpoint was trained on complete scans")
             velocity = (self.odom_msg.twist.twist.linear.x, self.odom_msg.twist.twist.angular.z)
             obs = observation(normalized, coverage, target, velocity)
-            goal_action = goal_approach_action(obs, goal, remaining, self.limits,
+            # Match the training adapter's action conversion. The real CASE-specific
+            # wheel coupling and limits are still enforced by the downstream velocity gate.
+            goal_action = goal_approach_action(obs, goal, remaining, EXPECTED_LIMITS,
                                                float(self.payload.get("goal_tolerance_m", .05)))
             action = goal_action if goal_action is not None else normalized_action(self.model, obs)
-            linear, angular = physical_action(action, self.limits)
+            linear, angular = physical_action(action, EXPECTED_LIMITS)
             msg = TwistStamped()
             msg.header.stamp = self.get_clock().now().to_msg()
             msg.header.frame_id = "chassis"
