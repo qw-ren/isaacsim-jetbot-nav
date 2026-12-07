@@ -11,7 +11,7 @@ for path in (a.vision_root,a.vision_python,a.weights,a.language_model/'grounding
 if a.output.exists():raise FileExistsError(a.output)
 c=json.loads(a.base.read_text());s=c['semantic'];s.update(mode='vision',object_geometry='measured_point',
  fixtures=[],registered_prims=[],registered_groups=[],object_ttl_s=45.,
- vision_upstream_commit='a3bbe944a99b72e5b93e1ef6024125af4e586b73',
+ vision_upstream_commit='9e0b3bb24776c8f55a27a6417b4bc6c126064024',
  visual_map_policy=dict(min_confidence=.65,association_m=.45,min_hits=3,memory_sim_s=45.,memory_wall_s=90.,active_s=5.),
  vision_python=str(a.vision_python),vision_dependency_dir=str(a.vision_deps),vision_pythonpath=[str(a.vision_root/'perception'),str(a.vision_root/'ros2_ws/src/atongmu_perception_ros')],
  vision_ros_params=str(a.output/'VISION_ROS.yaml'))

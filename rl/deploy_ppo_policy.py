@@ -18,7 +18,7 @@ from rosgraph_msgs.msg import Clock
 from sensor_msgs.msg import LaserScan
 from tf2_ros import Buffer, TransformListener
 
-from ppo_policy_core import (EXPECTED_LIMITS, EXPECTED_MAP_SHA256, EXPECTED_CHECKPOINT_SHA256,
+from deployment.ppo_policy_core import (EXPECTED_LIMITS, EXPECTED_MAP_SHA256, EXPECTED_CHECKPOINT_SHA256,
     goal_approach_action, load_policy, normalized_action, observation, path_target_in_chassis, point_in_chassis,
     physical_action, scan_to_sectors, validate_case_limits)
 

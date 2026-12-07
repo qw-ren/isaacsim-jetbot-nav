@@ -7,6 +7,15 @@ r=dict(modules={},errors=[],weights=str(a.weights),inference_performed=False)
 for name in ('rclpy','cv_bridge','message_filters','tf2_ros','torch','torchvision','cv2','scipy','ultralytics','atongmu_perception'):
  try:m=importlib.import_module(name);r['modules'][name]=getattr(m,'__version__','import_ok')
  except Exception as e:r['errors'].append(name+': '+repr(e))
+if 'cv_bridge' in r['modules'] and 'cv2' in r['modules']:
+ try:
+  import numpy as np
+  from cv_bridge import CvBridge
+  bridge=CvBridge();sample=np.zeros((2,3,3),dtype=np.uint8)
+  decoded=bridge.imgmsg_to_cv2(bridge.cv2_to_imgmsg(sample,encoding='bgr8'),desired_encoding='bgr8')
+  if not np.array_equal(sample,decoded):raise ValueError('Image conversion roundtrip differs')
+  r['image_conversion_roundtrip']=True
+ except Exception as e:r['errors'].append('cv_bridge image conversion: '+repr(e))
 if 'ultralytics'in r['modules']:
  try:
   from ultralytics import YOLO

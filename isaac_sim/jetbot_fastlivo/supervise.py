@@ -58,6 +58,10 @@ try:
      if vision_dependencies:
       assert Path(vision_dependencies).is_absolute() and Path(vision_dependencies).is_dir()
       vision_environment['PYTHONPATH']=vision_environment['PYTHONPATH']+':'+vision_dependencies
+     # cv_bridge converts images lazily; reuse existing ROS OpenCV libraries.
+     vision_libraries=semantic.get('vision_library_dirs',[])
+     assert all(Path(v).is_absolute() and Path(v).is_dir() for v in vision_libraries)
+     vision_environment['LD_LIBRARY_PATH']=':'.join([*vision_libraries,str(root/'fastlivo_trial_20261022/lib'),str(root/'fastlio_eval_20261019/lib'),vision_environment.get('LD_LIBRARY_PATH','')])
      vision_environment['YOLO_CONFIG_DIR']=str(a.case/'vision_config');vision_environment['OMP_NUM_THREADS']='4'
      extension_children.append(spawn([vision_python,'-m','atongmu_perception_ros.perception_node','--ros-args','--params-file',semantic['vision_ros_params']],'vision_detector.log',vision_environment))
     else:
