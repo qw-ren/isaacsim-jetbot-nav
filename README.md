@@ -2,7 +2,7 @@
 
 2026-11-26 集成分支已合并当前导航代码、[PR #8 随机场景](https://github.com/qw-ren/isaacsim-jetbot-nav/pull/8)和[PR #9 视觉模块](https://github.com/qw-ren/isaacsim-jetbot-nav/pull/9)。[集成说明与启动边界](docs/JETBOT_TEAM_INTEGRATION_20261126.md)汇总目录、接口及验证结果；本次是源码合并，尚未验收随机场景与视觉语义导航的完整联合运行。
 
-[二维视觉地图适配](docs/JETBOT_VISUAL_MAP_20261126.md)已完成接口检查，八类别检测权重仍待提供。导航对象地图使用 `/semantic/objects/visual_map`，与视觉模块自身的 `/semantic/objects/map_2d` 缓存分开。冻结定位、控制和安全参数保留。
+[二维视觉地图适配](docs/JETBOT_VISUAL_MAP_20261126.md)已完成接口检查，八类别检测权重已随 PR9 提供，当前集成推理待验收。导航对象地图使用 `/semantic/objects/visual_map`，与视觉模块自身的 `/semantic/objects/map_2d` 缓存分开。冻结定位、控制和安全参数保留。
 
 [对象级中文模型与位姿绑定](docs/JETBOT_OBJECT_GROUNDING_FINETUNE_20261119.md) · [单次托盘目标实际仿真导航成功](docs/JETBOT_OBJECT_GROUNDING_NAV_20261119.md) · [此前语义导航结果与视频](docs/JETBOT_SEMANTIC_PROGRESS_RELEASE_20261112.md)。学习后端默认只预览，单次成功不代表任意语言或场景均可导航。
 
@@ -32,6 +32,7 @@ JetBot已接通原生传感器、FAST-LIVO估计里程计、AMCL、Nav2和受保
 
 下方为团队课题最初规划与分工，2026-10-16节点属于历史目标，不覆盖上述实测范围。
 
+模型交付与二维语义观测：见 [交付说明](docs/model_delivery_20261126.md)，包括八类权重、SHA256、类别顺序、推理版本及2026-11-27实测观测。远距离目标识别尚未通过验收。
 
 阿童木机器人课题：**基于 Isaac Sim 的 JetBot 视觉-激光融合导航与学习型局部避障**（暂定）。
 
