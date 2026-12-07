@@ -172,7 +172,7 @@ def approaches(row, radius, padding, margin, count=12):
     """Ray/OBB surface intersection + robot disk + explicit approach margin."""
     if row.get('geometry')=='measured_point':
         from .planar_objects import point_approaches
-        return point_approaches(row,radius,padding,margin)
+        return point_approaches(row,radius,padding,margin,count)
     yaw = yaw_of(row); half = planar_half_sizes(row)
     candidates = []
     for i in range(count):

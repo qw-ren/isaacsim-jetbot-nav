@@ -339,6 +339,14 @@ class Manager(Node):
             clearance=self.cfg['planning_radius_m']+self.cfg['footprint_padding_m']
             grid=self.wait(self.costmap.call_async(GetCostmap.Request()),5).map
             if grid.header.frame_id!='map':raise RuntimeError('Unexpected costmap frame')
+            result['obstacle_objects']=objects
+            origin=grid.metadata.origin
+            write_json(self.case/('query_costmap_'+task_id+'.json'),dict(
+                frame_id=grid.header.frame_id,resolution=grid.metadata.resolution,
+                size_x=grid.metadata.size_x,size_y=grid.metadata.size_y,
+                origin=dict(position=[origin.position.x,origin.position.y,origin.position.z],
+                            orientation_xyzw=[origin.orientation.x,origin.orientation.y,origin.orientation.z,origin.orientation.w]),
+                data=list(grid.data)))
             ranked=[];audits=[];deadline=time.monotonic()+self.cfg['query_timeout_wall_s']
             self.emit('PLANNING',task_id,candidates=candidates)
             for obj in candidates:
@@ -349,7 +357,11 @@ class Manager(Node):
                     for reference in references:self.target_valid(reference)
                     if time.monotonic()>deadline:raise TimeoutError('Semantic query budget exceeded')
                     audit=dict(object_id=obj['object_id'],goal=target);audits.append(audit)
-                    if grid_cost(grid,target)>self.cfg.get('max_goal_cost',20) or any(distance_to_object(target,r)<clearance+self.cfg['approach_margin_m']-.001 for r in objects):
+                    audit['goal_cost']=int(grid_cost(grid,target))
+                    audit['required_object_clearance_m']=clearance+self.cfg['approach_margin_m']-.001
+                    audit['object_clearances']=[dict(object_id=r['object_id'],distance_m=distance_to_object(target,r)) for r in objects]
+                    audit['blocking_object_ids']=[r['object_id'] for r in audit['object_clearances'] if r['distance_m']<audit['required_object_clearance_m']]
+                    if audit['goal_cost']>self.cfg.get('max_goal_cost',20) or audit['blocking_object_ids']:
                         audit['rejected']='unsafe_goal';continue
                     points=self.plan(target)
                     if points is None:audit['rejected']='native_no_path_or_endpoint_tolerance';continue

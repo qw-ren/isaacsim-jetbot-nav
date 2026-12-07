@@ -1,5 +1,7 @@
 # isaacsim-jetbot-nav
 
+2026-12-07追加：[导航接近点修复与实时预览](docs/JETBOT_VISUAL_APPROACH_FOLLOWUP_20261207.md)已通过；[视觉/PPO/导航问题划分和反馈](docs/TEAM_MODULE_FEEDBACK_20261207.md)。视觉目标尚未运动到达，PPO扫描适配仍待队友处理。
+
 2026-12-07：[PR9完整视觉权重与PR10 PPO集成验证](docs/JETBOT_VISION_PPO_INTEGRATION_20261207.md)。真实视觉识别、对象地图与中文目标预览已运行；当前目标接近点不安全，PPO扫描契约不匹配，二者尚未通过联合运动验收。Go2步态未改。以下11月26日内容为此前范围。
 
 2026-11-26 集成分支已合并当前导航代码、[PR #8 随机场景](https://github.com/qw-ren/isaacsim-jetbot-nav/pull/8)和[PR #9 视觉模块](https://github.com/qw-ren/isaacsim-jetbot-nav/pull/9)。[集成说明与启动边界](docs/JETBOT_TEAM_INTEGRATION_20261126.md)汇总目录、接口及验证结果；本次是源码合并，尚未验收随机场景与视觉语义导航的完整联合运行。

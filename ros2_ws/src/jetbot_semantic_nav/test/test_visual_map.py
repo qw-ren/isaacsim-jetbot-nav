@@ -73,3 +73,27 @@ class VisualMapTests(unittest.TestCase):
         for goal in point_approaches(o,.4,.01,.8):
             self.assertLess(goal[0],3.)
             self.assertGreaterEqual(distance_to_object(goal,o),1.21)
+
+    def test_retreat_candidates_clear_neighbor_without_reducing_margin(self):
+        o=dict(position_xy=[4.,0.],observed_from_xy=[0.,0.],position_uncertainty_m=.25)
+        neighbor=dict(o,geometry='measured_point',position_xy=[3.4,0.])
+        goals=point_approaches(o,.4,.01,.8)
+        self.assertEqual(len(goals),12)
+        self.assertTrue(all(distance_to_object(g,neighbor)<1.209 for g in goals[:3]))
+        self.assertTrue(any(distance_to_object(g,neighbor)>=1.209 for g in goals[3:]))
+        self.assertTrue(all(distance_to_object(g,dict(o,geometry='measured_point'))>=1.21 for g in goals))
+        self.assertEqual(point_approaches(o,.4,.01,.8,3),goals[:3])
+
+    def test_retreat_never_extrapolates_past_observer(self):
+        o=dict(position_xy=[2.,0.],observed_from_xy=[0.,0.],position_uncertainty_m=.25)
+        self.assertTrue(all(math.dist(g[:2],o['position_xy'])<=1.98 for g in point_approaches(o,.4,.01,.8)))
+        o['position_xy']=[1.,0.]
+        self.assertEqual(point_approaches(o,.4,.01,.8),[])
+
+    def test_small_budget_reaches_farther_safe_approach(self):
+        o=dict(position_xy=[4.,0.],observed_from_xy=[0.,0.],position_uncertainty_m=.25)
+        goals=point_approaches(o,.4,.01,.8,8)
+        self.assertEqual(len(goals),8)
+        # A nearby inflated obstacle can cover the entire first fixed-radius ring.
+        self.assertTrue(any(math.dist(g[:2],o['position_xy'])>2.6 for g in goals))
+        self.assertEqual(goals[:3],point_approaches(o,.4,.01,.8,3))

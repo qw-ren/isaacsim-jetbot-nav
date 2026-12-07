@@ -126,11 +126,23 @@ def validate_point(row):
     return copy.deepcopy(row)
 
 
-def point_approaches(row, radius, padding, margin):
+def point_approaches(row, radius, padding, margin, count=12):
     x,y = row['position_xy']; ox,oy = row['observed_from_xy']
-    if math.hypot(ox-x,oy-y)<.2:return []
+    observed_distance = math.hypot(ox-x,oy-y)
+    if observed_distance < .2:return []
     angle = math.atan2(oy-y,ox-x)
     stand_off = radius+padding+margin+row['position_uncertainty_m']+.02
-    # Only the observed side; a point does not establish the far side of an object.
-    return [[x+stand_off*math.cos(angle+d),y+stand_off*math.sin(angle+d),
-             math.atan2(-math.sin(angle+d),-math.cos(angle+d))] for d in (0.,-.25,.25)]
+    # Keep the original three nearest candidates, then retreat toward the observer.
+    # No smaller clearance and no extrapolation beyond the observed camera position.
+    candidates=[]
+    # Cover the retreat range before spending a small candidate budget on every angle.
+    schedule=((0.,0.),(0.,-.25),(0.,.25),(.4,0.),(.8,0.),(1.2,0.),
+              (1.2,-.25),(1.2,.25),(.8,-.25),(.8,.25),(.4,-.25),(.4,.25))
+    for extra,delta in schedule:
+        distance=stand_off+extra
+        if distance > observed_distance-.02:continue
+        a=angle+delta
+        candidates.append([x+distance*math.cos(a),y+distance*math.sin(a),
+                           math.atan2(-math.sin(a),-math.cos(a))])
+        if len(candidates)>=count:return candidates
+    return candidates
