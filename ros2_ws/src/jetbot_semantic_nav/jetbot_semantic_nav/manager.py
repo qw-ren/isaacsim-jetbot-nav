@@ -22,7 +22,7 @@ from nav2_msgs.msg import SpeedLimit
 from lifecycle_msgs.srv import GetState
 from tf2_ros import Buffer,TransformListener
 from .goal_bindings import validate_bindings,bound_goal
-from .grounding_execution import permitted
+from .grounding_execution import permitted,preview_trial_target
 from .config import load,write_json,claim
 from .core import (parse_command,approaches,distance_to_object,path_length,sample_path,
                    grid_cost,validate_observation,resolve_query,rank_reachable,proximity_speed_limit,native_speed_limit_value)
@@ -173,6 +173,9 @@ class Manager(Node):
             if not isinstance(task_id,str) or not 1<=len(task_id)<=64 or not task_id.replace('_','').isalnum():raise ValueError('Invalid task id')
             if request.get('version')!=1:raise ValueError('Unsupported version')
             if type(request.get('dry_run',False))is not bool:raise ValueError('dry_run must be boolean')
+            preview_id=request.get('preview_task_id')
+            if preview_id is not None and (not isinstance(preview_id,str) or not 1<=len(preview_id)<=64 or not preview_id.replace('_','').isalnum() or request.get('dry_run',False)):
+                raise ValueError('Invalid execution preview reference')
             if task_id in self.seen:
                 self.emit('DUPLICATE',task_id);return
             if not self.ready or self.active_id is not None:
@@ -311,8 +314,17 @@ class Manager(Node):
             self.emit('QUERYING',task_id,parsed=parsed)
             # Default remains preview. Explicit simulation trials bind exact text to an ID;
             # this permits validation, not unrestricted model qualification.
+            confirmed_visual_id=None
             if self.grounder is not None and not request.get('dry_run',False) and not permitted(self.runtime,self.cfg['object_grounding'],request['text']):
-                state='MODEL_NOT_QUALIFIED';return
+                preview_id=request.get('preview_task_id')
+                if not preview_id:
+                    state='MODEL_NOT_QUALIFIED';return
+                preview=json.loads((self.tasks/(preview_id+'.json')).read_text())
+                confirmed_visual_id=preview_trial_target(self.runtime,self.cfg,request,preview,self.get_clock().now().nanoseconds*1e-9)
+                if confirmed_visual_id is None:
+                    state='MODEL_NOT_QUALIFIED';return
+                result['preview_trial_scope']=dict(preview_task_id=preview_id,expected_object_id=confirmed_visual_id,one_shot=True)
+
             if self.gate().get('fault'):raise RuntimeError('Gate fault requires fresh session')
             if not self.arm_gate(False):raise RuntimeError('Cannot disarm')
             objects=self.active_objects()
@@ -321,8 +333,15 @@ class Manager(Node):
                 predictor=self.grounder.predict_planar if self.cfg.get('object_geometry')=='measured_point' else self.grounder.predict
                 prediction=predictor(request['text'],objects,[tr.x,tr.y]);result['grounding']=prediction
                 if prediction['state']!='SELECTED':state=prediction['state'];return
-                if not request.get('dry_run',False) and not permitted(self.runtime,self.cfg['object_grounding'],request['text'],prediction['object_id']):
-                    state='MODEL_NOT_QUALIFIED';return
+                if not request.get('dry_run',False):
+                    if confirmed_visual_id is not None:
+                        if prediction['object_id']!=confirmed_visual_id:
+                            state='MODEL_NOT_QUALIFIED';return
+                        # Exclusive claim: even a new task ID cannot reuse this preview.
+                        with (self.tasks/('used_preview_'+request['preview_task_id']+'.json')).open('x')as claim:
+                            json.dump(dict(task_id=task_id,object_id=confirmed_visual_id),claim)
+                    elif not permitted(self.runtime,self.cfg['object_grounding'],request['text'],prediction['object_id']):
+                        state='MODEL_NOT_QUALIFIED';return
                 candidates=[o for o in objects if o['object_id']==prediction['object_id']]
                 if len(candidates)!=1:raise RuntimeError('Neural target absent from current object snapshot')
                 # Reference dependency is conservative: any shelf change invalidates this task.
@@ -404,6 +423,17 @@ class Manager(Node):
                 if not result['disarmed']:raise RuntimeError('Disarm refused')
             except Exception as exc:
                 result['disarm_error']=repr(exc);result['passed']=False;state='SAFETY_CLEANUP_FAILED';self.ready=False
+            # Capture failures as well as successes, after output is disarmed.
+            try:
+                pose=self.buffer.lookup_transform('map','chassis',rclpy.time.Time()).transform
+                q=pose.rotation
+                yaw=math.atan2(2*(q.w*q.z+q.x*q.y),1-2*(q.y*q.y+q.z*q.z))
+                result['final_estimated_position']=[pose.translation.x,pose.translation.y,pose.translation.z]
+                result['final_estimated_yaw']=yaw
+                if 'goal' in result:
+                    result['final_estimated_goal_error_m']=math.dist(result['goal'][:2],result['final_estimated_position'][:2])
+                    result['final_estimated_yaw_error_rad']=abs(math.atan2(math.sin(yaw-result['goal'][2]),math.cos(yaw-result['goal'][2])))
+            except Exception as exc:result['final_pose_unavailable']=repr(exc)
             result['state']=state;result['finished_stamp']=self.get_clock().now().nanoseconds*1e-9
             write_json(self.tasks/(task_id+'.json'),result)
             self.active_id=None

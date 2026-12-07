@@ -1,5 +1,7 @@
 # isaacsim-jetbot-nav
 
+最新：[PPO时序适配与视觉实际单目标试验](docs/JETBOT_INTEGRATION_CONTINUATION_20261207.md)。传输保护已验证；PPO扫描契约仍待适配，视觉行驶因目标过期取消，尚未完整到达。
+
 2026-12-07追加：[导航接近点修复与实时预览](docs/JETBOT_VISUAL_APPROACH_FOLLOWUP_20261207.md)已通过；[视觉/PPO/导航问题划分和反馈](docs/TEAM_MODULE_FEEDBACK_20261207.md)。视觉目标尚未运动到达，PPO扫描适配仍待队友处理。
 
 2026-12-07：[PR9完整视觉权重与PR10 PPO集成验证](docs/JETBOT_VISION_PPO_INTEGRATION_20261207.md)。真实视觉识别、对象地图与中文目标预览已运行；当前目标接近点不安全，PPO扫描契约不匹配，二者尚未通过联合运动验收。Go2步态未改。以下11月26日内容为此前范围。

@@ -50,7 +50,7 @@ PPO_CASE=/home/admin/jetbot-warehouse/artifacts/ppo_ba_01/CASE.json \
 PPO_PYTHON=python3 bash /path/to/isaacsim-jetbot-nav/rl/run_ppo_policy.sh
 ```
 
-The script defaults to the checkpoint committed beside it; set `PPO_CHECKPOINT` only when deliberately selecting another file. The node requires `/jetbot/scan`, `/jetbot/odom`, `/plan`, `/clock` and the timestamped transform from the path frame to `chassis`. It emits `TwistStamped` with `frame_id=chassis`, simulation-clock stamps, and physical m/s / rad/s values at 5 Hz. Stop the policy with Ctrl-C before stopping the managed case; shutdown publishes a zero proposal. The existing mux/gate remains responsible for final safety limits and actuator output.
+The script defaults to the checkpoint committed beside it; set `PPO_CHECKPOINT` only when deliberately selecting another file. The node requires `/jetbot/scan`, `/jetbot/odom`, `/plan`, `/clock` and the timestamped transform from the path frame to `chassis`. It emits `TwistStamped` with `frame_id=chassis`, simulation-clock stamps, and physical m/s / rad/s values with a 5 Hz simulation-time inference target and 20 Hz wall-time transport heartbeat. Repeated proposals keep the original computation stamp. Stop the policy with Ctrl-C before stopping the managed case; shutdown publishes a zero proposal. The existing mux/gate remains responsible for final safety limits and actuator output.
 
 Start the policy in a new disarmed/idle case. Verify mux ownership, proposal freshness, velocity-gate output and normal case shutdown before claiming integrated navigation. A clean node startup or nonzero proposal alone is not navigation acceptance.
 
@@ -61,3 +61,27 @@ python -m unittest rl.deployment.test_ppo_policy_core -v
 ```
 
 These tests verify the committed checkpoint hash, architecture loading, 148D scan/path encoding and action mapping. They do not require ROS or Isaac and do not replace a live ROS/Isaac acceptance run.
+
+## Integration timing correction (2026-12-07)
+
+The frozen model remains unchanged. The adapter now checks inputs and renews its
+transport at 20 wall Hz, computing a new action only when at least 0.2 simulation
+seconds have elapsed. This avoids a 5-simulation-Hz publisher exceeding the
+unchanged mux 0.25-wall-second lease in slow headed simulation. Heartbeats reuse
+the computation timestamp; the action hold is bounded by 0.25 simulation seconds
+and 2 wall seconds. Missing/unknown scans invalidate the hold immediately.
+Clock/sensor wall freshness remains checked, a clock that stops advancing for
+0.5 wall seconds produces zero, and clock reversal requires a new policy node.
+No startup packet is published before a valid simulation clock is discovered.
+
+A global path retains its two-simulation-second age limit, rather than being
+rejected after two wall seconds while a 1-simulation-Hz planner is running at
+RTF 0.24. This change applies to path geometry only; odometry, scans, clock and
+the mux/gate keep their existing wall watchdogs. It does not permit stale paths
+when simulation time advances past their lifetime.
+
+`tools/validate_ppo_transport_ros.py` uses the real ROS policy, mux and velocity
+gate in isolated domain52 with explicitly synthetic sensor/path/TF fixtures and
+no simulator/actuator. It verifies transport and faults, not PPO navigation.
+Actual project scans still fail the complete-scan model contract, so this timing
+fix does not qualify the frozen model for local navigation.

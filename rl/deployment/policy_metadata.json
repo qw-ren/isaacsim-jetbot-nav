@@ -8,7 +8,12 @@
   "training_environment": "Isaac Sim 4.5 PR8 warehouse with the project 3x-scale JetBot asset, PhysX pose, ideal 1440-ray scan, no ROS/AMCL",
   "observation": {
     "dimensions": 148,
-    "layout": ["72 sector min ranges / 5m", "72 sector coverage flags", "body-frame route lookahead x/y / 0.7m", "measured body linear/angular velocity / CASE limits"],
+    "layout": [
+      "72 sector min ranges / 5m",
+      "72 sector coverage flags",
+      "body-frame route lookahead x/y / 0.7m",
+      "measured body linear/angular velocity / CASE limits"
+    ],
     "sector_count": 72,
     "range_scale_m": 5.0,
     "route_lookahead_m": 0.7,
@@ -41,6 +46,20 @@
   "evaluation": {
     "new_layout_screen": "best_policy 5/6 goals; 1 protective clearance stop; 0 PhysX obstacle contact reports",
     "A83_e1_paired_screen": "5/6 goals; same adjacent-lane reverse single-box case stopped; 0 PhysX obstacle contact reports",
-    "limitations": ["small six-layout screen", "same fixed-map PR8 task family", "no ROS localization/controller end-to-end acceptance"]
+    "limitations": [
+      "small six-layout screen",
+      "same fixed-map PR8 task family",
+      "no ROS localization/controller end-to-end acceptance"
+    ]
+  },
+  "deployment_timing": {
+    "inference_target_hz_sim": 5.0,
+    "transport_hz_wall": 20.0,
+    "original_computation_stamp_retained": true,
+    "max_hold_age_sim_s": 0.25,
+    "max_hold_age_wall_s": 2.0,
+    "clock_stall_wall_s": 0.5,
+    "path_age_limit_sim_s": 2.0,
+    "scope": "integration adapter; training artifact and input mask unchanged"
   }
 }

@@ -22,7 +22,9 @@ def main():
     p.add_argument('--id',default=None);p.add_argument('--cancel',action='store_true');p.add_argument('--dry-run',action='store_true')
     p.add_argument('--timeout',type=float,default=900.);p.add_argument('--cancel-after',type=float)
     p.add_argument('--case-log-only',action='store_true',help='Read task acknowledgements from the shared case log; commands still use ROS')
+    p.add_argument('--execute-preview',help='Confirm one same-case visual box preview for an explicitly enabled simulation trial')
     args=p.parse_args()
+    if args.execute_preview and (args.dry_run or args.cancel):p.error('--execute-preview requires an execution command')
     if args.cancel and not args.id:p.error('--cancel requires --id of the active task')
     _,cfg=load(args.case);task=args.id or uuid.uuid4().hex
     rclpy.init();node=Node('semantic_command_cli_'+uuid.uuid4().hex[:8]);done=[];navigating=[]
@@ -57,6 +59,7 @@ def main():
             if args.case_log_only:raise
         row=dict(version=1,task_id=task)
         if not args.cancel:row.update(text=args.text,dry_run=args.dry_run)
+        if args.execute_preview:row['preview_task_id']=args.execute_preview
         pub.publish(String(data=json.dumps(row,ensure_ascii=False)));end=time.monotonic()+args.timeout;sent=False
         while not done and time.monotonic()<end:
             rclpy.spin_once(node,timeout_sec=.05)
