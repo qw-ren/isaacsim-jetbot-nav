@@ -3,6 +3,10 @@
   "paths_relative_to": "repository_root",
   "manifest_self_excluded": true,
   "files": {
+    "handoff/ppo_runtime_20261208/CAPTURE_20261208.md": {
+      "bytes": 1733,
+      "sha256": "33e54875bdfea5d0a6999ec92210204fe24b908e4a04d5eed64ccf2c69f09475"
+    },
     "handoff/ppo_runtime_20261208/CASE_REDACTIONS.json": {
       "bytes": 732,
       "sha256": "e75bec3204a55e2f9095b04a045aafed092d1d59f24511a3ccbbbe6e65178c67"
@@ -15,13 +19,17 @@
       "bytes": 1781,
       "sha256": "78322b69bb6bbf7199b84d6e7c20a45e014ecfd0b83cf7128e4728e3892a236b"
     },
+    "handoff/ppo_runtime_20261208/CONTINUOUS_CAPTURE_COVERAGE.json": {
+      "bytes": 5286,
+      "sha256": "f5d3efdb8fcf73fd5184453e894845cc05ec8cc2beb073f40617ba77c34c565b"
+    },
     "handoff/ppo_runtime_20261208/PROVENANCE.json": {
       "bytes": 2747,
       "sha256": "abbfdb5f5655b32785e2414014bda435dcc12faeae8af1d2c43c6235d7ba4ed0"
     },
     "handoff/ppo_runtime_20261208/README.md": {
-      "bytes": 12230,
-      "sha256": "20d0da59dc51cd5e37ff16e4b8096556b5fe25785b7890b1f3c71bbb0477c380"
+      "bytes": 11722,
+      "sha256": "f452e4a7ca9e678990bcfacf598440bf712d2f970204f9cd707cbb7d39671300"
     },
     "handoff/ppo_runtime_20261208/READONLY_REPLAY_RESULT.json": {
       "bytes": 418,
@@ -510,6 +518,18 @@
     "rl/run_ppo_policy.sh": {
       "bytes": 543,
       "sha256": "9dbe33f68d53c9fd41f9776346d522ba9f2ede4042ce9ec56ac72df45396c571"
+    },
+    "tools/apply_seeded_capture_scene.py": {
+      "bytes": 2547,
+      "sha256": "30f34c3004be96aa6470b61ce27ffc7a92b867f2a4dceec2784b0d8d00e15cfa"
+    },
+    "tools/record_ppo_inputs.py": {
+      "bytes": 6777,
+      "sha256": "0eec952c12a96c7d39de2f4724d4dd3545b3321ac7335f68585a2cfc69d292d6"
+    },
+    "tools/replay_ppo_recording.py": {
+      "bytes": 5348,
+      "sha256": "428032e8cfd0198141c2253d5078d680c8cc725dbeb1a7b52a1f0555f2b80790"
     },
     "tools/replay_ppo_scan_readonly.py": {
       "bytes": 4946,

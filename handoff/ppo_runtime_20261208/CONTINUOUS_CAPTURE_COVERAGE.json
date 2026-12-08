@@ -1,0 +1,212 @@
+[
+  {
+    "case_id": "ppo_inputs_seed1001_20261208_02",
+    "split": "train_candidate",
+    "seed": 1001,
+    "raw_counts": {
+      "tf_static": 1,
+      "clock": 1957,
+      "scan": 307,
+      "odom": 1797,
+      "tf": 2079,
+      "gate_output": 3646,
+      "path": 134,
+      "nav2_proposal": 2774,
+      "gate_input": 3472
+    },
+    "scan_beam_counts": {
+      "1440": 307
+    },
+    "frames": {
+      "scan": [
+        "chassis"
+      ],
+      "odom": [
+        "odom"
+      ],
+      "path": [
+        "map"
+      ]
+    },
+    "odom_sim_duration_s": 36.770000457,
+    "estimated_odom_state_samples": {
+      "stationary_abs_v_lt_0.02_abs_w_lt_0.03": 105,
+      "straight_abs_v_gt_0.1_abs_w_lt_0.1": 303,
+      "left_w_gt_0.1": 612,
+      "right_w_lt_minus0.1": 721
+    },
+    "estimated_max_abs_v": 0.8523932159175569,
+    "estimated_max_abs_w": 0.6217237114906311,
+    "actual_obstacle_events": 1,
+    "navigation_succeeded": false,
+    "native_status": 6,
+    "bag_counts": [
+      {
+        "topic": "/clock",
+        "type": "rosgraph_msgs/msg/Clock",
+        "messages": 1957
+      },
+      {
+        "topic": "/jetbot/scan",
+        "type": "sensor_msgs/msg/LaserScan",
+        "messages": 307
+      },
+      {
+        "topic": "/tf_static",
+        "type": "tf2_msgs/msg/TFMessage",
+        "messages": 1
+      },
+      {
+        "topic": "/tf",
+        "type": "tf2_msgs/msg/TFMessage",
+        "messages": 2079
+      },
+      {
+        "topic": "/jetbot/odom",
+        "type": "nav_msgs/msg/Odometry",
+        "messages": 1797
+      },
+      {
+        "topic": "/jetbot/cmd_vel",
+        "type": "geometry_msgs/msg/Twist",
+        "messages": 3623
+      },
+      {
+        "topic": "/jetbot/nav_cmd_vel",
+        "type": "geometry_msgs/msg/Twist",
+        "messages": 3472
+      },
+      {
+        "topic": "/plan",
+        "type": "nav_msgs/msg/Path",
+        "messages": 134
+      },
+      {
+        "topic": "/jetbot/nav2_proposal",
+        "type": "geometry_msgs/msg/Twist",
+        "messages": 2774
+      }
+    ],
+    "offline_replay": {
+      "samples": 274,
+      "actual_context_148": 274,
+      "faults": {
+        "scan has unknown sectors; checkpoint was trained on complete scans": 274
+      },
+      "synthetic_context": false,
+      "ros_imported": false,
+      "published_topics": [],
+      "scope": "per-aligned-scan diagnostic, not timer/mux/gate replay; actual Nav2 commands retained separately in raw bag"
+    },
+    "uncovered": [
+      "verified no-route then recovery",
+      "full successful route completion"
+    ],
+    "source": "native simulated sensor bridge + FAST-LIVO/AMCL; no PhysX truth input"
+  },
+  {
+    "case_id": "ppo_inputs_seed2001_20261208_02",
+    "split": "holdout",
+    "seed": 2001,
+    "raw_counts": {
+      "tf_static": 1,
+      "clock": 2011,
+      "scan": 326,
+      "odom": 1832,
+      "tf": 2138,
+      "gate_output": 3548,
+      "path": 132,
+      "nav2_proposal": 2743,
+      "gate_input": 3433
+    },
+    "scan_beam_counts": {
+      "1440": 326
+    },
+    "frames": {
+      "scan": [
+        "chassis"
+      ],
+      "odom": [
+        "odom"
+      ],
+      "path": [
+        "map"
+      ]
+    },
+    "odom_sim_duration_s": 37.914998532000006,
+    "estimated_odom_state_samples": {
+      "stationary_abs_v_lt_0.02_abs_w_lt_0.03": 218,
+      "straight_abs_v_gt_0.1_abs_w_lt_0.1": 270,
+      "left_w_gt_0.1": 607,
+      "right_w_lt_minus0.1": 387
+    },
+    "estimated_max_abs_v": 0.8686774965922437,
+    "estimated_max_abs_w": 0.7084820866584778,
+    "actual_obstacle_events": 1,
+    "navigation_succeeded": false,
+    "native_status": 6,
+    "bag_counts": [
+      {
+        "topic": "/clock",
+        "type": "rosgraph_msgs/msg/Clock",
+        "messages": 2011
+      },
+      {
+        "topic": "/jetbot/scan",
+        "type": "sensor_msgs/msg/LaserScan",
+        "messages": 326
+      },
+      {
+        "topic": "/tf_static",
+        "type": "tf2_msgs/msg/TFMessage",
+        "messages": 1
+      },
+      {
+        "topic": "/tf",
+        "type": "tf2_msgs/msg/TFMessage",
+        "messages": 2138
+      },
+      {
+        "topic": "/jetbot/odom",
+        "type": "nav_msgs/msg/Odometry",
+        "messages": 1832
+      },
+      {
+        "topic": "/jetbot/nav_cmd_vel",
+        "type": "geometry_msgs/msg/Twist",
+        "messages": 3433
+      },
+      {
+        "topic": "/jetbot/nav2_proposal",
+        "type": "geometry_msgs/msg/Twist",
+        "messages": 2743
+      },
+      {
+        "topic": "/plan",
+        "type": "nav_msgs/msg/Path",
+        "messages": 132
+      },
+      {
+        "topic": "/jetbot/cmd_vel",
+        "type": "geometry_msgs/msg/Twist",
+        "messages": 3547
+      }
+    ],
+    "offline_replay": {
+      "samples": 298,
+      "actual_context_148": 298,
+      "faults": {
+        "scan has unknown sectors; checkpoint was trained on complete scans": 298
+      },
+      "synthetic_context": false,
+      "ros_imported": false,
+      "published_topics": [],
+      "scope": "per-aligned-scan diagnostic, not timer/mux/gate replay; actual Nav2 commands retained separately in raw bag"
+    },
+    "uncovered": [
+      "verified no-route then recovery",
+      "full successful route completion"
+    ],
+    "source": "native simulated sensor bridge + FAST-LIVO/AMCL; no PhysX truth input"
+  }
+]
