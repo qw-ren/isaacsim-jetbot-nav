@@ -1,0 +1,14 @@
+{
+  "rule": "home/admin deployment prefixes replaced with location tokens only",
+  "redacted_fields": {
+    "/navigation/localization_prior_dir": "jetbot-warehouse",
+    "/navigation/semantic/vision_python": "isaacsim",
+    "/navigation/semantic/vision_dependency_dir": "jetbot-warehouse",
+    "/navigation/semantic/vision_pythonpath/0": "jetbot-warehouse",
+    "/navigation/semantic/vision_pythonpath/1": "jetbot-warehouse",
+    "/navigation/semantic/vision_ros_params": "jetbot-warehouse",
+    "/navigation/semantic/object_grounding/checkpoint": "jetbot-warehouse",
+    "/navigation/semantic/object_grounding/inference_dependency_dir": "jetbot-warehouse",
+    "/navigation/semantic/vision_library_dirs/0": "jetbot-warehouse"
+  }
+}

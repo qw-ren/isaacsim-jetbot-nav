@@ -1,0 +1,13 @@
+{
+  "frames": 20,
+  "zero_unknown_frames": 20,
+  "ideal_fixture_admitted": true,
+  "ideal_fixture_proposal": [
+    0.18059873580932617,
+    -0.10109843015670776
+  ],
+  "checkpoint_sha256": "92ec05d0085a52a8e02985c39f9dc66149194f2382c9d91b544641534a18eb47",
+  "ros_imported": false,
+  "published_topics": [],
+  "scope": "frozen encoder/actor scan check with explicitly synthetic context; NOT recorded full-run replay"
+}

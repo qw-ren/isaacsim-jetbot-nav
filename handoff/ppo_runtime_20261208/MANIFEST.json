@@ -1,0 +1,523 @@
+{
+  "source_base_commit": "ade652f",
+  "paths_relative_to": "repository_root",
+  "manifest_self_excluded": true,
+  "files": {
+    "handoff/ppo_runtime_20261208/CASE_REDACTIONS.json": {
+      "bytes": 732,
+      "sha256": "e75bec3204a55e2f9095b04a045aafed092d1d59f24511a3ccbbbe6e65178c67"
+    },
+    "handoff/ppo_runtime_20261208/CASE_last_real_sensor_visual09.json": {
+      "bytes": 8175,
+      "sha256": "b1a1f21104b53f66232f42e299886bc36a67970dabc5bba6fa2568935e0ae0e3"
+    },
+    "handoff/ppo_runtime_20261208/CASE_last_synthetic_ppo.json": {
+      "bytes": 1781,
+      "sha256": "78322b69bb6bbf7199b84d6e7c20a45e014ecfd0b83cf7128e4728e3892a236b"
+    },
+    "handoff/ppo_runtime_20261208/PROVENANCE.json": {
+      "bytes": 2747,
+      "sha256": "abbfdb5f5655b32785e2414014bda435dcc12faeae8af1d2c43c6235d7ba4ed0"
+    },
+    "handoff/ppo_runtime_20261208/README.md": {
+      "bytes": 12230,
+      "sha256": "20d0da59dc51cd5e37ff16e4b8096556b5fe25785b7890b1f3c71bbb0477c380"
+    },
+    "handoff/ppo_runtime_20261208/READONLY_REPLAY_RESULT.json": {
+      "bytes": 418,
+      "sha256": "4afa9278b077b4a41fee7d0e2563b8447c3820d5ec2fed7c28e536e2f953f3e2"
+    },
+    "isaac_sim/jetbot_fastlivo/TEMPLATE_PROVENANCE.json": {
+      "bytes": 246,
+      "sha256": "be7d942dab465568a1177efa75ffcb23d0be82d6dc0599defd1ef09976578e1e"
+    },
+    "isaac_sim/jetbot_fastlivo/analyze_controller_scores.py": {
+      "bytes": 3115,
+      "sha256": "a62056403953122c02bef7b7af5a3314346ba376a89cd69039736a4e0ee3f9d4"
+    },
+    "isaac_sim/jetbot_fastlivo/analyze_localization_residuals.py": {
+      "bytes": 3040,
+      "sha256": "9630255123cf990574344fb5c7923e15cb8e03023c1a9bd33c59993c2f72e770"
+    },
+    "isaac_sim/jetbot_fastlivo/asset_fixture.py": {
+      "bytes": 2391,
+      "sha256": "54b3a7872059031e79a600e50f1a4cbf9393a57cc6e0e972f8d1293b61e79a17"
+    },
+    "isaac_sim/jetbot_fastlivo/audit_asset_trial.py": {
+      "bytes": 4431,
+      "sha256": "2a349a9c191454fac6266bc1d36f55c40d3ce2f7cbe46592a6ff6c348bf8ddca"
+    },
+    "isaac_sim/jetbot_fastlivo/audit_geometry_clearance.py": {
+      "bytes": 3488,
+      "sha256": "0b2ad913061a3a07bb362b380aabedfbee84eb3cdfafee535b8d73044568f587"
+    },
+    "isaac_sim/jetbot_fastlivo/audit_inputs.py": {
+      "bytes": 6325,
+      "sha256": "fa0c4318e728eba60159cfbbdf220616319e128e1445390c8a57a97d5674887f"
+    },
+    "isaac_sim/jetbot_fastlivo/audit_module_session.py": {
+      "bytes": 2284,
+      "sha256": "50ad88bc1bcf508981bfbe5cf7a67db7fc0a0fe32184d6896d4e96c8462a7eb2"
+    },
+    "isaac_sim/jetbot_fastlivo/audit_native_frame_times.py": {
+      "bytes": 4376,
+      "sha256": "8e8256e308287c060e8d9166d82324ae14d7b522e507bfcb95c15896a58ccbc8"
+    },
+    "isaac_sim/jetbot_fastlivo/audit_showcase.py": {
+      "bytes": 2635,
+      "sha256": "c526803b8edda81866a121cfcaa8efd7811553f47880e797f63474afdb38cf28"
+    },
+    "isaac_sim/jetbot_fastlivo/build_localization_mesh_prior.py": {
+      "bytes": 5883,
+      "sha256": "a18e63fabc72f3b19bad2262c6650f169dcf5f74db9b91a828ad95a3a062a774"
+    },
+    "isaac_sim/jetbot_fastlivo/build_prior_map.py": {
+      "bytes": 3328,
+      "sha256": "8c8b2ff550192bd5a66adce48203c07d8e23c9f0fbed5505ff3bba03ce60cc7f"
+    },
+    "isaac_sim/jetbot_fastlivo/check_motion.py": {
+      "bytes": 4531,
+      "sha256": "0d82d84129f89ac61beb42adc977502415f3ff7fa8459fa1c62eec9cad7a2421"
+    },
+    "isaac_sim/jetbot_fastlivo/check_navigation.py": {
+      "bytes": 8602,
+      "sha256": "2d6635f316391adb4165065103886dcab5363d92c526e8e61939352f1e19f453"
+    },
+    "isaac_sim/jetbot_fastlivo/collect_backup.py": {
+      "bytes": 4014,
+      "sha256": "f977eb54b789a2d2836567f5d6edbe6806a5c62488e040ddc69330ed423bbc2d"
+    },
+    "isaac_sim/jetbot_fastlivo/command_mux.py": {
+      "bytes": 3346,
+      "sha256": "a5d10ffa09ee25890eaa04ee9911617b09bcc8a698d0f1d5eca25ba2027e280d"
+    },
+    "isaac_sim/jetbot_fastlivo/compare_scan_likelihood.py": {
+      "bytes": 4627,
+      "sha256": "c35333b99a2ef8bbaafe8f8d22d4f2cbf897b9ef037dc432191b6c28d4a37d1d"
+    },
+    "isaac_sim/jetbot_fastlivo/compose_presentation.py": {
+      "bytes": 4602,
+      "sha256": "cf4e0190633e07739e7f72b25491d4ec0d7b9d98e11cce383d1e371d835e0ddb"
+    },
+    "isaac_sim/jetbot_fastlivo/controller_probe.py": {
+      "bytes": 5922,
+      "sha256": "128c9f49acdca18ffc89df53945a0bc164ace1f25356524c36112220f62cff40"
+    },
+    "isaac_sim/jetbot_fastlivo/desktop_env.py": {
+      "bytes": 1122,
+      "sha256": "ac7461faa48553b3e0a287f19129418cd894c839cc745e9030e915dca74eee03"
+    },
+    "isaac_sim/jetbot_fastlivo/diagnose_endpoint.py": {
+      "bytes": 2526,
+      "sha256": "c664af63b0b5b3533044a0e73d44af9a71ca6af12d5f78b50a2ccd44a5ca364b"
+    },
+    "isaac_sim/jetbot_fastlivo/diagnose_trajectory.py": {
+      "bytes": 2267,
+      "sha256": "1d6760176402d7dca41516d90fc3c70034d324edb0c56c15b16bb6518af4e83d"
+    },
+    "isaac_sim/jetbot_fastlivo/dynamic_fixture.py": {
+      "bytes": 4082,
+      "sha256": "73d2993e844ee209daade0c070419348d83e5cc53374e1e2aeef17df8e72e89c"
+    },
+    "isaac_sim/jetbot_fastlivo/encode_observer_video.py": {
+      "bytes": 3211,
+      "sha256": "9fbd8fc331c7e83a62ed20a8c91c5dcd1af6efe10b86c862578d866a44dce5ef"
+    },
+    "isaac_sim/jetbot_fastlivo/encode_presentation_video.py": {
+      "bytes": 5697,
+      "sha256": "0d8435b7ebfb4cb20c0d632b34d6c588c066050d142ae4542502e3cbd93c2e5c"
+    },
+    "isaac_sim/jetbot_fastlivo/evaluate_aisle_observer.py": {
+      "bytes": 3032,
+      "sha256": "3acbca57a106b6b77a16feb93f87d61f85ca247f3a478f0ca5f9e44b5d2d9e5b"
+    },
+    "isaac_sim/jetbot_fastlivo/evaluate_case.py": {
+      "bytes": 3131,
+      "sha256": "b362d259defc0a4f173e1a4bfb6ec0c0ed5dabb6b37522c5c3ee4c2f9658e668"
+    },
+    "isaac_sim/jetbot_fastlivo/evaluate_endpoint_pose.py": {
+      "bytes": 3067,
+      "sha256": "65e00b2df1485266c480a6f4abe7157e286f1a1e7d6bd414aa241382fd38b34b"
+    },
+    "isaac_sim/jetbot_fastlivo/evaluate_localization_accuracy.py": {
+      "bytes": 3921,
+      "sha256": "95df0b689595c4d0473915107dbf593180dc17d2b94811f1d19e97a2e8687e6f"
+    },
+    "isaac_sim/jetbot_fastlivo/evaluate_motion_limits.py": {
+      "bytes": 2616,
+      "sha256": "f65393b884b22cacae6d9ac315c72e3b04208890a3a6a181300286a1e63b6441"
+    },
+    "isaac_sim/jetbot_fastlivo/evaluate_obstacle_layer.py": {
+      "bytes": 2032,
+      "sha256": "c40969b50cb2a4867a7659fb34c16540b89efb93544e2ec4f8e89c0cbd5c2e77"
+    },
+    "isaac_sim/jetbot_fastlivo/evaluate_precision_profile.py": {
+      "bytes": 2076,
+      "sha256": "282430ec8f8ac6e519c422c7d5336fcdbcb7adde5e3cc914ccc918ce77cf592d"
+    },
+    "isaac_sim/jetbot_fastlivo/extension_contract.json": {
+      "bytes": 4507,
+      "sha256": "00ba3b7cd6bffac8e698978cc291c08f43395047aad3a4762ba694aa3a3ce694"
+    },
+    "isaac_sim/jetbot_fastlivo/extension_core.py": {
+      "bytes": 1425,
+      "sha256": "10f4d48c6eb56734c505bb26285b0165d6c5e77a8cf885df482992ffa18e448d"
+    },
+    "isaac_sim/jetbot_fastlivo/generate_params.py": {
+      "bytes": 1733,
+      "sha256": "feeab4d859c911bbb7c5734f7c040307a13167c6aa09f10f0251483b4006228a"
+    },
+    "isaac_sim/jetbot_fastlivo/install_localization_prior.py": {
+      "bytes": 2659,
+      "sha256": "dd0d72368c5e8e7bcd6ea0bfc311887526aa2a2dde68aa462024b48249685168"
+    },
+    "isaac_sim/jetbot_fastlivo/livo_base.yaml": {
+      "bytes": 2429,
+      "sha256": "29a44e8ac7972b6b97b23fca33a4354a6482c42b3e476a0b579bf45dd8990620"
+    },
+    "isaac_sim/jetbot_fastlivo/local_costmap_probe.py": {
+      "bytes": 2294,
+      "sha256": "8d2103b937055cf5d9bab1e0d0d1e9b819a100d9a3632350652a598093cecf4d"
+    },
+    "isaac_sim/jetbot_fastlivo/localization_probe.py": {
+      "bytes": 1996,
+      "sha256": "307c98c8dbe7f32b911cbead9ba5153b32846f14d5d4158b9394e5c6858502cc"
+    },
+    "isaac_sim/jetbot_fastlivo/manage_jetbot.sh": {
+      "bytes": 9343,
+      "sha256": "735e75f6f68d7ab95ba46c4e317d5e0ec7fc86a0f1081dc17b1ba5b5dfd0da14"
+    },
+    "isaac_sim/jetbot_fastlivo/module_interfaces44.json": {
+      "bytes": 372,
+      "sha256": "c6f41d29348b89458a484d3ddbd70e7c771a33219aafb9330806c1ccca5390e6"
+    },
+    "isaac_sim/jetbot_fastlivo/module_interfaces45.json": {
+      "bytes": 372,
+      "sha256": "c6f41d29348b89458a484d3ddbd70e7c771a33219aafb9330806c1ccca5390e6"
+    },
+    "isaac_sim/jetbot_fastlivo/module_interfaces46.json": {
+      "bytes": 372,
+      "sha256": "c6f41d29348b89458a484d3ddbd70e7c771a33219aafb9330806c1ccca5390e6"
+    },
+    "isaac_sim/jetbot_fastlivo/module_interfaces47.json": {
+      "bytes": 372,
+      "sha256": "c6f41d29348b89458a484d3ddbd70e7c771a33219aafb9330806c1ccca5390e6"
+    },
+    "isaac_sim/jetbot_fastlivo/module_probe.py": {
+      "bytes": 3617,
+      "sha256": "4478a15fa208bc1bdb3c573d15723aae639c98761eb3ec848bbde34433225e4c"
+    },
+    "isaac_sim/jetbot_fastlivo/native_lidar_timing.py": {
+      "bytes": 891,
+      "sha256": "f9813884656f5a6e2115351c089a807295c25c4f92ce51923a3aa725e3292cb6"
+    },
+    "isaac_sim/jetbot_fastlivo/nav2.yaml": {
+      "bytes": 6140,
+      "sha256": "736e460f94a23bed74a08742d75e7d49dae09b05a792b771a861d460080edc7b"
+    },
+    "isaac_sim/jetbot_fastlivo/nav_odometry.py": {
+      "bytes": 7121,
+      "sha256": "385a277e601f568a2e76f9a1dadb5cb3472e787940bc072c4ae38b2b153bcf5c"
+    },
+    "isaac_sim/jetbot_fastlivo/navigate.xml": {
+      "bytes": 409,
+      "sha256": "83259cbe8a4ad2ae07d20d7041d7b63f8380622132251fe4d21ddbbcde73e88f"
+    },
+    "isaac_sim/jetbot_fastlivo/navigate_through.xml": {
+      "bytes": 582,
+      "sha256": "5e16b4fb8502ad06a9ff0e195350e06374c2fec82be386e3cd3f5807fd505166"
+    },
+    "isaac_sim/jetbot_fastlivo/observer_follow.py": {
+      "bytes": 1873,
+      "sha256": "774209257ef39f7155c694bbdb3626c703e234b216cf88e42bdced27909e280f"
+    },
+    "isaac_sim/jetbot_fastlivo/operator_session.py": {
+      "bytes": 7937,
+      "sha256": "1225f45c303e3ae6dff5d0e1fa13afb0b8e0e196ec343a7b966a14f51c9d63e5"
+    },
+    "isaac_sim/jetbot_fastlivo/prepare_fixture_prior.py": {
+      "bytes": 3428,
+      "sha256": "1a8eafcec11662c4349794945a3ca1ce04ca23e2ad7da115697d85008b135c7f"
+    },
+    "isaac_sim/jetbot_fastlivo/prepare_scene.py": {
+      "bytes": 4828,
+      "sha256": "6b136ece031310f7c7d45c3791559b996e4646c61148d7040e893f7aa851535b"
+    },
+    "isaac_sim/jetbot_fastlivo/run_sim.py": {
+      "bytes": 6211,
+      "sha256": "9f0a9e0cba26838cab4126b07110ce637b69232713f9a114a357948ba8104ff8"
+    },
+    "isaac_sim/jetbot_fastlivo/scan_yaw_deskew.py": {
+      "bytes": 794,
+      "sha256": "05ed5a2e6f6e1eb5c85d89228842fda3c2767705d2088cfed638c36321744962"
+    },
+    "isaac_sim/jetbot_fastlivo/semantic_goal.py": {
+      "bytes": 1320,
+      "sha256": "740156fbe9e7542805fba2d73cf6f09408705d9f0953cdae6f9ec3e4ba4df97a"
+    },
+    "isaac_sim/jetbot_fastlivo/semantic_places.json": {
+      "bytes": 1617,
+      "sha256": "825aa7727e49a7d9a44bad620f8c36c290a88a23db957653f6e5fa1734c9cb06"
+    },
+    "isaac_sim/jetbot_fastlivo/sensor_bridge.py": {
+      "bytes": 22904,
+      "sha256": "b803cf76d6fdef43e9c12c90bf7ecb7f2a174c441a7c8d143c03348d0ef7b636"
+    },
+    "isaac_sim/jetbot_fastlivo/submit_goal.py": {
+      "bytes": 2537,
+      "sha256": "08f526a2c72f9c7278ecfd4de1be597adbab2ff124ba18f3fd77d40290658681"
+    },
+    "isaac_sim/jetbot_fastlivo/summarize_freeze_trial.py": {
+      "bytes": 2743,
+      "sha256": "de6f6ac82b9fc3fd4d4f51ee825ef04d007295c32d7f24523bee856b6866bcd5"
+    },
+    "isaac_sim/jetbot_fastlivo/supervise.py": {
+      "bytes": 9551,
+      "sha256": "66dae5c7742f42d0987bb57d129377dbd774569aaeb0d3629a37a64cbf57d7a0"
+    },
+    "isaac_sim/jetbot_fastlivo/validate_actuator.py": {
+      "bytes": 2174,
+      "sha256": "bacec2961bcea11e040de5ce8c4447cacf82f5fb0e4c4528da652b8a80ac4cff"
+    },
+    "isaac_sim/jetbot_fastlivo/validate_command_mux.py": {
+      "bytes": 3293,
+      "sha256": "7fad475b00043238286311f349cae4d67f0f212a202ac38c87b295b52c7f329e"
+    },
+    "isaac_sim/jetbot_fastlivo/validate_gate.py": {
+      "bytes": 4212,
+      "sha256": "e60396825b92f183a18fddda8ddf57022ae38513529000590c71eb077004bef2"
+    },
+    "isaac_sim/jetbot_fastlivo/validate_scaled_policy_contract.py": {
+      "bytes": 5128,
+      "sha256": "61561b223c36c84a1209e49946cfce05cb4f6f98e39c1bad33dcf5dc788d0808"
+    },
+    "isaac_sim/jetbot_fastlivo/validate_scan_geometry.py": {
+      "bytes": 2333,
+      "sha256": "207e813207b66a2d3781f6b6513de57d33aee365f10d27c36b298bd9fd0774aa"
+    },
+    "isaac_sim/jetbot_fastlivo/velocity_gate.py": {
+      "bytes": 7463,
+      "sha256": "ffd7854d0767fc560c17eecb8b836c573a556fb79a6f44fa52d0752b1a43b2e2"
+    },
+    "isaac_sim/jetbot_fastlivo/viewport_video.py": {
+      "bytes": 1662,
+      "sha256": "2a178bacda0956bfb28cf82513c2586d2fbfa2515982658f3901262755e832de"
+    },
+    "isaac_sim/jetbot_fastlivo/warehouse_aisle_video41.json": {
+      "bytes": 999,
+      "sha256": "dcc63c01d3037ae59aec9ddbf161258db432d9664171797a92d4f3e7a6e20c51"
+    },
+    "isaac_sim/jetbot_fastlivo/warehouse_aisle_video42.json": {
+      "bytes": 1039,
+      "sha256": "c0b0f672d22f57022dc806e9874f0e218c3a3e282adaf094c29f06dfb862fd50"
+    },
+    "isaac_sim/jetbot_fastlivo/warehouse_aisle_video43.json": {
+      "bytes": 1039,
+      "sha256": "c0b0f672d22f57022dc806e9874f0e218c3a3e282adaf094c29f06dfb862fd50"
+    },
+    "isaac_sim/jetbot_fastlivo/warehouse_asset_A_20261029.json": {
+      "bytes": 1000,
+      "sha256": "ae6e3e6365ee3b8615c95fad3e722036bb2a8a63622d64cb941f845fb81ff559"
+    },
+    "isaac_sim/jetbot_fastlivo/warehouse_asset_B_20261029.json": {
+      "bytes": 864,
+      "sha256": "1e7d9323f43ae34031d40ee0ce4eb09cd90f7d0376facc82975e29d566b53c76"
+    },
+    "isaac_sim/jetbot_fastlivo/warehouse_asset_B_arrival_20261029.json": {
+      "bytes": 956,
+      "sha256": "987c82c821085d16dd19584eae89e0f0467bef392cef3871012902f0fd1e110d"
+    },
+    "isaac_sim/jetbot_fastlivo/warehouse_asset_B_pose_20261029.json": {
+      "bytes": 1236,
+      "sha256": "ba246d73e635f8b4d49a0993611b3307f08d6a2a7f44a617836cb5d1074393db"
+    },
+    "isaac_sim/jetbot_fastlivo/warehouse_asset_B_precision_20261029.json": {
+      "bytes": 2266,
+      "sha256": "e3e9c08e47fff5e95ae344483967cfe6012def27de78c2beca165487f99d7659"
+    },
+    "isaac_sim/jetbot_fastlivo/warehouse_asset_B_safe_20261029.json": {
+      "bytes": 1652,
+      "sha256": "0264657197aa683807b19c85c502b192b9a0e6a81d01b0167111ec0788145595"
+    },
+    "isaac_sim/jetbot_fastlivo/warehouse_asset_C_20261029.json": {
+      "bytes": 1045,
+      "sha256": "ce47e3e27eddcffbd87c04484dd8515e871ad252f0f31c289d37639851e79362"
+    },
+    "isaac_sim/jetbot_fastlivo/warehouse_cmdstep040_BA_20261101.json": {
+      "bytes": 3652,
+      "sha256": "e696e3f2d0efe4ce697d61518c7cb8857758a2180a1c9438f8cefc21c1d11da7"
+    },
+    "isaac_sim/jetbot_fastlivo/warehouse_cmdstep040_C_20261101.json": {
+      "bytes": 3354,
+      "sha256": "b3c6bd886dc050b36740ddf5cc462825d54efefe468eeec4a7fc57ccf76d096f"
+    },
+    "isaac_sim/jetbot_fastlivo/warehouse_cmdstep040_precision_20261101.json": {
+      "bytes": 3180,
+      "sha256": "086c2bcdb4b019d1bcaeece936e22a0a6a6467aa7a2ad0c1835760c385e7b940"
+    },
+    "isaac_sim/jetbot_fastlivo/warehouse_diffnav_20261030.json": {
+      "bytes": 2882,
+      "sha256": "dc605a446fbe59f48c0dbdbf037eb1b0a16a23c5ecb305e44cccabcbe06ce90f"
+    },
+    "isaac_sim/jetbot_fastlivo/warehouse_diffnav_BA_20261030.json": {
+      "bytes": 3354,
+      "sha256": "c1bc0023edfdc18acda2440f919aefba7181afce7de4de518239a9606070a6e2"
+    },
+    "isaac_sim/jetbot_fastlivo/warehouse_diffnav_C_20261030.json": {
+      "bytes": 3056,
+      "sha256": "500e028ed888dd5f4217360a0d8652a2bec5a22808d00ab74a59f1998261df98"
+    },
+    "isaac_sim/jetbot_fastlivo/warehouse_native_deskew_ab.json": {
+      "bytes": 903,
+      "sha256": "30c6336d4389d2c94e17eb570898fe964e16ed249cbb022ac07def38586b1718"
+    },
+    "isaac_sim/jetbot_fastlivo/warehouse_precision_amcl_20261029.json": {
+      "bytes": 1688,
+      "sha256": "a42256b49dfdbc0fa0fb67b2685df5bbc2f1b4ccc7aacb33a56c2a16849c3e29"
+    },
+    "isaac_sim/jetbot_fastlivo/warehouse_precision_amcl_pose_20261029.json": {
+      "bytes": 1968,
+      "sha256": "ece3894c8d07fd9a0c303dc47cc0ef0b4a50046b444e4044daf19cb3316ff5c2"
+    },
+    "isaac_sim/jetbot_fastlivo/warehouse_precision_amcl_safe_20261029.json": {
+      "bytes": 2384,
+      "sha256": "7285531609514dd6161954ba312e688a408f1a361f7bd5bc23b4c04309660b74"
+    },
+    "isaac_sim/jetbot_fastlivo/warehouse_precision_control_20261029.json": {
+      "bytes": 1395,
+      "sha256": "c08cb7bd525eb0d1b04be1b5fb259a44ca18ae2c36387fa8c2c2a0f42f384caf"
+    },
+    "isaac_sim/jetbot_fastlivo/warehouse_precision_control_pose_20261029.json": {
+      "bytes": 1675,
+      "sha256": "dec2ee6cdcb5f8007b2df2fc2631ee1a658947db5bc984ccadf8add090aaf58d"
+    },
+    "isaac_sim/jetbot_fastlivo/warehouse_precision_control_safe_20261029.json": {
+      "bytes": 2091,
+      "sha256": "09a41bdc0030321a1e97d9e39daf3a7777dfe8fe25ee68806b5c2ceba54aaa28"
+    },
+    "isaac_sim/jetbot_fastlivo/warehouse_radius040_BA_20261101.json": {
+      "bytes": 3352,
+      "sha256": "b69aa2c5667858de9e79a33dd0c4a7f789a687c156fbffbc59c9e5f971391922"
+    },
+    "isaac_sim/jetbot_fastlivo/warehouse_radius040_BA_diagnostic_20261101.json": {
+      "bytes": 3572,
+      "sha256": "94a69b60377a150c1ec329306c0b1a6b54fed86076a51c425ef16b5b8fcfa2e9"
+    },
+    "isaac_sim/jetbot_fastlivo/warehouse_radius040_C_20261101.json": {
+      "bytes": 3054,
+      "sha256": "fbf3950ee3b4ef7d7f6517a8e218fabdf4b5f26e711332eb886725a12ce1382a"
+    },
+    "isaac_sim/jetbot_fastlivo/warehouse_radius040_precision_20261101.json": {
+      "bytes": 2880,
+      "sha256": "ffb20a014cd5d28323b24224d6518b2640ae9302e26a91886792e2de1721456a"
+    },
+    "isaac_sim/jetbot_fastlivo/warehouse_scaled_interface_20261029.json": {
+      "bytes": 2229,
+      "sha256": "891a3fca30c7052f979503becdcb327396382b36dae6e09c1b810a76d0be2a3f"
+    },
+    "isaac_sim/jetbot_fastlivo/warehouse_scaled_video48.json": {
+      "bytes": 1086,
+      "sha256": "17ea7b8915592402ecb93e0b4ef30dfd392919467b8939c6052a46cce0eda983"
+    },
+    "isaac_sim/jetbot_fastlivo/warehouse_scaled_video49.json": {
+      "bytes": 1086,
+      "sha256": "17ea7b8915592402ecb93e0b4ef30dfd392919467b8939c6052a46cce0eda983"
+    },
+    "isaac_sim/jetbot_fastlivo/warehouse_scaled_video50.json": {
+      "bytes": 1086,
+      "sha256": "17ea7b8915592402ecb93e0b4ef30dfd392919467b8939c6052a46cce0eda983"
+    },
+    "isaac_sim/jetbot_fastlivo/warehouse_scaled_video51.json": {
+      "bytes": 1086,
+      "sha256": "17ea7b8915592402ecb93e0b4ef30dfd392919467b8939c6052a46cce0eda983"
+    },
+    "isaac_sim/jetbot_fastlivo/warehouse_scaled_video52.json": {
+      "bytes": 1086,
+      "sha256": "d88c9a6544a496859d9be3d85a832f2178963c86847a36600d92707993f84747"
+    },
+    "isaac_sim/jetbot_fastlivo/warehouse_scaled_video53.json": {
+      "bytes": 1086,
+      "sha256": "d88c9a6544a496859d9be3d85a832f2178963c86847a36600d92707993f84747"
+    },
+    "isaac_sim/jetbot_fastlivo/warehouse_semantic_maneuver_20261112.json": {
+      "bytes": 7777,
+      "sha256": "8b5aad339de4eca52011c81065e72f97381e41be5bf077f257723a61a4437f78"
+    },
+    "isaac_sim/jetbot_fastlivo/warehouse_semantic_oracle_20261112.json": {
+      "bytes": 5515,
+      "sha256": "e97beac9fc238c6eebf1d4d427b1ab67111fee72ce83346063a42006b69188b2"
+    },
+    "isaac_sim/jetbot_fastlivo/warehouse_semantic_relational_20261112.json": {
+      "bytes": 7593,
+      "sha256": "3f6575304244affde625ad9b9574aa4d2e82974bfd49e402f64b6f5605370412"
+    },
+    "isaac_sim/jetbot_fastlivo/warehouse_showcase_AB_20261029.json": {
+      "bytes": 2956,
+      "sha256": "96108cb289c49f18c51f87fd8e75fefde6752928970aed990b09e9e8d9205762"
+    },
+    "isaac_sim/jetbot_fastlivo/warehouse_showcase_AB_light_20261029.json": {
+      "bytes": 3058,
+      "sha256": "6709bfc1a3f6cf4deb8b2f6e236b06f2625a085986d883b3d5ba8eae50a6bcc6"
+    },
+    "isaac_sim/jetbot_fastlivo/warehouse_showcase_BA_20261029.json": {
+      "bytes": 2757,
+      "sha256": "e73c035f348de7b4701116b7ca996d00d9da14c1921a529c9a923a0b33092bdc"
+    },
+    "isaac_sim/jetbot_fastlivo/warehouse_soft040_BA_20261101.json": {
+      "bytes": 3648,
+      "sha256": "bc60c10c05ee94744e2bdfeb449f0306ad1753ffaf19fabbf19033067408290b"
+    },
+    "isaac_sim/jetbot_fastlivo/warehouse_soft040_C_20261101.json": {
+      "bytes": 3350,
+      "sha256": "6c34fb7989b2da891a39b8de0a0f33c9b3bcac34f40e4bc168e4d06f02b64b0a"
+    },
+    "isaac_sim/jetbot_fastlivo/warehouse_soft040_precision_20261101.json": {
+      "bytes": 3176,
+      "sha256": "5f88d33a74ff43eb6ec0694a6cd6ea9fd2c9eada16834fef1b159f0fad110b45"
+    },
+    "rl/README_ISAAC_PPO_DEPLOYMENT.md": {
+      "bytes": 8395,
+      "sha256": "35f62f9107c4329415211dcdf556824b4ab42683aecda2996fea52525c7a4855"
+    },
+    "rl/checkpoints/jetbot_ppo_best_policy.pt": {
+      "bytes": 290995,
+      "sha256": "92ec05d0085a52a8e02985c39f9dc66149194f2382c9d91b544641534a18eb47"
+    },
+    "rl/deploy_ppo_policy.py": {
+      "bytes": 11322,
+      "sha256": "71f1019d1bc7a1fd5c25c2befdc68441b991c6efc62de30f7952064e0388d0dc"
+    },
+    "rl/deployment/policy_metadata.json": {
+      "bytes": 2433,
+      "sha256": "4978281198e5a67ae61270753149cf40ad5148cb6f5640c1fe04f26378bf3323"
+    },
+    "rl/deployment/policy_transport.py": {
+      "bytes": 2291,
+      "sha256": "400c87c18c054d18a63daa9afcc573f18cfcb038e2e87305bf438893838fb9f3"
+    },
+    "rl/deployment/ppo_policy_core.py": {
+      "bytes": 10664,
+      "sha256": "92dbd77ddbe4773109e47f043afff68f5b4a062cdf06d55742a7b3b15fbeaa41"
+    },
+    "rl/deployment/test_policy_transport.py": {
+      "bytes": 2826,
+      "sha256": "c6bdf35dbdcabab1c1375678efca4d962d7280a98334e26bdb929fea2aa4357a"
+    },
+    "rl/deployment/test_ppo_policy_core.py": {
+      "bytes": 2745,
+      "sha256": "a7522f1b059bef4414454c1a14fe63457fb54cc79d0796a6a84fbf1ce19fc433"
+    },
+    "rl/run_ppo_policy.sh": {
+      "bytes": 543,
+      "sha256": "9dbe33f68d53c9fd41f9776346d522ba9f2ede4042ce9ec56ac72df45396c571"
+    },
+    "tools/replay_ppo_scan_readonly.py": {
+      "bytes": 4946,
+      "sha256": "5c23a12018da07625be510fc709bf0510440b6dbcba9f31345b8260d6709e626"
+    },
+    "tools/validate_ppo_transport_ros.py": {
+      "bytes": 8133,
+      "sha256": "1bcfacaeb2052d8fe3c49f2555f654e30442c945a6e74ab038096775286b3503"
+    }
+  }
+}
