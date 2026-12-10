@@ -1,0 +1,1 @@
+PASS: train/eval split contains 24/6 fixtures; 256 jittered routes and box footprints remain on free fixed-map cells.

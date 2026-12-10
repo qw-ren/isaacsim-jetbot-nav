@@ -1,0 +1,367 @@
+{
+  "transport_passed": true,
+  "native_runs": [
+    {
+      "case": "ppo_native_short_20261210_01",
+      "runner": {
+        "exit_code": 1,
+        "error": null,
+        "elapsed_wall_s": 164.55084104600002,
+        "children": [
+          {
+            "pid": 6573,
+            "exit_code": 0
+          },
+          {
+            "pid": 7152,
+            "exit_code": 0
+          },
+          {
+            "pid": 7153,
+            "exit_code": 0
+          },
+          {
+            "pid": 7154,
+            "exit_code": 0
+          },
+          {
+            "pid": 7328,
+            "exit_code": 0
+          },
+          {
+            "pid": 7329,
+            "exit_code": 1
+          },
+          {
+            "pid": 7330,
+            "exit_code": 0
+          },
+          {
+            "pid": 7334,
+            "exit_code": 0
+          },
+          {
+            "pid": 7336,
+            "exit_code": 0
+          },
+          {
+            "pid": 7337,
+            "exit_code": 0
+          },
+          {
+            "pid": 7343,
+            "exit_code": 0
+          },
+          {
+            "pid": 7348,
+            "exit_code": 0
+          },
+          {
+            "pid": 7349,
+            "exit_code": 0
+          },
+          {
+            "pid": 7352,
+            "exit_code": 0
+          },
+          {
+            "pid": 7357,
+            "exit_code": 0
+          },
+          {
+            "pid": 7359,
+            "exit_code": 0
+          },
+          {
+            "pid": 7360,
+            "exit_code": 0
+          }
+        ],
+        "power_operation": false
+      },
+      "navigation": {
+        "passed": false,
+        "goal": [
+          2.5,
+          6.0,
+          0.0
+        ],
+        "goals": [
+          [
+            2.5,
+            6.0,
+            0.0
+          ]
+        ],
+        "action": "NavigateToPose",
+        "truth_input": false,
+        "velocity_publisher": false,
+        "initial_pose_source": "declared CAD scene spawn, one initialization only",
+        "scope": "JetBot FAST-LIVO + AMCL + native Nav2 configured route",
+        "start_map_pose": [
+          -0.0010594478723881138,
+          5.996718389436423
+        ],
+        "native_status": 6,
+        "final_map_pose": [
+          2.4664628184748536,
+          5.994114244145913
+        ],
+        "estimated_goal_error_m": 0.03404973812857509,
+        "gate": {
+          "wall": 497.473914539,
+          "sim": 21.369999522,
+          "armed": true,
+          "reason": "ENABLED",
+          "fault": null,
+          "output": [
+            0.0,
+            0.0
+          ],
+          "predicted_clearance_m": 2.972603321075439,
+          "scan_stamp": 21.259998328000002,
+          "stream_wall_ages": {
+            "clock": 0.026375959999995757,
+            "odom": 0.19542285099998935,
+            "scan": 0.11920392199999696,
+            "input": 0.031401225000024624
+          },
+          "raw_candidate": [
+            0.0,
+            0.0
+          ],
+          "clipped_candidate": [
+            0.0,
+            0.0
+          ]
+        },
+        "expected_native_status": 4,
+        "navigation_succeeded": false
+      },
+      "policy": {
+        "fault": null,
+        "inferences": 81,
+        "proposals": 1528,
+        "computation_stamp": 21.309999524000002,
+        "heartbeat_wall_hz": 20.0,
+        "inference_sim_hz": 5.0,
+        "path_max_age_sim_s": 2.0,
+        "wall": 497.46515957,
+        "checkpoint_sha256": "1951372b935e8932083704b964c2d3daedb6b02cef202aacd77a31a8677a13a1",
+        "contract_id": "jetbot.ppo.native_scan_fraction_v2",
+        "experimental_simulation_candidate": true
+      },
+      "gate": {
+        "fault": null,
+        "last_reason": "DISARMED",
+        "runtime_error": null,
+        "shutdown_zero_published": true,
+        "automatic_rearm": false,
+        "simulation_only": true
+      },
+      "capture": {
+        "counts": {
+          "tf_static": 1,
+          "clock": 1072,
+          "scan": 178,
+          "odom": 944,
+          "tf": 1099,
+          "gate_output": 2063,
+          "policy_proposal": 1609,
+          "gate_input": 2013,
+          "path": 75,
+          "nav2_proposal": 1530
+        },
+        "aligned_samples": 149,
+        "missing_tf_samples": 1,
+        "published_topics": [],
+        "truth_subscriptions": [],
+        "ros_domain_id": "51",
+        "python": "3.10.15",
+        "schema": "jetbot.ppo_capture.v1",
+        "ranges": "original float values; nonfinite null with per-beam invalid_encoding",
+        "capture_source": "actual sensor_bridge ROS topics; Nav2 drives; PPO not selected"
+      }
+    },
+    {
+      "case": "ppo_native_A_20261210_01",
+      "runner": {
+        "exit_code": 1,
+        "error": null,
+        "elapsed_wall_s": 161.939914455,
+        "children": [
+          {
+            "pid": 8329,
+            "exit_code": 0
+          },
+          {
+            "pid": 8856,
+            "exit_code": 0
+          },
+          {
+            "pid": 8857,
+            "exit_code": 0
+          },
+          {
+            "pid": 8858,
+            "exit_code": 0
+          },
+          {
+            "pid": 9039,
+            "exit_code": 0
+          },
+          {
+            "pid": 9040,
+            "exit_code": 1
+          },
+          {
+            "pid": 9041,
+            "exit_code": 0
+          },
+          {
+            "pid": 9042,
+            "exit_code": 0
+          },
+          {
+            "pid": 9043,
+            "exit_code": 0
+          },
+          {
+            "pid": 9046,
+            "exit_code": 0
+          },
+          {
+            "pid": 9050,
+            "exit_code": 0
+          },
+          {
+            "pid": 9053,
+            "exit_code": 0
+          },
+          {
+            "pid": 9057,
+            "exit_code": 0
+          },
+          {
+            "pid": 9058,
+            "exit_code": 0
+          },
+          {
+            "pid": 9063,
+            "exit_code": 0
+          },
+          {
+            "pid": 9067,
+            "exit_code": 0
+          },
+          {
+            "pid": 9070,
+            "exit_code": 0
+          }
+        ],
+        "power_operation": false
+      },
+      "navigation": {
+        "passed": false,
+        "goal": [
+          4.5,
+          6.0,
+          0.0
+        ],
+        "goals": [
+          [
+            4.5,
+            6.0,
+            0.0
+          ]
+        ],
+        "action": "NavigateToPose",
+        "truth_input": false,
+        "velocity_publisher": false,
+        "initial_pose_source": "declared CAD scene spawn, one initialization only",
+        "scope": "JetBot FAST-LIVO + AMCL + native Nav2 configured route",
+        "start_map_pose": [
+          -0.0022527153179027473,
+          5.996732404477243
+        ],
+        "native_status": 6,
+        "final_map_pose": [
+          1.566610059377359,
+          5.8571186092352665
+        ],
+        "estimated_goal_error_m": 2.93686765714306,
+        "gate": {
+          "wall": 696.698627813,
+          "sim": 21.669999516,
+          "armed": false,
+          "reason": "PREDICTED_SCAN_CLEARANCE",
+          "fault": "PREDICTED_SCAN_CLEARANCE",
+          "output": [
+            0.0,
+            0.0
+          ],
+          "predicted_clearance_m": null,
+          "scan_stamp": 21.489998321,
+          "stream_wall_ages": {
+            "odom": 0.056022487999939585,
+            "clock": 0.04130547700003717,
+            "scan": 0.4126402210000606,
+            "input": 0.010598378000054254
+          },
+          "raw_candidate": [
+            0.05005893707275391,
+            0.569355833530426
+          ],
+          "clipped_candidate": null
+        },
+        "expected_native_status": 4,
+        "navigation_succeeded": false
+      },
+      "policy": {
+        "fault": null,
+        "inferences": 83,
+        "proposals": 1616,
+        "computation_stamp": 21.689999515,
+        "heartbeat_wall_hz": 20.0,
+        "inference_sim_hz": 5.0,
+        "path_max_age_sim_s": 2.0,
+        "wall": 696.952307342,
+        "checkpoint_sha256": "1951372b935e8932083704b964c2d3daedb6b02cef202aacd77a31a8677a13a1",
+        "contract_id": "jetbot.ppo.native_scan_fraction_v2",
+        "experimental_simulation_candidate": true
+      },
+      "gate": {
+        "fault": "PREDICTED_SCAN_CLEARANCE",
+        "last_reason": "DISARMED",
+        "runtime_error": null,
+        "shutdown_zero_published": true,
+        "automatic_rearm": false,
+        "simulation_only": true
+      },
+      "capture": {
+        "counts": {
+          "tf_static": 1,
+          "clock": 1086,
+          "scan": 179,
+          "odom": 958,
+          "tf": 1117,
+          "gate_output": 2165,
+          "policy_proposal": 1698,
+          "gate_input": 2078,
+          "path": 79,
+          "nav2_proposal": 1612
+        },
+        "aligned_samples": 151,
+        "missing_tf_samples": 0,
+        "published_topics": [],
+        "truth_subscriptions": [],
+        "ros_domain_id": "51",
+        "python": "3.10.15",
+        "schema": "jetbot.ppo_capture.v1",
+        "ranges": "original float values; nonfinite null with per-beam invalid_encoding",
+        "capture_source": "actual sensor_bridge ROS topics; Nav2 drives; PPO not selected"
+      }
+    }
+  ],
+  "power_operation": false
+}

@@ -1,0 +1,2 @@
+# Immutable received source: preserve bytes and original CRLF for its SHA manifest.
+experiments/ppo_native_20261210/source/** -text -whitespace

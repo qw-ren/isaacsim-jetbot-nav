@@ -275,6 +275,8 @@ class PerceptionNode(Node):
             estimate_sizes=False,
         )
 
+        # Pipeline defaults are not the actual acquisition frame label.
+        result.camera_frame_id = image_msg.header.frame_id
         det_payload = {
             "stamp": result.stamp,
             "frame_id": image_msg.header.frame_id,
@@ -293,6 +295,11 @@ class PerceptionNode(Node):
             self.pose_pub.publish(String(data=json.dumps(json_finite(pose_payload), ensure_ascii=False, allow_nan=False)))
         self.sequence += 1
         planar_payload = planar_observations(result, self.session_id, self.sequence)
+        if T_map_base is not None:
+            planar_payload["diagnostics"].update(
+                T_output_camera_optical=(T_map_base @ self.pipeline.localizer.T_base_camera).tolist(),
+                pose_frame_id=self.map_frame, pose_stamp=stamp,
+                pose_source="acquisition_time_estimated_tf")
         planar_payload["model"] = getattr(self, "model_identity", None)
         planar_payload["time_domain"] = "ros_sim" if self.get_parameter("use_sim_time").value else "ros_system"
         self.planar_pub.publish(String(data=json.dumps(

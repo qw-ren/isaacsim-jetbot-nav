@@ -1,0 +1,27 @@
+{
+  "handoff_manifest_sha256": "322d1b1d115311b4b45dde48606fd74cef2d0b5f50c746a8f61dc731986818d2",
+  "handoff_files_verified": 552,
+  "source_state": {
+    "repository": "https://github.com/qw-ren/isaacsim-jetbot-nav",
+    "branch": "handoff/ppo-runtime-20261208",
+    "published_source_commit": "b14d2f6b82b74e3ad4a8b03e0fa2ebd708245453",
+    "runtime_baseline": "ade652f",
+    "new_capture_tools": "included source/tools and cloud runtime; not yet committed when captured",
+    "cloud_runtime": "runtime/ and per-run source/ are exact capture copies; source/ contains frozen policy and helpers",
+    "ppo_selected_in_recorded_runs": false,
+    "checkpoint_sha256": "92ec05d0085a52a8e02985c39f9dc66149194f2382c9d91b544641534a18eb47"
+  },
+  "isaac_source_directory": "jetbot-pr8-isaac-online-ppo-20261205",
+  "isaac_trainer_sha256": "c69ad5d255339612c4a9dee5ddf8840573432456ec40cbe11665ba432316cdfd",
+  "frozen_checkpoint_sha256": "92ec05d0085a52a8e02985c39f9dc66149194f2382c9d91b544641534a18eb47",
+  "original_sources_modified": false,
+  "cloud_test_fix": {
+    "date": "2026-12-10",
+    "parent_package": "PPO_TEAM_HANDOFF_20261208",
+    "parent_archive_sha256": "eb9a78dee432c734c8a7ff46c0ee15e3240f0eba9bbc88730c9ec91895ab7fd9",
+    "changed_test": "tests/test_candidate_node.py",
+    "reason": "The -I subprocess discards Isaac python.sh runtime dependency paths; explicitly preserve external paths while excluding project paths and assert flat ppo_policy_core is unavailable.",
+    "training_policy_encoder_and_guards_unchanged": true,
+    "new_training_performed": false
+  }
+}

@@ -1,0 +1,20 @@
+test_deployment_imports_without_flat_module_path (test_candidate_node.CandidateNodeTests.test_deployment_imports_without_flat_module_path) ... ok
+test_invalid_scan_wrong_frame_and_stale_odom_stop (test_candidate_node.CandidateNodeTests.test_invalid_scan_wrong_frame_and_stale_odom_stop) ... ok
+test_new_partial_close_return_cancels_cached_action_immediately (test_candidate_node.CandidateNodeTests.test_new_partial_close_return_cancels_cached_action_immediately) ... ok
+test_partial_input_heartbeat_keeps_original_computation_stamp (test_candidate_node.CandidateNodeTests.test_partial_input_heartbeat_keeps_original_computation_stamp) ... ok
+test_action_limits_match_current_case_wheel_constraints (test_native_contract.NativeContractTests.test_action_limits_match_current_case_wheel_constraints) ... ok
+test_close_observed_return_survives_invalid_neighbor (test_native_contract.NativeContractTests.test_close_observed_return_survives_invalid_neighbor) ... ok
+test_complete_encoding_matches_frozen_and_reversed_geometry (test_native_contract.NativeContractTests.test_complete_encoding_matches_frozen_and_reversed_geometry) ... ok
+test_measured_mask_training_and_inference_are_identical (test_native_contract.NativeContractTests.test_measured_mask_training_and_inference_are_identical) ... ok
+test_metadata_boundary_and_nonfinite_state_are_rejected (test_native_contract.NativeContractTests.test_metadata_boundary_and_nonfinite_state_are_rejected) ... ok
+test_missing_sector_is_zero_not_maximum_range (test_native_contract.NativeContractTests.test_missing_sector_is_zero_not_maximum_range) ... ok
+test_original_checkpoint_is_never_accepted_as_v2 (test_native_contract.NativeContractTests.test_original_checkpoint_is_never_accepted_as_v2) ... ok
+test_terminal_controller_requires_full_sectors_and_stops_at_goal (test_native_contract.NativeContractTests.test_terminal_controller_requires_full_sectors_and_stops_at_goal) ... ok
+test_training_bank_cannot_load_holdout (test_native_contract.NativeContractTests.test_training_bank_cannot_load_holdout) ... ok
+test_development_does_not_consume_training_mask_rng (test_training_loop.TrainingLoopTests.test_development_does_not_consume_training_mask_rng) ... ok
+test_real_optimizer_checkpoint_and_resume_orchestration (test_training_loop.TrainingLoopTests.test_real_optimizer_checkpoint_and_resume_orchestration) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 12.512s
+
+OK

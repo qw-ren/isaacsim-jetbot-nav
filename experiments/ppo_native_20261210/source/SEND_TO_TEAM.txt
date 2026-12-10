@@ -1,0 +1,3 @@
+可直接转发：
+
+PPO 原生缺测适配交接包已整理好，请先看 HANDOFF.md 和 README.md。当前尚无新训练权重；请在团队已有 Isaac Sim／ROS 环境运行真实 PhysX 训练、固定候选后的回放与隔离 ROS transport，再在使用 FAST-LIVO/AMCL 估计反馈的 PPO CASE 验收货架、A/B 和 C 停车／恢复。原始交接数据无需重新整理。

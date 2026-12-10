@@ -1,0 +1,18 @@
+test_bad_clock_does_not_initialize_action (test_policy_transport.TransportTests.test_bad_clock_does_not_initialize_action) ... ok
+test_bounded_wall_hold_and_invalidation (test_policy_transport.TransportTests.test_bounded_wall_hold_and_invalidation) ... ok
+test_expired_command_cannot_be_retimestamped (test_policy_transport.TransportTests.test_expired_command_cannot_be_retimestamped) ... ok
+test_pause_detected_despite_repeated_clock_packets (test_policy_transport.TransportTests.test_pause_detected_despite_repeated_clock_packets) ... ok
+test_policy_disappearance_still_expires_original_lease (test_policy_transport.TransportTests.test_policy_disappearance_still_expires_original_lease) ... ok
+test_reverse_clock_latches_until_new_instance (test_policy_transport.TransportTests.test_reverse_clock_latches_until_new_instance) ... ok
+test_slow_sim_renews_lease_without_faster_model_or_new_stamps (test_policy_transport.TransportTests.test_slow_sim_renews_lease_without_faster_model_or_new_stamps) ... ok
+test_checkpoint_load_and_actor_shape (test_ppo_policy_core.PolicyCoreTests.test_checkpoint_load_and_actor_shape) ... ok
+test_current_3x_case_is_accepted_and_legacy_1x_is_rejected (test_ppo_policy_core.PolicyCoreTests.test_current_3x_case_is_accepted_and_legacy_1x_is_rejected) ... ok
+test_ideal_scan_encoding_matches_training_shape (test_ppo_policy_core.PolicyCoreTests.test_ideal_scan_encoding_matches_training_shape) ... ok
+test_path_lookahead_and_remaining (test_ppo_policy_core.PolicyCoreTests.test_path_lookahead_and_remaining) ... ok
+test_physical_action_stops_at_minus_one (test_ppo_policy_core.PolicyCoreTests.test_physical_action_stops_at_minus_one) ... ok
+test_unknown_ray_marks_sector_unknown (test_ppo_policy_core.PolicyCoreTests.test_unknown_ray_marks_sector_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.011s
+
+OK

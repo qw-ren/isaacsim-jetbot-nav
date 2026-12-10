@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-10",
+  "scope": "Windows offline checks with a no-site-packages venv and external runtime dependencies; NOT live Isaac or ROS validation",
+  "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:09:58) [MSC v.1929 64 bit (AMD64)]",
+  "original_cloud_failure_reproduced": true,
+  "original_failure": "ModuleNotFoundError: numpy in isolated subprocess",
+  "checks": [
+    {
+      "name": "runtime_path_only_tests",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "normal_tests",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "frozen_tests",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "name": "fixture_check",
+      "exit_code": 0,
+      "passed": true
+    }
+  ],
+  "new_training_performed": false,
+  "live_cloud_verification": "pending"
+}

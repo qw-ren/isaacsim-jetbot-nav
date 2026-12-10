@@ -126,3 +126,24 @@ def test_pipeline_respects_actual_target_and_base_frames_without_boxes():
         assert result.frame_id == result.objects[0].frame_id == target
         assert abs(result.objects[0].position[0] - local.objects[0].position[0] - 10.) < 1e-9
         assert result.objects[0].size_estimate is None
+
+
+def test_association_evidence_keeps_same_frame_bbox_and_unconfirmed_detections():
+    result = sample()
+    result.image_size = (320, 240)
+    result.detections = [Detection2D(2, 'box', .9, (0., 20., 25., 60.), 1.5),
+                         Detection2D(5, 'cart', .6, (40., 30., 80., 90.), 1.5)]
+    result.objects[0].localization.n_points = 42
+    wire = planar_observations(result, 'run', 1)
+    evidence = wire['diagnostics']
+    assert evidence['navigation_input'] is False
+    assert evidence['image_size'] == [320, 240]
+    assert evidence['detections'][0]['track_id'] == 7
+    assert evidence['detections'][0]['localization']['n_points'] == 42
+    assert evidence['detections'][0]['bbox'] == [0., 20., 25., 60.]
+    assert evidence['detections'][1]['output_status'] == 'not_localized'
+    result.objects[0].track_id = None
+    wire = planar_observations(result, 'run', 2)
+    assert wire['objects'] == []
+    assert wire['diagnostics']['detections'][0]['output_status'] == 'unconfirmed_track'
+    validate_message(json.loads(json.dumps(wire, allow_nan=False)), 'chassis')

@@ -1,0 +1,302 @@
+{
+  "evaluation": {
+    "complete": {
+      "tag": "complete_development",
+      "episodes": [
+        {
+          "id": "new_eval_0000",
+          "status": "goal_reached",
+          "reward": 39.98,
+          "steps": 79,
+          "minimum_clearance_m": 0.4406029915809631,
+          "final_goal_distance_m": 0.04801553283924746,
+          "travel_sign": -1,
+          "group": "single",
+          "lane": "orig"
+        },
+        {
+          "id": "new_eval_0001",
+          "status": "clearance_stop",
+          "reward": -49.9648966547837,
+          "steps": 33,
+          "minimum_clearance_m": 0.037683758735656714,
+          "final_goal_distance_m": 2.1291966004794767,
+          "travel_sign": -1,
+          "group": "single",
+          "lane": "adj"
+        },
+        {
+          "id": "new_eval_0002",
+          "status": "goal_reached",
+          "reward": 40.0422127290171,
+          "steps": 67,
+          "minimum_clearance_m": 0.2693928813934326,
+          "final_goal_distance_m": 0.04815559765413236,
+          "travel_sign": -1,
+          "group": "single",
+          "lane": "adj"
+        },
+        {
+          "id": "new_eval_0003",
+          "status": "goal_reached",
+          "reward": 39.99503295898439,
+          "steps": 111,
+          "minimum_clearance_m": 0.3078358507156372,
+          "final_goal_distance_m": 0.040999263110736525,
+          "travel_sign": 1,
+          "group": "stagger",
+          "lane": "adj"
+        },
+        {
+          "id": "new_eval_0004",
+          "status": "goal_reached",
+          "reward": 39.98,
+          "steps": 73,
+          "minimum_clearance_m": 0.3893163537979126,
+          "final_goal_distance_m": 0.0437682892422559,
+          "travel_sign": 1,
+          "group": "single",
+          "lane": "adj"
+        },
+        {
+          "id": "new_eval_0005",
+          "status": "goal_reached",
+          "reward": 39.99466339679785,
+          "steps": 102,
+          "minimum_clearance_m": 0.30861369132995603,
+          "final_goal_distance_m": 0.043077102782167025,
+          "travel_sign": -1,
+          "group": "stagger",
+          "lane": "adj"
+        },
+        {
+          "id": "new_eval_0006",
+          "status": "goal_reached",
+          "reward": 40.02059575328374,
+          "steps": 76,
+          "minimum_clearance_m": 0.10605425000190732,
+          "final_goal_distance_m": 0.0422300668614636,
+          "travel_sign": 1,
+          "group": "single",
+          "lane": "orig"
+        },
+        {
+          "id": "new_eval_0007",
+          "status": "goal_reached",
+          "reward": 39.98,
+          "steps": 111,
+          "minimum_clearance_m": 0.21816096067428586,
+          "final_goal_distance_m": 0.043050476798713676,
+          "travel_sign": 1,
+          "group": "stagger",
+          "lane": "adj"
+        },
+        {
+          "id": "new_eval_0008",
+          "status": "goal_reached",
+          "reward": 40.02649069281029,
+          "steps": 110,
+          "minimum_clearance_m": 0.310054395198822,
+          "final_goal_distance_m": 0.04913160045399748,
+          "travel_sign": 1,
+          "group": "stagger",
+          "lane": "adj"
+        },
+        {
+          "id": "new_eval_0009",
+          "status": "goal_reached",
+          "reward": 40.01102951049807,
+          "steps": 110,
+          "minimum_clearance_m": 0.3536758756637573,
+          "final_goal_distance_m": 0.043652218173501234,
+          "travel_sign": 1,
+          "group": "same",
+          "lane": "orig"
+        },
+        {
+          "id": "new_eval_0010",
+          "status": "goal_reached",
+          "reward": 40.03405760644954,
+          "steps": 116,
+          "minimum_clearance_m": 0.19442555665969846,
+          "final_goal_distance_m": 0.04759719781589574,
+          "travel_sign": 1,
+          "group": "same",
+          "lane": "adj"
+        },
+        {
+          "id": "new_eval_0011",
+          "status": "goal_reached",
+          "reward": 40.00562289750242,
+          "steps": 113,
+          "minimum_clearance_m": 0.30657360315322874,
+          "final_goal_distance_m": 0.04629758766170101,
+          "travel_sign": 1,
+          "group": "same",
+          "lane": "orig"
+        }
+      ],
+      "counts": {
+        "goal_reached": 11,
+        "clearance_stop": 1,
+        "collision": 0,
+        "timeout": 0
+      },
+      "goal_rate": 0.9166666666666666,
+      "mean_clearance_m": 0.27019918074210486
+    },
+    "measured_mask": {
+      "tag": "measured_mask_development",
+      "episodes": [
+        {
+          "id": "new_eval_0000",
+          "status": "clearance_stop",
+          "reward": -50.79799651493436,
+          "steps": 74,
+          "minimum_clearance_m": 0.012073132991790747,
+          "final_goal_distance_m": 1.9934727868886644,
+          "travel_sign": -1,
+          "group": "single",
+          "lane": "orig"
+        },
+        {
+          "id": "new_eval_0001",
+          "status": "clearance_stop",
+          "reward": -50.29430218803136,
+          "steps": 95,
+          "minimum_clearance_m": 0.05854463934898374,
+          "final_goal_distance_m": 1.6146403140257353,
+          "travel_sign": -1,
+          "group": "single",
+          "lane": "adj"
+        },
+        {
+          "id": "new_eval_0002",
+          "status": "goal_reached",
+          "reward": 40.066130992597664,
+          "steps": 59,
+          "minimum_clearance_m": 0.421274516582489,
+          "final_goal_distance_m": 0.037325282565720715,
+          "travel_sign": -1,
+          "group": "single",
+          "lane": "adj"
+        },
+        {
+          "id": "new_eval_0003",
+          "status": "goal_reached",
+          "reward": 40.06469580808464,
+          "steps": 102,
+          "minimum_clearance_m": 0.2996828293800354,
+          "final_goal_distance_m": 0.028205228905653724,
+          "travel_sign": 1,
+          "group": "stagger",
+          "lane": "adj"
+        },
+        {
+          "id": "new_eval_0004",
+          "status": "goal_reached",
+          "reward": 40.0352487994505,
+          "steps": 210,
+          "minimum_clearance_m": 0.10810366630554197,
+          "final_goal_distance_m": 0.04180583774056493,
+          "travel_sign": 1,
+          "group": "single",
+          "lane": "adj"
+        },
+        {
+          "id": "new_eval_0005",
+          "status": "clearance_stop",
+          "reward": -50.571305482796795,
+          "steps": 105,
+          "minimum_clearance_m": 0.02688211560249326,
+          "final_goal_distance_m": 1.9360089800276268,
+          "travel_sign": -1,
+          "group": "stagger",
+          "lane": "adj"
+        },
+        {
+          "id": "new_eval_0006",
+          "status": "goal_reached",
+          "reward": 40.044655196230856,
+          "steps": 73,
+          "minimum_clearance_m": 0.08503717541694639,
+          "final_goal_distance_m": 0.04838629365560764,
+          "travel_sign": 1,
+          "group": "single",
+          "lane": "orig"
+        },
+        {
+          "id": "new_eval_0007",
+          "status": "goal_reached",
+          "reward": 40.21209900117091,
+          "steps": 91,
+          "minimum_clearance_m": 0.31431314706802366,
+          "final_goal_distance_m": 0.04820565906506744,
+          "travel_sign": 1,
+          "group": "stagger",
+          "lane": "adj"
+        },
+        {
+          "id": "new_eval_0008",
+          "status": "goal_reached",
+          "reward": 40.00064305418216,
+          "steps": 107,
+          "minimum_clearance_m": 0.24678811788558958,
+          "final_goal_distance_m": 0.029315273396015515,
+          "travel_sign": 1,
+          "group": "stagger",
+          "lane": "adj"
+        },
+        {
+          "id": "new_eval_0009",
+          "status": "goal_reached",
+          "reward": 40.104042510986325,
+          "steps": 104,
+          "minimum_clearance_m": 0.3450461959838867,
+          "final_goal_distance_m": 0.04527604653222741,
+          "travel_sign": 1,
+          "group": "same",
+          "lane": "orig"
+        },
+        {
+          "id": "new_eval_0010",
+          "status": "clearance_stop",
+          "reward": -49.93976950161022,
+          "steps": 54,
+          "minimum_clearance_m": 0.03867224216461179,
+          "final_goal_distance_m": 2.408327066805458,
+          "travel_sign": 1,
+          "group": "same",
+          "lane": "adj"
+        },
+        {
+          "id": "new_eval_0011",
+          "status": "clearance_stop",
+          "reward": -49.95320744114523,
+          "steps": 17,
+          "minimum_clearance_m": 0.03209013104438779,
+          "final_goal_distance_m": 5.536010573382232,
+          "travel_sign": 1,
+          "group": "same",
+          "lane": "orig"
+        }
+      ],
+      "counts": {
+        "goal_reached": 7,
+        "clearance_stop": 5,
+        "collision": 0,
+        "timeout": 0
+      },
+      "goal_rate": 0.5833333333333334,
+      "mean_clearance_m": 0.16570899248123164
+    }
+  },
+  "score": [
+    0.5833333333333334,
+    0.75,
+    0.0,
+    -0.25,
+    0.0
+  ],
+  "scope": "initial weights on V2 complete/masked development; not a deployable V2 model"
+}

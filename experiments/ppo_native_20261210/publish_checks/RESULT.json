@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-10",
+  "component_regression_reported": 219,
+  "local_asset_checks_skipped": 3,
+  "semantic_io_tests": 14,
+  "candidate_tests": 15,
+  "frozen_policy_transport_tests": 13,
+  "received_source_manifest_files": 115,
+  "selected_python_syntax_files": 67,
+  "all_passed": true,
+  "actual_simulation_rerun_during_publication": false,
+  "scope": "Publication regression only; cloud navigation remains not accepted; see cloud validation report"
+}

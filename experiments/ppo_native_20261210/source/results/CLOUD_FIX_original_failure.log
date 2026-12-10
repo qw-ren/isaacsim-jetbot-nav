@@ -1,0 +1,22 @@
+test_deployment_imports_without_flat_module_path (test_candidate_node.CandidateNodeTests.test_deployment_imports_without_flat_module_path) ... FAIL
+
+======================================================================
+FAIL: test_deployment_imports_without_flat_module_path (test_candidate_node.CandidateNodeTests.test_deployment_imports_without_flat_module_path)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\!jetbot\PPO_TEAM_HANDOFF_20261208\tests\test_candidate_node.py", line 85, in test_deployment_imports_without_flat_module_path
+    self.assertEqual(result.returncode, 0, result.stderr)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1 != 0 : Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import sys;sys.path.insert(0,sys.argv[1]);from deployment import native_scan_contract,native_policy,recorded_masks
+                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\!jetbot\PPO_TEAM_HANDOFF_20261208\rl\deployment\native_scan_contract.py", line 11, in <module>
+    import numpy as np
+ModuleNotFoundError: No module named 'numpy'
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.055s
+
+FAILED (failures=1)

@@ -1,5 +1,8 @@
 # isaacsim-jetbot-nav
 
+2026-12-10：[近两周进展与未完成项](docs/PROGRESS_20261126_20261210.md) · [PPO候选云端验收](docs/PPO_NATIVE_VALIDATION_20261210.md) · [候选源码、权重和实验数据](experiments/ppo_native_20261210/README.md)。PPO实际输入与控制链路已通、七类ROS保护通过；短程末段朝向及动态A绕障未通过。视觉跨视角关联和可靠语义地图仍在联调，默认冻结部署未替换。下方各日期为历史记录。
+
+
 最新：[PPO时序适配与视觉实际单目标试验](docs/JETBOT_INTEGRATION_CONTINUATION_20261207.md)。传输保护已验证；PPO扫描契约仍待适配，视觉行驶因目标过期取消，尚未完整到达。
 
 2026-12-07追加：[导航接近点修复与实时预览](docs/JETBOT_VISUAL_APPROACH_FOLLOWUP_20261207.md)已通过；[视觉/PPO/导航问题划分和反馈](docs/TEAM_MODULE_FEEDBACK_20261207.md)。视觉目标尚未运动到达，PPO扫描适配仍待队友处理。

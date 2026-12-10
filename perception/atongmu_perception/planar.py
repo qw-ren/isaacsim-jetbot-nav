@@ -30,6 +30,19 @@ def planar_observations(result: PerceptionResult, session_id: str, sequence: int
     if (not math.isfinite(result.stamp) or result.stamp <= 0
             or type(sequence) is not int or sequence < 0):
         raise ValueError("invalid simulation stamp or sequence")
+    # Diagnostic evidence only: same acquisition frame, including detections that
+    # never reached the confirmed-track planar output. Not a navigation input.
+    diagnostics = []
+    by_detection = {obj.detection_id: obj for obj in result.objects}
+    for index, det in enumerate(result.detections):
+        obj = by_detection.get(index)
+        diagnostics.append(dict(detection_id=index, **det.to_dict(),
+            track_id=obj.track_id if obj else None,
+            localization=obj.localization.to_dict() if obj and obj.localization else None,
+            point_frame=obj.frame_id if obj else None,
+            position=list(obj.position) if obj else None,
+            output_status=("not_localized" if obj is None else
+                           "unconfirmed_track" if obj.track_id is None else "localized_track")))
     objects = []
     for obj in result.objects:
         loc = obj.localization
@@ -63,4 +76,8 @@ def planar_observations(result: PerceptionResult, session_id: str, sequence: int
         "time_domain": "ros",
         "frame_id": result.frame_id,
         "objects": objects,
+        "diagnostics": json_finite(dict(schema="atongmu.association_evidence", version=1,
+            navigation_input=False, camera_frame_id=result.camera_frame_id,
+            image_size=list(result.image_size) if result.image_size else None,
+            detections=diagnostics)),
     }

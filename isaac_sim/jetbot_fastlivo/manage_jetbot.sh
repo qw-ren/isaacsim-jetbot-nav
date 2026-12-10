@@ -3,14 +3,18 @@ set -euo pipefail
 if [[ $(id -u) -eq 0 ]];then exec runuser -u admin -- bash "$0" "$@";fi
 jetbot_root=/home/admin/jetbot-warehouse
 jetbot_dir=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
+setup_usd_runtime() {
+ local jetbot_usd_libs=/home/admin/isaacsim/extscache/omni.usd.libs-1.0.1+d02c707b.lx64.r.cp310
+ export PYTHONPATH="$jetbot_usd_libs:${PYTHONPATH:-}"
+ export LD_LIBRARY_PATH="$jetbot_usd_libs/bin:${LD_LIBRARY_PATH:-}"
+}
 case ${1:-status} in
 start)
  [[ ${2:?unique id} =~ ^[A-Za-z0-9_]+$ ]] || exit 2
  if tmux has-session -t =jetbot-fastlivo-task 2>/dev/null || pgrep -u "$(id -u)" -f '(^|[ /])(isaac_go2_ros2|run_sim)[.]py([ ]|$)' >/dev/null;then echo 'Existing simulation; inspect first';exit 1;fi
  jetbot_case="$jetbot_root/artifacts/$2"
  mkdir -p "$jetbot_root/artifacts"
- export PYTHONPATH="/home/admin/isaacsim/extscache/omni.usd.libs-1.0.1+d02c707b.lx64.r.cp310:${PYTHONPATH:-}"
- export LD_LIBRARY_PATH="/home/admin/isaacsim/extscache/omni.usd.libs-1.0.1+d02c707b.lx64.r.cp310/bin:${LD_LIBRARY_PATH:-}"
+ setup_usd_runtime
  jetbot_scale=$(python3 - "${6:-}" <<'PY_SCALE'
 import json,sys
 print(json.load(open(sys.argv[1])).get('robot_scale',1.)if sys.argv[1]else 1.)
@@ -80,6 +84,9 @@ __run)
  set +u
  source /home/admin/go2-warehouse/nav_stage2/cloud/warehouse_stage2/nav_env.sh
  set -u
+ # Existing tmux servers do not inherit arbitrary exports from the start shell.
+ # Re-establish USD paths in the actual managed child, after ROS setup.
+ setup_usd_runtime
  export ROS_DOMAIN_ID=51
  /home/admin/isaacsim/python.sh "$jetbot_case/source/prepare_fixture_prior.py" --case "$jetbot_case"
  exec python3 "$jetbot_case/source/supervise.py" --case "$jetbot_case";;

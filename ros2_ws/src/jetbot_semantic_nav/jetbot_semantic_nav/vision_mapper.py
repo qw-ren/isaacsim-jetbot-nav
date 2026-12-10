@@ -50,7 +50,8 @@ class VisionMapper(Node):
                 continue
             try:
                 self.store.update(packet,now,wall,[tr.x,tr.y])
-                self.log.write(json.dumps(dict(packet=packet,observer_xy=[tr.x,tr.y],received_wall=wall),allow_nan=False)+'\n');self.log.flush()
+                self.log.write(json.dumps(dict(packet=packet,observer_xy=[tr.x,tr.y],received_wall=wall,
+                    processed_sim=now,queued_wall=received,association_events=self.store.association_events),allow_nan=False)+'\n');self.log.flush()
             except Exception as e:self.errors+=1;self.get_logger().warning(str(e))
         self.pending=waiting
         try:result=self.store.snapshot(now,wall)

@@ -17,6 +17,7 @@ class VisualMap:
         self.rows = {}; self.history = {}; self.aliases = {}; self.counter = 0; self.clock = None; self.fault = False
         self.batches = 0; self.filtered = 0
         self.retired_sessions = set()
+        self.association_events = []
 
     def expire(self, now, wall):
         if not all(type(v) in (int,float) and math.isfinite(v) for v in (now,wall)):
@@ -48,29 +49,49 @@ class VisualMap:
             if previous is not None:self.retired_sessions.add(previous)
             self.rows.clear(); self.history.clear(); self.aliases.clear(); self.counter = 0
         used = set()
+        self.association_events = []
         for obj in packet['objects']:
             if (obj['confidence'] < self.confidence or obj['class_name'] not in
                     ('shelf','wall','box','pallet','barrier','sign') or
                     obj['position_reference'] != 'visible_surface'):
-                self.filtered += 1; continue
+                self.filtered += 1
+                self.association_events.append(dict(track=obj['object_id'], decision='filtered',
+                    confidence=obj['confidence'], class_name=obj['class_name'],
+                    position_reference=obj['position_reference']))
+                continue
             point = obj['position_xy']; track = obj['object_id']
             key = self.aliases.get(track)
-            if key in used or (key and math.dist(point,self.rows[key]['position_xy']) > self.radius):
+            event = dict(track=track, class_name=obj['class_name'], position_xy=list(point),
+                         previous_alias=key)
+            if key:
+                event['alias_distance_m'] = math.dist(point,self.rows[key]['position_xy'])
+                event['alias_class_matches'] = self.rows[key]['class_name'] == obj['class_name']
+            # Raw cache has a shorter lifetime than spatial memory: enforce class
+            # compatibility here as well, even if an expired raw ID reappears.
+            if key in used or (key and (not event['alias_class_matches'] or
+                                       event['alias_distance_m'] > self.radius)):
                 key = None
+            event['decision'] = 'track_alias' if key else 'spatial_search'
             if key is None:
                 candidates = sorted((math.dist(point,r['position_xy']),k) for k,r in self.rows.items()
                                     if k not in used and r['class_name'] == obj['class_name'] and
                                     math.dist(point,r['position_xy']) <= self.radius)
                 # Reject ambiguous association rather than merging neighbouring objects.
+                event['candidates'] = [dict(distance_m=d, object_id=k) for d,k in candidates]
                 if len(candidates)>1 and candidates[1][0]-candidates[0][0] < .15:
-                    self.filtered += 1; continue
+                    self.filtered += 1
+                    event['decision'] = 'ambiguous'; self.association_events.append(event)
+                    continue
+                if candidates:event['decision'] = 'spatial_match'
                 key = candidates[0][1] if candidates else None
             if key is None:
+                event['decision'] = 'new_hypothesis'
                 self.counter += 1; key = 'vision-map:%s:%d' % (packet['session_id'], self.counter)
                 self.rows[key] = dict(object_id=key,class_name=obj['class_name'],position_xy=list(point),
                     first_seen=packet['stamp'],hits=0,position_uncertainty_m=.25,
                     position_reference='visible_surface',source='vision',geometry='measured_point',
                     identity_scope='session_spatial_hypothesis',confidence=0.)
+            event['object_id'] = key; self.association_events.append(event)
             r = self.rows[key]; delta = math.dist(point,r['position_xy'])
             r['position_xy'] = [a*.7+b*.3 for a,b in zip(r['position_xy'],point)]
             r.update(hits=r['hits']+1,last_seen=packet['stamp'],_received=wall,

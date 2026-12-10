@@ -1,0 +1,582 @@
+{
+  "package": "PPO_TEAM_HANDOFF_20261210_CLOUD_FIX",
+  "description": "Cloud test subprocess path fix; policy, training code, data, weights and safety guards unchanged; no new trained model.",
+  "file_count": 115,
+  "files": [
+    {
+      "path": "CLOUD_FIX.md",
+      "bytes": 1131,
+      "sha256": "a7884db685a0adf15317fca39dbed160ed06ba08735b0391584f822a10e433e0"
+    },
+    {
+      "path": "HANDOFF.md",
+      "bytes": 3553,
+      "sha256": "a35fa0607587ddf835a2356839525e170ef59d18dcb4cd2c14302aa093955a36"
+    },
+    {
+      "path": "PROVENANCE.json",
+      "bytes": 1611,
+      "sha256": "bf8c6693e5d09fa2653a57f706eb7535cc335c7e37be547aa644ea5774b01a1c"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4745,
+      "sha256": "a91bffa5f070672dafa58a3eb14e62885d1b37ebdeaf9a1254f0f650d338568f"
+    },
+    {
+      "path": "SEND_TO_TEAM.txt",
+      "bytes": 391,
+      "sha256": "2610eb5d5823d62b300746ed793bef26bfa7ce94e3f436ccb49a6c1ed114f2df"
+    },
+    {
+      "path": "data/native/DATASET.json",
+      "bytes": 2048,
+      "sha256": "a13f6816c4fe20287212606122279a4a85300ca2603a20cf88c5ceb788d85dec"
+    },
+    {
+      "path": "data/native/holdout_CASE.json",
+      "bytes": 5226,
+      "sha256": "18d8e27dbdd77850609760be48823ab76e08a21be48c388d8498a87cbc7e3412"
+    },
+    {
+      "path": "data/native/holdout_aligned.jsonl.gz",
+      "bytes": 5567596,
+      "sha256": "b8048a423173f100fcf9a7e29d3fad422bd84d458fb697acd80c9fcd556febe6"
+    },
+    {
+      "path": "data/native/holdout_scans.npz",
+      "bytes": 1026969,
+      "sha256": "77e5bd2451dee94a2ca83034152a544defcedb61e5fa5764cf1fd6f72f306dd2"
+    },
+    {
+      "path": "data/native/train_candidate_CASE.json",
+      "bytes": 5226,
+      "sha256": "991743eff95f80b8180a61742e2758c28a1555195620bf3b96d027fd4fdab9cd"
+    },
+    {
+      "path": "data/native/train_candidate_aligned.jsonl.gz",
+      "bytes": 5033464,
+      "sha256": "1c9de4dfcc6ee645c25ac5189cd8f8ac2ce0f4f9a1e009ebfb92a91d34390273"
+    },
+    {
+      "path": "data/native/train_candidate_scans.npz",
+      "bytes": 940479,
+      "sha256": "f06e8c2c829dc9cbc02b6bcd93d2f6fd94bfe794cd494a1167e0cfcc058805d3"
+    },
+    {
+      "path": "isaac/aisle30_fixtures/01_single_orig_pos.json",
+      "bytes": 1148,
+      "sha256": "d99669e5081ac643be8793ab591a2b357c813e991228d6c085ca8968d84e71b2"
+    },
+    {
+      "path": "isaac/aisle30_fixtures/02_single_orig_neg.json",
+      "bytes": 1150,
+      "sha256": "ace4d6c3ad201b87943abc0c1661785f0cd65c32f38a1ba8f7448d1eaf9d3cb8"
+    },
+    {
+      "path": "isaac/aisle30_fixtures/03_single_orig_pos.json",
+      "bytes": 1149,
+      "sha256": "bee1e596e31ec48f175329ea1858891f633843bab1f312c05f49d699be562888"
+    },
+    {
+      "path": "isaac/aisle30_fixtures/04_single_orig_neg.json",
+      "bytes": 1148,
+      "sha256": "484074eaabc910f67176e812acb81daa406ee76e0f542b2239f8a6e8962b9888"
+    },
+    {
+      "path": "isaac/aisle30_fixtures/05_single_orig_pos.json",
+      "bytes": 1149,
+      "sha256": "12226fd2024358c3bad273fee3374b6c90d89c6f5f71005dac9a85eeadf3bd28"
+    },
+    {
+      "path": "isaac/aisle30_fixtures/06_single_adj_neg.json",
+      "bytes": 1139,
+      "sha256": "41a61e9adb5ac216c4626b189690c6f8f6501914cb3ed808404c629aa0b92d0e"
+    },
+    {
+      "path": "isaac/aisle30_fixtures/07_single_adj_pos.json",
+      "bytes": 1138,
+      "sha256": "e6771dfd030c8261d0d119afb9fb563b2bea1e130543c8fd771d4e127a4bdbc8"
+    },
+    {
+      "path": "isaac/aisle30_fixtures/08_single_adj_neg.json",
+      "bytes": 1139,
+      "sha256": "98a52e3fa079f00a744975ae6895656b3768bcf30c10c35f1f3ca2926939c8a3"
+    },
+    {
+      "path": "isaac/aisle30_fixtures/09_single_adj_pos.json",
+      "bytes": 1137,
+      "sha256": "daad9f016f6c61f89a6b022166c7d52ce43feda321ca6ec6ac8148dcfb12cb8a"
+    },
+    {
+      "path": "isaac/aisle30_fixtures/10_single_adj_neg.json",
+      "bytes": 1140,
+      "sha256": "0af7f8d2476c6301932e0c6600af2de797b054048168d97516ba93ea17fd5afd"
+    },
+    {
+      "path": "isaac/aisle30_fixtures/11_same_orig_pos.json",
+      "bytes": 1228,
+      "sha256": "90707ce8195284b9a6e3d7958cf0aee8cfe9b086021a25819af4ae25edbed2fa"
+    },
+    {
+      "path": "isaac/aisle30_fixtures/12_same_orig_neg.json",
+      "bytes": 1227,
+      "sha256": "9b498fcfc87c383cff15ef0a861624cbd74d4d60fdd108d1c99238615bcca8cd"
+    },
+    {
+      "path": "isaac/aisle30_fixtures/13_same_orig_pos.json",
+      "bytes": 1230,
+      "sha256": "1d0ba8e8683f341be6fbe9d55a627ab89a129855c73d0a6becad7cc66331bb24"
+    },
+    {
+      "path": "isaac/aisle30_fixtures/14_same_orig_neg.json",
+      "bytes": 1225,
+      "sha256": "1f77b8584c94be2e1312f7b00a8c35f774a83eca08612f87d17ad7037b030fd1"
+    },
+    {
+      "path": "isaac/aisle30_fixtures/15_same_orig_pos.json",
+      "bytes": 1226,
+      "sha256": "c51fadfb86cba36dd7f57356a69f82ffe02b765940f0ae53fc57283e67872167"
+    },
+    {
+      "path": "isaac/aisle30_fixtures/16_same_adj_neg.json",
+      "bytes": 1222,
+      "sha256": "2ad0038f297b67c08f5976db9ebd663471a1bf8cb999bccb109a113f738e502e"
+    },
+    {
+      "path": "isaac/aisle30_fixtures/17_same_adj_pos.json",
+      "bytes": 1220,
+      "sha256": "d118f518aca638c22d1ade3471e50fba16fbd3a10e8b51626cf5e9aa432d616a"
+    },
+    {
+      "path": "isaac/aisle30_fixtures/18_same_adj_neg.json",
+      "bytes": 1221,
+      "sha256": "9460d10446b7077ef96a4bbf77d456568e3d9720cb979fa469f670b946fc739f"
+    },
+    {
+      "path": "isaac/aisle30_fixtures/19_same_adj_pos.json",
+      "bytes": 1216,
+      "sha256": "e495018fad5313479875841b2c48ac5560ed2d0924a46ade58d7bbe4f341f2ec"
+    },
+    {
+      "path": "isaac/aisle30_fixtures/20_same_adj_neg.json",
+      "bytes": 1221,
+      "sha256": "cbf882d9b2361987a23342993c14fd73d49aa54750e01166685c79e34397b31c"
+    },
+    {
+      "path": "isaac/aisle30_fixtures/21_stagger_orig_pos.json",
+      "bytes": 1240,
+      "sha256": "5d8f87e328c3a97026dd6fbd474b8b09559ea6719c221d93f72a77d56a9882cf"
+    },
+    {
+      "path": "isaac/aisle30_fixtures/22_stagger_orig_neg.json",
+      "bytes": 1239,
+      "sha256": "abcc5366810a93aec8b7475acffc09348c967ec028674b0674337c0388dacba9"
+    },
+    {
+      "path": "isaac/aisle30_fixtures/23_stagger_orig_pos.json",
+      "bytes": 1238,
+      "sha256": "a8e4454015c11844bc9e9cc11022a25e803a400b00155b72936e5eae0cea2c59"
+    },
+    {
+      "path": "isaac/aisle30_fixtures/24_stagger_orig_neg.json",
+      "bytes": 1236,
+      "sha256": "932fc87e98d66963b0f486b046f4dbb4f1a575868702826e978689e39851e565"
+    },
+    {
+      "path": "isaac/aisle30_fixtures/25_stagger_orig_pos.json",
+      "bytes": 1234,
+      "sha256": "449162036926bfa81cfa386f1846a1f76b50f1ad28c47ba42203591094af7599"
+    },
+    {
+      "path": "isaac/aisle30_fixtures/26_stagger_adj_neg.json",
+      "bytes": 1231,
+      "sha256": "03b6b7df5229c692c8295ac169e82e5bbf11a48634fc5abcf83e104c99799427"
+    },
+    {
+      "path": "isaac/aisle30_fixtures/27_stagger_adj_pos.json",
+      "bytes": 1231,
+      "sha256": "f748c6c97ad63b3c9a3d0bbc29f64b6b7f74015cb845040541ed04eb428f843f"
+    },
+    {
+      "path": "isaac/aisle30_fixtures/28_stagger_adj_neg.json",
+      "bytes": 1225,
+      "sha256": "652905d8efdc689e59e26e3a5dbf7832d3975104811f58f35f0839b61dea49ca"
+    },
+    {
+      "path": "isaac/aisle30_fixtures/29_stagger_adj_pos.json",
+      "bytes": 1224,
+      "sha256": "86c3b9200295c839bc9ecabee806dbac490c839d939f155c0dd7321605cc9721"
+    },
+    {
+      "path": "isaac/aisle30_fixtures/30_stagger_adj_neg.json",
+      "bytes": 1224,
+      "sha256": "b78600936a15939a8c657a020cfc8d2079a8e796f3613db907bc9436bcaf40db"
+    },
+    {
+      "path": "isaac/aisle30_fixtures/CASES.csv",
+      "bytes": 6146,
+      "sha256": "5304e4f911bdcb2b3570a39a891b33b700e48dc3243cef275001c44e66c2321c"
+    },
+    {
+      "path": "isaac/aisle30_fixtures/MANIFEST.json",
+      "bytes": 13630,
+      "sha256": "92f0ef5cd35ce05455c6ec487160c2b5bc61b5ba289b157edc183832fb49ec89"
+    },
+    {
+      "path": "isaac/check_isaac_fixture_contract.py",
+      "bytes": 2236,
+      "sha256": "b0771608cf0c8c29d81201e1764bb48749fb525dd3fe32f917490ce587ee239b"
+    },
+    {
+      "path": "isaac/checkpoints/best_policy.pt",
+      "bytes": 290995,
+      "sha256": "92ec05d0085a52a8e02985c39f9dc66149194f2382c9d91b544641534a18eb47"
+    },
+    {
+      "path": "isaac/contact_monitor.py",
+      "bytes": 10050,
+      "sha256": "1ad336931373c7bff5e63ddb0ccf3d01b4f51f7deb67d6165c3fa9e7ed936a7a"
+    },
+    {
+      "path": "isaac/first_run_core.py",
+      "bytes": 2421,
+      "sha256": "ebd4afda31cc35a16b9a74fed69c7850b404912d7527a6e45902691adb6c4c6c"
+    },
+    {
+      "path": "isaac/physics_clock.py",
+      "bytes": 613,
+      "sha256": "693b8980929fa81a84a6ff73403ac1fa70f731884d01fa3e808ab124bfb2d8da"
+    },
+    {
+      "path": "isaac/physx_scan.py",
+      "bytes": 2011,
+      "sha256": "d0c5d63a58dfeba9b8bfe96b4d043c520c678f0a8da4301dfd1e7b24b96f2ee1"
+    },
+    {
+      "path": "isaac/policy_source/interface_core.py",
+      "bytes": 5849,
+      "sha256": "1c3a2d4cd174c4e9170c2fff9087017637f604b28c7646f1fc00f0178453d3f1"
+    },
+    {
+      "path": "isaac/policy_source/ppo_model.py",
+      "bytes": 1394,
+      "sha256": "34129b46bc575d92b1e14c15ac15f1591d3c18a4089e96ad697bc8b87c288015"
+    },
+    {
+      "path": "isaac/policy_source/r040_goal_approach.py",
+      "bytes": 2052,
+      "sha256": "6404c32e21fe31c33362b96b323ae164a544019ce8ba4f6f8ff345d69709fe2e"
+    },
+    {
+      "path": "isaac/policy_source/r040_observation.py",
+      "bytes": 5049,
+      "sha256": "a39776cd92ef259a497c64d9a47f3e4555c98d4751fa147a15d49331e065a850"
+    },
+    {
+      "path": "isaac/train_native_ppo.py",
+      "bytes": 34331,
+      "sha256": "e08a279f2bbffa771b22440dd2f64c889702838437d80549dcbecbe27a655978"
+    },
+    {
+      "path": "isaac/upstream/isaac_sim/warehouse/config/asset_registry.yaml",
+      "bytes": 4813,
+      "sha256": "7f46bc8ce4afcb29ab73c5924b72c7d304b246c3350ad884c90377f9c64631e5"
+    },
+    {
+      "path": "isaac/upstream/isaac_sim/warehouse/config/difficulty.yaml",
+      "bytes": 1441,
+      "sha256": "ce60189143ca36fc77223413caa70b1af7f8ce23ab74b28624643164768e3df9"
+    },
+    {
+      "path": "isaac/upstream/isaac_sim/warehouse/config/difficulty_v15_experiment.yaml",
+      "bytes": 2120,
+      "sha256": "da0a324ac5f543d3748f10388ba3a05e77f55283c5a5473da4a8301ff88f1c24"
+    },
+    {
+      "path": "isaac/upstream/isaac_sim/warehouse/config/obstacles.yaml",
+      "bytes": 4088,
+      "sha256": "9154f15d609f3e92a37d0c91c96a7ce1ac99b3d3c798b0b1678861324b148d98"
+    },
+    {
+      "path": "isaac/upstream/isaac_sim/warehouse/config/warehouse.yaml",
+      "bytes": 6469,
+      "sha256": "21244fe44f3d013945b5a94dfb1caa701274fd655c4681d2c2069b43a2253c62"
+    },
+    {
+      "path": "isaac/upstream/isaac_sim/warehouse/generator/__init__.py",
+      "bytes": 268,
+      "sha256": "a161a52f0c771f700325193a1dcfb19344447a6b878c1634bd824b7e0f147b38"
+    },
+    {
+      "path": "isaac/upstream/isaac_sim/warehouse/generator/blockage.py",
+      "bytes": 11154,
+      "sha256": "952a2806b6c2db8fd7835f2ed322a0e89dd1acecc5af261bbac49c864618cbf4"
+    },
+    {
+      "path": "isaac/upstream/isaac_sim/warehouse/generator/config.py",
+      "bytes": 2557,
+      "sha256": "e4033a466527554c39986bca73bdc31c05e341b9d955350486d2d665784734c6"
+    },
+    {
+      "path": "isaac/upstream/isaac_sim/warehouse/generator/map_builder.py",
+      "bytes": 17141,
+      "sha256": "04906c432ad06035318e672df1e4653db420224474cf511661b74e2b430e1a0b"
+    },
+    {
+      "path": "isaac/upstream/isaac_sim/warehouse/generator/obstacle_sampler.py",
+      "bytes": 8458,
+      "sha256": "230c04d9cf532355544be5327dc4a2159d8139338b285eb4f84fb4072c030dca"
+    },
+    {
+      "path": "isaac/upstream/isaac_sim/warehouse/generator/path_validator.py",
+      "bytes": 341,
+      "sha256": "db0ea1c6b8aade7eb3abdac7d42795b51d5a39f3f9da6480b6561c55c3b60a5e"
+    },
+    {
+      "path": "isaac/upstream/isaac_sim/warehouse/generator/placement_validator.py",
+      "bytes": 4248,
+      "sha256": "86c95c8356ff007f4508c717903140eda19caa34ddc27727b1d100bb02244986"
+    },
+    {
+      "path": "isaac/upstream/isaac_sim/warehouse/generator/sampler_v2.py",
+      "bytes": 12235,
+      "sha256": "7e7cd2d6535ace0852aeac299dc5610cfbaf72a1234b9462de6bd402e46e6a82"
+    },
+    {
+      "path": "isaac/upstream/isaac_sim/warehouse/generator/scene_generator.py",
+      "bytes": 6702,
+      "sha256": "e7c55a91cfdb945c3a801b941929ea71e1fd77db9b4d83c21679f7828115feed"
+    },
+    {
+      "path": "isaac/upstream/isaac_sim/warehouse/generator/scene_manager.py",
+      "bytes": 10443,
+      "sha256": "d50e5faba02919b0e7cac2cbb5cc15420f5eb164595b22371524e8c7438c632b"
+    },
+    {
+      "path": "isaac/upstream/isaac_sim/warehouse/generator/scene_mode.py",
+      "bytes": 13407,
+      "sha256": "fb3e04b81761d84e15b85f110829b99db62fdc105fd859836b79fb453bd079f7"
+    },
+    {
+      "path": "isaac/upstream/isaac_sim/warehouse/generator/seed_manager.py",
+      "bytes": 879,
+      "sha256": "a21bd1a7dc7b8df93b66b99d8b8344e6fcc4e9abba11780f26a566fac457758d"
+    },
+    {
+      "path": "isaac/upstream/isaac_sim/warehouse/generator/topology.py",
+      "bytes": 6030,
+      "sha256": "16ad2f981f4ae6452a76420d9408d726049bdeb5106efa42959f09838bc596ec"
+    },
+    {
+      "path": "isaac/upstream/isaac_sim/warehouse/integration/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "isaac/upstream/isaac_sim/warehouse/integration/jetbot_integration.py",
+      "bytes": 18528,
+      "sha256": "66ff315ea41e68a9e7b51fe5c0d332faff204b622f88ebcfd0d3e847db6d3ea4"
+    },
+    {
+      "path": "isaac/upstream/isaac_sim/warehouse/isaac_adapter/__init__.py",
+      "bytes": 226,
+      "sha256": "7614b228515916f672fa4d27453663c947ef86c9ca71c3e192e5e5efa00bcf36"
+    },
+    {
+      "path": "isaac/upstream/isaac_sim/warehouse/isaac_adapter/asset_manager.py",
+      "bytes": 475,
+      "sha256": "504b46d38ad5469c1c23eed14beeec4d0707bf66a18717e614d7c5417ae5c543"
+    },
+    {
+      "path": "isaac/upstream/isaac_sim/warehouse/isaac_adapter/scene_manager.py",
+      "bytes": 10660,
+      "sha256": "2bd074ce2bc99ed80a5fa633528436b189f5101e823886dbebeb2f71b6a56789"
+    },
+    {
+      "path": "isaac/upstream/isaac_sim/warehouse/project/jetbot_sim.usd",
+      "bytes": 80461,
+      "sha256": "911c777393e4f593690cd50b2e66e46fc2427911344d4e0eb8be370d906e5ae0"
+    },
+    {
+      "path": "isaac/upstream/isaac_sim/warehouse/scenes/base_map.npz",
+      "bytes": 62826,
+      "sha256": "b4e460c6a888451ae7fbfc48b0711be71f4cefb50608ed58d9f4c37578e5713b"
+    },
+    {
+      "path": "isaac/upstream/isaac_sim/warehouse/scenes/base_map_meta.json",
+      "bytes": 2146,
+      "sha256": "73f3a8de2ef272a590cb521af11d84290b8eb7d239925b60a7da79dac4996d7d"
+    },
+    {
+      "path": "isaac/upstream/isaac_sim/warehouse/scenes/base_meta.json",
+      "bytes": 10377,
+      "sha256": "71b87702ac77d1c4bf5312d97b913cbefa1f0a424ab21c8aa55a1f6f89603777"
+    },
+    {
+      "path": "isaac/upstream/isaac_sim/warehouse/scenes/warehouse_base.usd",
+      "bytes": 1087,
+      "sha256": "07b0e6b51493818c386e5dd09bbdb853f6e767e759dfa71c327b0f203689087b"
+    },
+    {
+      "path": "isaac/upstream/isaac_sim/warehouse/scripts/check_env.py",
+      "bytes": 4897,
+      "sha256": "135999b8526f4d5186f04fce9dfaaff2716288e05bd65c875e5145e905ae45a1"
+    },
+    {
+      "path": "isaac_sim/jetbot_fastlivo/command_mux.py",
+      "bytes": 3346,
+      "sha256": "a5d10ffa09ee25890eaa04ee9911617b09bcc8a698d0f1d5eca25ba2027e280d"
+    },
+    {
+      "path": "isaac_sim/jetbot_fastlivo/extension_core.py",
+      "bytes": 1425,
+      "sha256": "10f4d48c6eb56734c505bb26285b0165d6c5e77a8cf885df482992ffa18e448d"
+    },
+    {
+      "path": "isaac_sim/jetbot_fastlivo/velocity_gate.py",
+      "bytes": 7463,
+      "sha256": "ffd7854d0767fc560c17eecb8b836c573a556fb79a6f44fa52d0752b1a43b2e2"
+    },
+    {
+      "path": "results/CLOUD_FIX_fixture_check.log",
+      "bytes": 119,
+      "sha256": "c367055104ffa3bc8a6ffad13ae20e23edff3074aa1963c9f259e02813a73d9d"
+    },
+    {
+      "path": "results/CLOUD_FIX_frozen_tests.log",
+      "bytes": 1909,
+      "sha256": "0be2b86beba248204f34320060db0b4d459f2ff763a601ed36d19ba5b58356a7"
+    },
+    {
+      "path": "results/CLOUD_FIX_normal_tests.log",
+      "bytes": 2479,
+      "sha256": "3df32f91029de8a37f9d0b9b91daca55f92d4480d8e6877e37b0680e9a4907c0"
+    },
+    {
+      "path": "results/CLOUD_FIX_original_failure.log",
+      "bytes": 1372,
+      "sha256": "855ca39816aa08506df417dbd8a0a761e39f6f23fcef32b7f307f316680a498d"
+    },
+    {
+      "path": "results/CLOUD_FIX_runtime_path_only_tests.log",
+      "bytes": 2480,
+      "sha256": "3cf9e2a636141a807657afd28d088e8714a491270bce7f0bcd681d3d82dc3c29"
+    },
+    {
+      "path": "results/CLOUD_IMPORT_FIX_VALIDATION.json",
+      "bytes": 872,
+      "sha256": "f2e885d617490e61ec310cf36f0f6f4bac203b56a8f45b5d58e5aab9f8aceeb2"
+    },
+    {
+      "path": "results/LOCAL_VALIDATION.json",
+      "bytes": 1258,
+      "sha256": "f061396b59d4f707b2366a8acf9468793688609e96340e88ec962427a5cfc01f"
+    },
+    {
+      "path": "results/native_replay_01/RESULT.json",
+      "bytes": 1103,
+      "sha256": "5187e19748ca878ce6a46d447d3c0bf5eeb696f1b699ffc0d9388288c230aaa9"
+    },
+    {
+      "path": "rl/checkpoints/jetbot_ppo_best_policy.pt",
+      "bytes": 290995,
+      "sha256": "92ec05d0085a52a8e02985c39f9dc66149194f2382c9d91b544641534a18eb47"
+    },
+    {
+      "path": "rl/deploy_native_candidate.py",
+      "bytes": 11642,
+      "sha256": "13e2c0214688c0937842db78841e5fa4480b45973e5eedac4d607ebea4d2abc7"
+    },
+    {
+      "path": "rl/deployment/native_policy.py",
+      "bytes": 2257,
+      "sha256": "fdee0619b3123257236bdd844d186ea5150117f3986ace2ca43d577b7732a9b7"
+    },
+    {
+      "path": "rl/deployment/native_scan_contract.py",
+      "bytes": 6327,
+      "sha256": "41363651fe63c47432f8f9a30b1a771cca9721c94d84df09acd4421d672158d2"
+    },
+    {
+      "path": "rl/deployment/policy_metadata.json",
+      "bytes": 2433,
+      "sha256": "4978281198e5a67ae61270753149cf40ad5148cb6f5640c1fe04f26378bf3323"
+    },
+    {
+      "path": "rl/deployment/policy_transport.py",
+      "bytes": 2291,
+      "sha256": "400c87c18c054d18a63daa9afcc573f18cfcb038e2e87305bf438893838fb9f3"
+    },
+    {
+      "path": "rl/deployment/ppo_policy_core.py",
+      "bytes": 10664,
+      "sha256": "92dbd77ddbe4773109e47f043afff68f5b4a062cdf06d55742a7b3b15fbeaa41"
+    },
+    {
+      "path": "rl/deployment/recorded_masks.py",
+      "bytes": 4354,
+      "sha256": "0147bf4385564c844805d1ce3427fd129aae0b5f302661bc274faedb403f8338"
+    },
+    {
+      "path": "rl/deployment/test_policy_transport.py",
+      "bytes": 2826,
+      "sha256": "c6bdf35dbdcabab1c1375678efca4d962d7280a98334e26bdb929fea2aa4357a"
+    },
+    {
+      "path": "rl/deployment/test_ppo_policy_core.py",
+      "bytes": 2745,
+      "sha256": "a7522f1b059bef4414454c1a14fe63457fb54cc79d0796a6a84fbf1ce19fc433"
+    },
+    {
+      "path": "rl/run_native_candidate.sh",
+      "bytes": 667,
+      "sha256": "43b311f6c97b9d4baa3795214b4b62cfe3f06ee64a539663a9409c9f4a43f68e"
+    },
+    {
+      "path": "run_train_native.sh",
+      "bytes": 1538,
+      "sha256": "00c9df7bdd4d2adc5e50b1053f71f62c072e111de6636365debd1e2c9e7e7723"
+    },
+    {
+      "path": "tests/test_candidate_node.py",
+      "bytes": 6286,
+      "sha256": "23cc0fd2fcc1ced3949e36633489969e68e75b44ecb9396b6eee43635a7060ff"
+    },
+    {
+      "path": "tests/test_native_contract.py",
+      "bytes": 5472,
+      "sha256": "d6fa4afcb7c59d9f4a3553528484358ebb552a54d3c4729cbfa9d59488d59b76"
+    },
+    {
+      "path": "tests/test_training_loop.py",
+      "bytes": 5595,
+      "sha256": "1ba26946b68a51d771502891270799112f66edc14ee2054baa6900085934d900"
+    },
+    {
+      "path": "tools/audit_native_replay.py",
+      "bytes": 5722,
+      "sha256": "efc19e35794439561cea9b205fc12e1d7b1903073ef433c36328bc8abc353710"
+    },
+    {
+      "path": "tools/prepare_native_data.py",
+      "bytes": 6416,
+      "sha256": "b212f2e4a83c8aad4b6195ae0a99b42bbdc0ffec763e497f429b793fad01e317"
+    },
+    {
+      "path": "tools/replay_ppo_recording.py",
+      "bytes": 5348,
+      "sha256": "428032e8cfd0198141c2253d5078d680c8cc725dbeb1a7b52a1f0555f2b80790"
+    },
+    {
+      "path": "tools/validate_native_transport_ros.py",
+      "bytes": 9333,
+      "sha256": "91efd559f102118ad5238c90a4e6aac2864550faa766c64bafc76ba73273ef08"
+    },
+    {
+      "path": "tools/verify_package.py",
+      "bytes": 1372,
+      "sha256": "0c8bd716ea4a630c4054fddba752bfd3cf2dc5e478ac84e4b68b2c3c60ee95ec"
+    }
+  ]
+}

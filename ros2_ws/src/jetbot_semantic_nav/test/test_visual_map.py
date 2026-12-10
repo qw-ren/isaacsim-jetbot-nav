@@ -97,3 +97,29 @@ class VisualMapTests(unittest.TestCase):
         # A nearby inflated obstacle can cover the entire first fixed-radius ring.
         self.assertTrue(any(math.dist(g[:2],o['position_xy'])>2.6 for g in goals))
         self.assertEqual(goals[:3],point_approaches(o,.4,.01,.8,3))
+
+    def test_expired_raw_track_cannot_refresh_other_class_spatial_memory(self):
+        s,r=self.confirmed();old=r['objects'][0]['object_id']
+        # Raw cache expires after 5 wall seconds; map memory survives 90.
+        s.update(packet(3,1.8,[]),1.8,17.,[0.,0.])
+        p=packet(4,2.);p['objects'][0]['class_name']='box'
+        s.update(p,2.,17.2,[0.,0.])
+        self.assertEqual(s.rows[old]['last_seen'],1.4)
+        self.assertNotEqual(s.aliases['vision:test:1'],old)
+        self.assertFalse(s.association_events[0]['alias_class_matches'])
+        self.assertEqual(s.association_events[0]['decision'],'new_hypothesis')
+
+    def test_association_audit_distinguishes_switch_jump_and_filter(self):
+        s,r=self.confirmed();old=r['objects'][0]['object_id']
+        p=packet(3,1.6);p['objects'][0].update(track_id=9,object_id='vision:test:9')
+        s.update(p,1.6,10.6,[0.,0.])
+        self.assertEqual(s.association_events[0]['decision'],'spatial_match')
+        self.assertEqual(s.association_events[0]['object_id'],old)
+        p=packet(4,1.8);p['objects'][0].update(track_id=9,object_id='vision:test:9',position_xy=[5.,0.])
+        s.update(p,1.8,10.8,[0.,0.])
+        self.assertEqual(s.association_events[0]['decision'],'new_hypothesis')
+        self.assertAlmostEqual(s.association_events[0]['alias_distance_m'],2.)
+        self.assertNotEqual(s.association_events[0]['object_id'],old)
+        p=packet(5,2.);p['objects'][0]['confidence']=.4
+        s.update(p,2.,11.,[0.,0.])
+        self.assertEqual(s.association_events[0]['decision'],'filtered')

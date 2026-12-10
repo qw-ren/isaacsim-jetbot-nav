@@ -1,0 +1,29 @@
+{
+  "base_commit": "d8fe4b60f6940b0616adb4ebf1d4f2a2db3b8552",
+  "branch": "handoff/ppo-runtime-20261208",
+  "candidate_source_files": 115,
+  "integrated_pending_files": [
+    "docs/TEAM_MODULE_FEEDBACK_20261207.md",
+    "isaac_sim/jetbot_fastlivo/manage_jetbot.sh",
+    "perception/atongmu_perception/planar.py",
+    "perception/tests/test_planar.py",
+    "ros2_ws/src/atongmu_perception_ros/atongmu_perception_ros/perception_node.py",
+    "ros2_ws/src/jetbot_semantic_nav/jetbot_semantic_nav/planar_objects.py",
+    "ros2_ws/src/jetbot_semantic_nav/jetbot_semantic_nav/vision_mapper.py",
+    "ros2_ws/src/jetbot_semantic_nav/test/test_visual_map.py",
+    "docs/JETBOT_CROSS_VIEW_ADAPTATION_20261207.md",
+    "docs/JETBOT_INTEGRATION_SUPPORT_20261207.md",
+    "docs/TEAM_MODULE_ACTIONS_20261207.md",
+    "tools/audit_target_visibility.py",
+    "tools/audit_visual_association.py",
+    "tools/capture_visual_association.py",
+    "tools/export_semantic_rgbd.py",
+    "tools/plot_visual_association.py",
+    "tools/semantic_mapping_io.py",
+    "tools/tests/test_export_semantic_rgbd.py",
+    "tools/tests/test_semantic_mapping_io.py"
+  ],
+  "stable_runtime_replaced": false,
+  "candidate_acceptance": "not_navigation_qualified",
+  "raw_archive_sha256": "bb42c4efc0860f44b03cd50d89b5a25106b9dceaf21382237b1508faa69f7740"
+}
