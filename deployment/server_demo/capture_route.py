@@ -48,7 +48,9 @@ def main():
     depths, calibration = {}, {}
     route, hits, objects = [], set(), {}
     last_image, last_scan = -math.inf, -math.inf
-    counts = dict(images=0, scans=0, planar_packets=0, tf_misses=0, map_messages=0)
+    counts = dict(images=0, scans=0, planar_packets=0, tf_misses=0, map_messages=0,
+                  scan_tf_recovered=0, scan_tf_expired=0, scan_queue_evicted=0)
+    waiting_for_tf = set()
     streams = {k: (out / (k+'.jsonl')).open('x') for k in ('frames', 'scans', 'observations', 'trajectory')}
 
     def write(key, data):
@@ -165,6 +167,7 @@ def main():
             base=buffer.lookup_transform('map','chassis',Time.from_msg(msg.header.stamp)).transform
         except TransformException:
             counts['tf_misses']+=1
+            waiting_for_tf.add(t)
             return False
         points=[]
         for i,r in enumerate(msg.ranges):
@@ -176,16 +179,29 @@ def main():
         route.append(row); write('trajectory',row)
         write('scans',dict(stamp=t,frame_id='map',sensor_frame=msg.header.frame_id,points=points))
         counts['scans']+=1; last_scan=t
+        if t in waiting_for_tf:
+            counts['scan_tf_recovered'] += 1
+            waiting_for_tf.discard(t)
         return True
 
     def on_scan(msg):
-        bounded(pending_scans,stamp(msg),msg)
+        pending_scans[stamp(msg)] = msg
+        while len(pending_scans) > 80:
+            key = min(pending_scans)
+            del pending_scans[key]
+            waiting_for_tf.discard(key)
+            counts['scan_queue_evicted'] += 1
 
     def retry_scans():
         # TF may arrive after the scan; retry exact acquisition time, never latest TF.
         now=node.get_clock().now().nanoseconds*1e-9
         for key in sorted(pending_scans):
-            if now-key>2. or process_scan(pending_scans[key]):
+            if now-key>2.:
+                counts['scan_tf_expired'] += 1
+                waiting_for_tf.discard(key)
+                del pending_scans[key]
+            elif process_scan(pending_scans[key]):
+                waiting_for_tf.discard(key)
                 del pending_scans[key]
 
     def on_map(msg):
@@ -222,7 +238,9 @@ def main():
     finally:
         render()
         distance=sum(math.dist(a['xy'],b['xy']) for a,b in zip(route,route[1:]))
-        report=dict(**counts,estimated_path_length_m=distance,error=error,
+        report=dict(**counts,scan_pending_at_stop=len(pending_scans),
+                    tf_misses_definition='failed lookup attempts including retries; not dropped frames',
+                    estimated_path_length_m=distance,error=error,
                     passed=error is None and counts['images']>=3 and counts['scans']>=3 and counts['planar_packets']>=3 and distance>2,
                     scope='map-frame observation atlas, not SLAM; scan endpoints only; vision classes unverified')
         (out/'SUMMARY.json').write_text(json.dumps(report,indent=2))

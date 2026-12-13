@@ -63,4 +63,13 @@ def planar_observations(result: PerceptionResult, session_id: str, sequence: int
         "time_domain": "ros",
         "frame_id": result.frame_id,
         "objects": objects,
+        "diagnostics": {
+            "schema": "atongmu.association_evidence",
+            "version": 1,
+            "navigation_input": False,
+            "camera_frame_id": result.camera_frame_id,
+            "image_size": list(result.image_size) if result.image_size else None,
+            "mask_format": None,
+            "detections": result.diagnostics,
+        },
     }

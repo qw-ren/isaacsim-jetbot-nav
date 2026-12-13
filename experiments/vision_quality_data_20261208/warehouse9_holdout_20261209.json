@@ -1,0 +1,84 @@
+{
+  "weights_sha256": "c3cfa02471c4aac2172be474481de06464f83f31d0f1f2ff309aa7eda4cd72b6",
+  "annotations_sha256": "5b86ec8418b0fa4696cf0677b918e7b05aeb0a71bafa349f05489a842aeb6927",
+  "frames": 45,
+  "confidence": 0.25,
+  "match_iou": 0.5,
+  "per_class": {
+    "shelf": {
+      "tp": 65,
+      "fp": 38,
+      "fn": 11,
+      "support": 76,
+      "precision": 0.6310679611650486,
+      "recall": 0.8552631578947368
+    },
+    "wall": {
+      "tp": 21,
+      "fp": 0,
+      "fn": 4,
+      "support": 25,
+      "precision": 1.0,
+      "recall": 0.84
+    },
+    "box": {
+      "tp": 139,
+      "fp": 26,
+      "fn": 47,
+      "support": 186,
+      "precision": 0.8424242424242424,
+      "recall": 0.7473118279569892
+    },
+    "pallet": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "support": 0,
+      "precision": null,
+      "recall": null
+    },
+    "barrier": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "support": 0,
+      "precision": null,
+      "recall": null
+    },
+    "cart": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "support": 0,
+      "precision": null,
+      "recall": null
+    },
+    "sign": {
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "support": 0,
+      "precision": 0.0,
+      "recall": null
+    },
+    "person": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "support": 0,
+      "precision": null,
+      "recall": null
+    },
+    "forklift": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 46,
+      "support": 46,
+      "precision": null,
+      "recall": 0.0
+    }
+  },
+  "forklift_overlapping_old_class_predictions": {},
+  "forklift_ground_truth_boxes": 46,
+  "notes": "Fixed threshold and IoU only; not mAP. Forklift overlap count applies only to the eight-class model."
+}

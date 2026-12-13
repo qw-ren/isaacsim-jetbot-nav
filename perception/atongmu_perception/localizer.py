@@ -86,8 +86,11 @@ class Localizer:
         x1, y1, x2, y2 = bbox_region(det.bbox, self.cfg.shrink)
         u, v = (x1 + x2) * 0.5, (y1 + y2) * 0.5
         xyz_cam = backproject_pixels(np.array([[u, v]]), np.array([z]), self.K)[0]
-        n_points = _count_valid_pixels(depth_m, det.bbox, self.cfg, self.camera.depth_min, self.cfg.max_range)
-        return self._build(xyz_cam, method="depth", n_points=n_points)
+        valid_depth = _valid_depth_pixels(depth_m, det.bbox, self.cfg, self.camera.depth_min,
+                                          min(self.camera.depth_max, self.cfg.max_range))
+        loc = self._build(xyz_cam, method="depth", n_points=int(valid_depth.size))
+        loc.depth_iqr_m = float(np.percentile(valid_depth, 75) - np.percentile(valid_depth, 25))
+        return loc
 
     def _from_ground_plane(self, det: Detection2D) -> Optional[Localization]:
         pixel = det.bottom_center if self.cfg.ground_plane_pixel == "bottom_center" else det.center
@@ -144,7 +147,9 @@ class Localizer:
         scale = z_fused / z_lidar if z_lidar > 0 else 1.0
         fused = np.asarray(lidar_xyz_cam, dtype=np.float64) * scale
         fused[2] = z_fused
-        return self._build(fused, method="lidar+depth", n_points=n_points)
+        result = self._build(fused, method="lidar+depth", n_points=n_points)
+        result.depth_iqr_m = loc.depth_iqr_m
+        return result
 
 
 def _count_valid_pixels(
@@ -155,13 +160,17 @@ def _count_valid_pixels(
     depth_max: float,
 ) -> int:
     """统计框内有效深度像素数，作为该次测距的「证据量」随结果一起输出。"""
+    return int(_valid_depth_pixels(depth_m, bbox, cfg, depth_min, depth_max).size)
+
+
+def _valid_depth_pixels(depth_m, bbox, cfg, depth_min, depth_max) -> np.ndarray:
     h, w = depth_m.shape
     x1, y1, x2, y2 = bbox_region(bbox, cfg.shrink)
     x1, y1 = max(0, min(x1, w - 1)), max(0, min(y1, h - 1))
     x2, y2 = max(x1 + 1, min(x2, w)), max(y1 + 1, min(y2, h))
     patch = depth_m[y1:y2, x1:x2]
     valid = np.isfinite(patch) & (patch >= depth_min) & (patch <= depth_max)
-    return int(valid.sum())
+    return patch[valid]
 
 
 __all__ = ["Localizer"]

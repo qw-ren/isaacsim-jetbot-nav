@@ -5,6 +5,11 @@ import math
 
 
 class PlanarObjectStore:
+    # Compact objects should not teleport solely because the image tracker kept an ID.
+    # Broad surfaces (shelf/wall) can legitimately move as the visible face changes.
+    _COMPACT_CLASSES = frozenset(("box", "forklift", "cart", "barrier", "sign"))
+    _MAX_COMPACT_JUMP_M = 1.5
+
     def __init__(self, frame_id="map", max_age=5.0):
         if max_age <= 0 or not math.isfinite(max_age):
             raise ValueError("max_age must be positive")
@@ -13,6 +18,7 @@ class PlanarObjectStore:
         self.last_sequence = -1
         self.last_stamp = -1.
         self.objects = {}
+        self.rejected_spatial_jumps = 0
 
     def update(self, data, now_sim, now_wall):
         if (data.get("schema") != "atongmu.planar_observations" or data.get("version") != 1
@@ -30,6 +36,7 @@ class PlanarObjectStore:
         if not isinstance(data.get("objects"), list):
             raise ValueError("objects must be a list")
         updates = {}
+        rejected_jumps = 0
         for obj in data["objects"]:
             tid, xy = obj.get("track_id"), obj.get("position_xy")
             confidence = obj.get("confidence")
@@ -47,11 +54,18 @@ class PlanarObjectStore:
             previous = self.objects.get(obj["object_id"]) if session == self.session else None
             if previous and previous["class_name"] != obj["class_name"]:
                 raise ValueError("track changed class")
+            if (previous and obj["class_name"] in self._COMPACT_CLASSES
+                    and math.dist(xy, previous["position_xy"]) > self._MAX_COMPACT_JUMP_M):
+                # Do not refresh the old location or move it to an unrelated surface.
+                # A later independent detection may form a new short-lived hypothesis.
+                rejected_jumps += 1
+                continue
             updates[obj["object_id"]] = dict(obj, position_xy=list(xy), last_seen=float(stamp), _received=now_wall)
         # Commit only after validating the entire batch.
         if session != self.session:
             self.objects.clear()
         self.session, self.last_sequence, self.last_stamp = session, sequence, float(stamp)
+        self.rejected_spatial_jumps += rejected_jumps
         self.objects.update(updates)
         return self.snapshot(now_sim, now_wall)
 

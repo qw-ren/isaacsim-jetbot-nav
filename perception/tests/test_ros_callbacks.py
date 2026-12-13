@@ -79,6 +79,7 @@ def fixture(require_map=True):
     node.get_parameter = lambda name: NS(value=True)
     node.bridge = NS(imgmsg_to_cv2=lambda msg, desired_encoding: msg.pixels)
     node.det_pub, node.pose_pub, node.planar_pub = Mock(), Mock(), Mock()
+    node.annotated_pub = None
     node.marker_pub = None
     from collections import deque
     node.pending_frames = deque(maxlen=5)
@@ -119,6 +120,37 @@ def test_callback_queries_capture_time_and_preserves_map_frame():
     for call in node.tf_buffer.lookup_transform.call_args_list:
         assert call.args[2].sec == 1  # never latest Time(0)
     node.pose_pub.publish.assert_not_called()
+
+
+def test_callback_detection_diagnostics_keep_camera_frame_and_geometry():
+    node = fixture()
+    execute(node)
+    data = payload(node)
+    diagnostic = data["diagnostics"]
+    assert diagnostic["navigation_input"] is False
+    assert diagnostic["camera_frame_id"] == "optical"
+    assert diagnostic["image_size"] == [640, 480]
+    assert diagnostic["mask_format"] is None
+    det = diagnostic["detections"][0]
+    assert det["detection_id"] == 0 and det["track_confirmed"] is True
+    assert det["track_id"] == data["objects"][0]["track_id"]
+    assert det["localization_method"] == "depth" and det["n_points"] > 0
+    assert det["depth_iqr_m"] == 0.0
+    assert det["localization"]["xyz_camera"][2] == 2.0
+    raw = json.loads(node.det_pub.publish.call_args.args[0].data)
+    assert raw["detections"][0]["detection_id"] == 0
+
+
+def test_callback_annotated_image_preserves_capture_header():
+    node = fixture()
+    node.annotated_pub = Mock()
+    node.bridge.cv2_to_imgmsg = lambda pixels, encoding: NS(pixels=pixels, encoding=encoding)
+    with patch("atongmu_perception.viz.draw_result", side_effect=lambda image, result, show_range: image):
+        execute(node)
+    annotated = node.annotated_pub.publish.call_args.args[0]
+    assert annotated.header.frame_id == "optical" and annotated.header.stamp.sec == 1
+    assert annotated.encoding == "bgr8"
+    assert annotated.pixels.shape == (480, 640, 3)
 
 
 def test_callback_metres_and_millimetres_give_same_xy():
