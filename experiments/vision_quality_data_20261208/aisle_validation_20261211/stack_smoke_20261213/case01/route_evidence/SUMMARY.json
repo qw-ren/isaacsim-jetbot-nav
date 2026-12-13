@@ -1,0 +1,16 @@
+{
+  "images": 41,
+  "scans": 154,
+  "planar_packets": 648,
+  "tf_misses": 400,
+  "map_messages": 1,
+  "scan_tf_recovered": 0,
+  "scan_tf_expired": 14,
+  "scan_queue_evicted": 0,
+  "scan_pending_at_stop": 1,
+  "tf_misses_definition": "failed lookup attempts including retries; not dropped frames",
+  "estimated_path_length_m": 18.304835847230887,
+  "error": null,
+  "passed": true,
+  "scope": "map-frame observation atlas, not SLAM; scan endpoints only; vision classes unverified"
+}

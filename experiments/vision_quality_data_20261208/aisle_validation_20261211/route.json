@@ -1,0 +1,44 @@
+{
+  "frame_id": "map",
+  "map_sha256": "72eda81d728fddf2c89b8257123b28e627dcae98fd4f630d49e0e5680b73833d",
+  "waypoints": [
+    [
+      -13,
+      7,
+      3.141592653589793
+    ],
+    [
+      -13,
+      12,
+      1.5707963267948966
+    ],
+    [
+      -13,
+      20,
+      1.5707963267948966
+    ],
+    [
+      -13,
+      20,
+      -1.5707963267948966
+    ],
+    [
+      -13,
+      12,
+      -1.5707963267948966
+    ],
+    [
+      -13,
+      7,
+      -1.5707963267948966
+    ],
+    [
+      0,
+      7,
+      0
+    ]
+  ],
+  "source": "Second rack aisle; static occupancy audit includes unknown as blocked; minimum sampled clearance 1.55m, aisle 1.90m; no navigation safety parameter changes",
+  "planned_translation_m": 52.04,
+  "split_role": "validation_candidate_pending_duplicate_audit_and_human_review"
+}

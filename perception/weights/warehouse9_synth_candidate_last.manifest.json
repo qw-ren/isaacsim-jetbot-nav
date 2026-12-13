@@ -1,0 +1,21 @@
+{
+  "schema": "atongmu.model_manifest",
+  "version": 1,
+  "file": "warehouse9_synth_candidate_last.pt",
+  "name": "warehouse9_synth_candidate_last",
+  "status": "experimental_candidate",
+  "sha256": "e076a11e921f7b9a5286a29718019c4858dcaa44c5fe1de36f5dcd7c84d7bce1",
+  "size_bytes": 20306949,
+  "classes": [
+    "shelf",
+    "wall",
+    "box",
+    "pallet",
+    "barrier",
+    "cart",
+    "sign",
+    "person",
+    "forklift"
+  ],
+  "inference_version": "atongmu.planar.v1"
+}
