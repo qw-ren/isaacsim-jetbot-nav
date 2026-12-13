@@ -73,7 +73,3 @@ assets/textures/
 !perception/weights/
 !perception/weights/obstacles_best.pt
 !perception/weights/obstacles_best.manifest.json
-!perception/weights/warehouse9_candidate_last.pt
-!perception/weights/warehouse9_candidate_last.manifest.json
-!perception/weights/warehouse9_synth_candidate_last.pt
-!perception/weights/warehouse9_synth_candidate_last.manifest.json
