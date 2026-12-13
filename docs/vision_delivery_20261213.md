@@ -76,8 +76,8 @@ ros2 launch atongmu_perception_ros jetbot_planar.launch.py \
 
 ## 目标导航集成位置与验收边界
 
-视觉代码在本 PR 的 `perception/atongmu_perception/`；ROS 发布节点在 `ros2_ws/src/atongmu_perception_ros/atongmu_perception_ros/perception_node.py`；对象地图节点在同目录 `planar_map_node.py`。导航底座在团队 PR #6 对应的云端 `/home/admin/jetbot-warehouse/code_deploy_20261120`。另一个语义任务仓库在团队 PR #7、云端 `/home/admin/atongmu_deploy_20261120/team_semantic/jetbot-semantic-progress/ros2_ws/src/jetbot_semantic_nav/`。当前云端没有找到先前提到的“45 cm 匹配、90 秒记忆”指定箱子目标导航集成源码；因此这里不声称已将九类结果接入该目标选择器。
+视觉代码在本 PR 的 `perception/atongmu_perception/`；ROS 发布节点在 `ros2_ws/src/atongmu_perception_ros/atongmu_perception_ros/perception_node.py`；对象地图节点在同目录 `planar_map_node.py`。导航底座在团队 PR #6 对应的云端 `/home/admin/jetbot-warehouse/code_deploy_20261120`。PR #7 是独立的三维真值语义导航。团队另有 Git 分支 `integration/jetbot-pr8-pr9-20261126`，其中 `ros2_ws/src/jetbot_semantic_nav/jetbot_semantic_nav/vision_mapper.py` 和 `planar_objects.py` 已实现二维视觉消费者与同类 0.45 米空间关联、45 仿真秒/90 墙钟秒记忆；`manager.py` 从 `/semantic/objects/visual_map` 查询并预览接近点。该分支基于本 PR 的旧视觉提交，尚未纳入此次九类候选及跳变修复；当前检查的云端部署路径也未发现它的实际运行版本。具体核对见 `docs/vision_interface_audit_20261213.md`。
 
-集成侧应在其实际导航仓库的目标选择/任务管理节点订阅 `/perception/objects_2d` 或 `/semantic/objects/map_2d`，校验 `schema/version`、`frame_id=map`、采集 `stamp` 和有效期，再以指定目标的实例级关联和可见性选择可达接近点，交给现有 Nav2。协议与字段见 `docs/planar_perception_handoff.md`。`object_id`/`track_id` 仅是短期跟踪标识；地图中紧凑类的 1.5 米跳变保护只拦截明显瞬移，不产生永久身份。PR #7 的 `/semantic/objects/observations` 是三维盒子协议，不能直接把本二维观测 JSON 送入。需要在导航集成仓库内实现二维消费者，不能通过改话题名伪装兼容。
+已有集成分支的实际链路为 `/perception/objects_2d` → `VisionMapper` → `/semantic/objects/visual_map` → `manager.py`；`/semantic/objects/map_2d` 是本视觉模块自己的五秒缓存，协议不同，不能接到任务管理器。集成配置生成器 `ros2_ws/src/jetbot_semantic_nav/tools/make_visual_map_config.py` 目前读取默认八类 YAML，即使改用九类权重也只筛选前八类；其地图层还不接纳 `forklift`。若任务要求叉车导航，需由集成分支维护者修改类别策略并验证。`object_id`/`track_id` 仍仅是短期跟踪标识；1.5 米跳变保护不产生永久身份。PR #7 的 `/semantic/objects/observations` 是三维盒子协议，不能直接送入本二维观测 JSON。协议与字段见 `docs/planar_perception_handoff.md`。
 
 最终目标验收需在新货架路线选定一个箱子，转弯、短时遮挡和重新出现后证明仍指向同一实例，并检查接近点相机可见性、目标位置和到达事件。当前五帧重推只说明候选改善了部分可见目标的检测，不能证明跨视角身份或已到达；证据在 `experiments/vision_quality_data_20261208/crossview_recheck_20261213/`。
