@@ -1,0 +1,19 @@
+{
+  "frame_id": "map",
+  "map_sha256": "72eda81d728fddf2c89b8257123b28e627dcae98fd4f630d49e0e5680b73833d",
+  "waypoints": [
+    [
+      -8,
+      7,
+      3.141592653589793
+    ],
+    [
+      0,
+      7,
+      0
+    ]
+  ],
+  "source": "short aisle out-and-back smoke test for synchronized visual stack",
+  "planned_translation_m": 16.06,
+  "split_role": "validation_candidate_pending_duplicate_audit_and_human_review"
+}

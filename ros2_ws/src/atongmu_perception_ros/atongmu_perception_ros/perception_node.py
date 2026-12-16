@@ -67,6 +67,7 @@ class PerceptionNode(Node):
         self.declare_parameter("camera_frame", "camera_color_optical_frame")  # 必须是光学系（z 朝前）
         self.declare_parameter("laser_frame", "laser_frame")
         self.declare_parameter("publish_markers", True)
+        self.declare_parameter("publish_annotated_image", True)
         self.declare_parameter("sync_slop", 0.06)
         self.declare_parameter("scan_slop", 0.06)
         self.declare_parameter("require_map", False)
@@ -117,6 +118,8 @@ class PerceptionNode(Node):
             .02, self._retry_pending, clock=Clock(clock_type=ClockType.STEADY_TIME))
 
         self.det_pub = self.create_publisher(String, "/perception/detections", 10)
+        self.annotated_pub = (self.create_publisher(Image, "/perception/annotated_image", 10)
+                              if p("publish_annotated_image").value else None)
         self.pose_pub = self.create_publisher(String, "/perception/object_poses", 10)
         self.planar_pub = self.create_publisher(String, "/perception/objects_2d", 10)
         self.marker_pub = self.create_publisher(MarkerArray, "/perception/markers", 10) if p("publish_markers").value else None
@@ -273,6 +276,7 @@ class PerceptionNode(Node):
             base_frame=self.base_frame,
             output_frame=self.map_frame,
             estimate_sizes=False,
+            camera_frame_id=image_msg.header.frame_id,
         )
 
         # Pipeline defaults are not the actual acquisition frame label.
@@ -282,7 +286,7 @@ class PerceptionNode(Node):
             "frame_id": image_msg.header.frame_id,
             "image_size": list(result.image_size) if result.image_size else None,
             "latency_ms": round(result.latency_ms, 2),
-            "detections": [d.to_dict() for d in result.detections],
+            "detections": result.diagnostics,
         }
         pose_payload = {
             "stamp": result.stamp,
@@ -291,6 +295,15 @@ class PerceptionNode(Node):
             "objects": [o.to_dict() for o in result.objects],
         }
         self.det_pub.publish(String(data=json.dumps(json_finite(det_payload), ensure_ascii=False, allow_nan=False)))
+        if self.annotated_pub is not None:
+            try:
+                from atongmu_perception.viz import draw_result
+                annotated = self.bridge.cv2_to_imgmsg(draw_result(image, result, show_range=False),
+                                                        encoding="bgr8")
+                annotated.header = image_msg.header
+                self.annotated_pub.publish(annotated)
+            except Exception as exc:  # display failure must not suppress observation messages
+                self.get_logger().warn("检测画面发布失败: %s" % exc, throttle_duration_sec=5.0)
         if self.publish_legacy:
             self.pose_pub.publish(String(data=json.dumps(json_finite(pose_payload), ensure_ascii=False, allow_nan=False)))
         self.sequence += 1
@@ -353,7 +366,8 @@ def main(args=None) -> None:
         pass
     finally:
         node.destroy_node()
-        rclpy.shutdown()
+        if rclpy.ok():
+            rclpy.shutdown()
 
 
 if __name__ == "__main__":

@@ -2,6 +2,7 @@
 
 > 2026-11-20：当前按**二维平面**方案推进：图像检测框 + 类别/track_id/平面 XY，
 > JetBot 专用入口为 `ros2 launch atongmu_perception_ros jetbot_planar.launch.py`。
+> 2026-12-13 九类候选权重、复核数据、云端运行证据与导航对接路径见 [视觉交付说明](../docs/vision_delivery_20261213.md)。
 > 新接口 `/perception/objects_2d` 与服务器验收见
 > [二维对接说明](../docs/planar_perception_handoff.md)。以下三维定位描述保留为历史几何实现说明；
 > 当前 ROS 平面流程不估计三维框或尺寸，旧语义导航三维盒协议需要下游另作二维适配。
@@ -141,5 +142,5 @@ perception/
 ├── configs/perception.yaml 参数
 ├── scripts/                demo_detect / live_preview / demo_locate_3d / train_yolo（自定义障碍物模型）
 ├── tests/                  36 个单元测试
-└── weights/                模型权重（八类 obstacles_best.pt 与 manifest 已交付，其余默认忽略）
+└── weights/                模型权重（正式八类与两份实验九类候选及其 manifest 已交付）
 ```

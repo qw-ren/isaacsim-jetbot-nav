@@ -1,0 +1,85 @@
+{
+  "weights_sha256": "e076a11e921f7b9a5286a29718019c4858dcaa44c5fe1de36f5dcd7c84d7bce1",
+  "annotations_sha256": "5b86ec8418b0fa4696cf0677b918e7b05aeb0a71bafa349f05489a842aeb6927",
+  "frames": 29,
+  "skipped_first_holdout": 16,
+  "confidence": 0.25,
+  "match_iou": 0.5,
+  "per_class": {
+    "shelf": {
+      "tp": 43,
+      "fp": 18,
+      "fn": 17,
+      "support": 60,
+      "precision": 0.7049180327868853,
+      "recall": 0.7166666666666667
+    },
+    "wall": {
+      "tp": 5,
+      "fp": 2,
+      "fn": 2,
+      "support": 7,
+      "precision": 0.7142857142857143,
+      "recall": 0.7142857142857143
+    },
+    "box": {
+      "tp": 116,
+      "fp": 14,
+      "fn": 40,
+      "support": 156,
+      "precision": 0.8923076923076924,
+      "recall": 0.7435897435897436
+    },
+    "pallet": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "support": 0,
+      "precision": null,
+      "recall": null
+    },
+    "barrier": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "support": 0,
+      "precision": null,
+      "recall": null
+    },
+    "cart": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "support": 0,
+      "precision": null,
+      "recall": null
+    },
+    "sign": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "support": 0,
+      "precision": null,
+      "recall": null
+    },
+    "person": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "support": 0,
+      "precision": null,
+      "recall": null
+    },
+    "forklift": {
+      "tp": 28,
+      "fp": 0,
+      "fn": 2,
+      "support": 30,
+      "precision": 1.0,
+      "recall": 0.9333333333333333
+    }
+  },
+  "forklift_overlapping_old_class_predictions": {},
+  "forklift_ground_truth_boxes": 30,
+  "notes": "Fixed threshold and IoU only; not mAP. Forklift overlap count applies only to the eight-class model."
+}

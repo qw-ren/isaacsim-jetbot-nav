@@ -147,3 +147,44 @@ def test_association_evidence_keeps_same_frame_bbox_and_unconfirmed_detections()
     assert wire['objects'] == []
     assert wire['diagnostics']['detections'][0]['output_status'] == 'unconfirmed_track'
     validate_message(json.loads(json.dumps(wire, allow_nan=False)), 'chassis')
+
+
+def test_diagnostics_expose_unconfirmed_and_truncated_without_map_object():
+    cfg = PerceptionConfig()
+    cfg.fusion.enabled = False
+    cfg.localizer.use_ground_plane_fallback = False
+    pipe = PerceptionPipeline(cfg, detector=object())
+    image = np.zeros((240, 320, 3), dtype=np.uint8)
+    depth = np.zeros((240, 320), dtype=np.float32)
+    det = Detection2D(2, "box", .7, (0, 10, 20, 50), stamp=1.5)
+    result = pipe.process(image=image, depth=depth, detections=[det], stamp=1.5,
+                          camera_frame_id="jetbot/camera_optical", estimate_sizes=False)
+    assert result.objects == []
+    info = planar_observations(result, "run", 1)["diagnostics"]
+    assert info["camera_frame_id"] == "jetbot/camera_optical"
+    assert info["image_size"] == [320, 240]
+    record = info["detections"][0]
+    assert record["track_id"] is None and record["track_confirmed"] is False
+    assert record["localization_method"] == "none" and record["localization"] is None
+    assert set(record["quality_flags"]) == {"image_boundary", "depth_insufficient", "unlocalized"}
+    json.dumps(info, allow_nan=False)
+
+
+def test_diagnostics_preserve_unconfirmed_depth_measurement_and_dispersion():
+    cfg = PerceptionConfig()
+    cfg.fusion.enabled = False
+    pipe = PerceptionPipeline(cfg, detector=object())
+    image = np.zeros((240, 320, 3), dtype=np.uint8)
+    depth = np.full((240, 320), 4., dtype=np.float32)
+    depth[:, :160] = 2.
+    det = Detection2D(2, "box", .8, (120, 80, 200, 160), stamp=1.5)
+    result = pipe.process(image=image, depth=depth, detections=[det], stamp=1.5,
+                          estimate_sizes=False)
+    data = planar_observations(result, "run", 1)
+    assert data["objects"] == []
+    record = data["diagnostics"]["detections"][0]
+    assert record["output_status"] == "unconfirmed_track"
+    assert record["track_id"] is None and record["localization"] is not None
+    assert record["n_points"] > 0 and record["depth_iqr_m"] == 2.0
+    assert record["point_frame"] == result.frame_id
+    json.dumps(data, allow_nan=False)

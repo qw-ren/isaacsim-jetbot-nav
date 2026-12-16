@@ -38,6 +38,10 @@ def draw_result(
     import cv2
 
     canvas = image.copy()
+    # Draw the HUD first: a top-edge detection must remain visible above it.
+    hud = "dets=%d  %.1f ms" % (len(result.detections), result.latency_ms)
+    cv2.rectangle(canvas, (0, 0), (230, 26), (30, 30, 30), -1)
+    cv2.putText(canvas, hud, (6, 18), cv2.FONT_HERSHEY_SIMPLEX, 0.5, (230, 230, 230), 1, cv2.LINE_AA)
     loc_by_id = {o.detection_id: o for o in result.objects}
     for idx, det in enumerate(result.detections):
         color = class_color(det.class_name)
@@ -64,9 +68,6 @@ def draw_result(
             u, v = det.center
             cv2.circle(canvas, (int(u), int(v)), 3, color, -1)
 
-    hud = "dets=%d  %.1f ms" % (len(result.detections), result.latency_ms)
-    cv2.rectangle(canvas, (0, 0), (230, 26), (30, 30, 30), -1)
-    cv2.putText(canvas, hud, (6, 18), cv2.FONT_HERSHEY_SIMPLEX, 0.5, (230, 230, 230), 1, cv2.LINE_AA)
     return canvas
 
 

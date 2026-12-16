@@ -1,4 +1,4 @@
-import json,subprocess,sys,tempfile,unittest
+import hashlib,json,subprocess,sys,tempfile,unittest
 from pathlib import Path
 
 
@@ -9,6 +9,9 @@ class VisualConfigTests(unittest.TestCase):
             (root/'perception/configs/perception.yaml').write_text('detector:\n  weights: old.pt\n  classes: [shelf, wall, box, pallet, barrier, cart, sign, person]\n')
             # Fake bytes are configuration fixtures; no model is imported or executed.
             (root/'weights.pt').write_bytes(b'configuration fixture only')
+            (root/'weights.manifest.json').write_text(json.dumps(dict(
+                sha256=hashlib.sha256((root/'weights.pt').read_bytes()).hexdigest(),
+                classes=['shelf','wall','box','pallet','barrier','cart','sign','person'])))
             (root/'grounding.pt').write_bytes(b'configuration fixture only')
             c=dict(semantic=dict(topics={},mode='ground_truth_oracle',fixtures=[{'id':'old'}],registered_groups=[{'id':'old'}],object_grounding={'bindings':{'old':'truth'}}),extensions={'probe':True},visualization={'record_video':True},parameter_overrides={'frozen':123})
             (root/'base.json').write_text(json.dumps(c))

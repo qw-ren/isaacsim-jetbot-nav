@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-16",
+  "base": "6021cd694a630cdf348984f6707f3ec3f7bde697",
+  "vision_upstream": "8584d64233729550afd60baf24bc2b7a85f53b21",
+  "candidate_sha256": "e076a11e921f7b9a5286a29718019c4858dcaa44c5fe1de36f5dcd7c84d7bce1",
+  "archives": [
+    {
+      "file": "vision_map_evidence_20261216_01.tgz",
+      "bytes": 32487008,
+      "sha256": "4d7155fcd4c3b8e2b65399cc40e062b396cc8eaabdf12c62839825feba5f47c4",
+      "files_verified": 595
+    },
+    {
+      "file": "surface_ros_evidence_20261216_01.tgz",
+      "bytes": 1227842,
+      "sha256": "135d9f935bb675b7f0e60db92d5e3c037f9de8c077140daf97a6140f23e92ac7",
+      "files_verified": 24
+    }
+  ],
+  "component_checks_reported": 233,
+  "local_asset_checks_skipped": 3,
+  "tools_tests": 24,
+  "default_gate_changed": false,
+  "PPO_work": false,
+  "truth_input": false,
+  "physical_instance_acceptance": false,
+  "navigation_consumer_connected": false,
+  "online_validation": "actual ROS replay of captured data; not a simultaneous live simulation + mapper navigation trial"
+}

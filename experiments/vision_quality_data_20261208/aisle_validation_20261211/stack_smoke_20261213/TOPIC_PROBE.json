@@ -1,0 +1,28 @@
+{
+  "annotated_messages": 15,
+  "diagnostic_messages": 15,
+  "matched": true,
+  "frame_id": "jetbot/camera_optical",
+  "image_size": [
+    320,
+    240
+  ],
+  "diagnostic_fields": [
+    "bbox",
+    "class_id",
+    "class_name",
+    "confidence",
+    "depth_iqr_m",
+    "detection_id",
+    "localization",
+    "localization_method",
+    "n_points",
+    "output_status",
+    "point_frame",
+    "position",
+    "quality_flags",
+    "stamp",
+    "track_confirmed",
+    "track_id"
+  ]
+}

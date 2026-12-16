@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "error": null,
+  "domain": 52,
+  "scope": "actual ROS mapper and recorded exact RGB-D/estimated acquisition TF; no running simulator or actuators",
+  "first_depth_delayed_until_second_frame": true,
+  "input_frames": 68,
+  "output_messages": 68,
+  "runtime": {
+    "processed": 68,
+    "errors": [],
+    "published_topics": [
+      "/semantic/objects/surface_map"
+    ],
+    "actuator_topics": [],
+    "tf_publisher": false,
+    "navigation_input": false
+  },
+  "offline_online_identity_counts_match": true,
+  "child_exit_code": 0,
+  "published_fixture_topics": [
+    "/clock",
+    "/jetbot/image_raw",
+    "/jetbot/depth/image_rect_raw",
+    "/perception/objects_2d"
+  ],
+  "actuator_topics": [],
+  "physical_identity_qualified": false
+}

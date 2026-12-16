@@ -1,0 +1,14 @@
+{
+  "image": "raw/rgb_00082.png",
+  "bbox": [
+    0,
+    28.3,
+    316.5,
+    88.3
+  ],
+  "from_class": "box",
+  "to_class": "wall",
+  "authorization": "User response: 改为 wall（墙面）",
+  "original_sha256": "8b2d992de03d62cd7c080e292dcec74e2db085fa32c305227c082c2000ec0191",
+  "corrected_sha256": "47f16168ce7e2145001f9ddc16553daa33951d1b69fb19a2422b177c5c2c8e92"
+}

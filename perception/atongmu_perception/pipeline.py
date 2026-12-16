@@ -89,6 +89,7 @@ class PerceptionPipeline:
         base_frame: str = "base_link",
         output_frame: str = "map",
         estimate_sizes: bool = True,
+        camera_frame_id: str = "camera_link",
     ) -> PerceptionResult:
         """处理一帧。
 
@@ -125,7 +126,40 @@ class PerceptionPipeline:
                 )
 
         objects: List[ObjectPose3D] = []
+        diagnostics = []
         for idx, (det, loc) in enumerate(zip(detections, localizations)):
+            track_id = track_ids[idx]
+            confirmed = (track_id is not None and self.tracker is not None
+                         and self.tracker.is_confirmed(track_id))
+            flags = []
+            if image is not None:
+                h, w = image.shape[:2]
+                x1, y1, x2, y2 = det.bbox
+                if x1 <= 0 or y1 <= 0 or x2 >= w or y2 >= h:
+                    flags.append("image_boundary")
+            if depth is None:
+                flags.append("depth_unavailable")
+            elif loc.method in ("ground", "none"):
+                flags.append("depth_insufficient")
+            if loc.method == "ground":
+                flags.append("ground_assumption")
+            if loc.xyz_base is None:
+                flags.append("unlocalized")
+            diagnostics.append({
+                "detection_id": idx,
+                **det.to_dict(),
+                "track_id": track_id if confirmed else None,
+                "track_confirmed": bool(confirmed),
+                "localization_method": loc.method,
+                "n_points": loc.n_points,
+                "depth_iqr_m": loc.depth_iqr_m,
+                "localization": loc.to_dict() if loc.xyz_base is not None else None,
+                "point_frame": None,
+                "position": None,
+                "output_status": "unlocalized" if loc.xyz_base is None else (
+                    "localized_track" if confirmed else "unconfirmed_track"),
+                "quality_flags": flags,
+            })
             if loc.xyz_base is None:
                 continue  # 完全无法定位的目标不输出，避免下游拿到 NaN
             p_base = np.asarray(loc.xyz_base, dtype=np.float64)
@@ -135,9 +169,9 @@ class PerceptionPipeline:
             else:
                 p_map = p_base
                 frame_id = base_frame
-            track_id = track_ids[idx]
-            if track_id is not None and self.tracker is not None and not self.tracker.is_confirmed(track_id):
-                track_id = None
+            diagnostics[-1]["point_frame"] = frame_id
+            diagnostics[-1]["position"] = [float(v) for v in p_map]
+            track_id = track_id if confirmed else None
             objects.append(
                 ObjectPose3D(
                     detection_id=idx,
@@ -163,6 +197,8 @@ class PerceptionPipeline:
             latency_ms=(time.perf_counter() - t0) * 1000.0,
             frame_id=output_frame if T_map_base is not None else base_frame,
             image_size=img_hw,
+            camera_frame_id=camera_frame_id,
+            diagnostics=diagnostics,
         )
         self.n_frames += 1
         self.last_result = result

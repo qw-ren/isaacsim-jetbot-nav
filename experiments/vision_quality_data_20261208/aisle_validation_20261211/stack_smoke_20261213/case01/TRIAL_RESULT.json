@@ -1,0 +1,125 @@
+{
+  "case": "/home/admin/jetbot-warehouse/artifacts/warehouse_visual_stack_20261213_01",
+  "passed": true,
+  "missions": [
+    {
+      "id": "random_aisle_01",
+      "goal": [
+        -8.0,
+        7.0,
+        3.141592653589793
+      ],
+      "passed": true,
+      "truth_input": false,
+      "velocity_publisher": false,
+      "request_sha256": "5d0efb6f597a0283d2e3bd605e21e49ad8a10967ef7b0cc4b9a103adcafd1ced",
+      "start_map_pose": [
+        -0.013374293012928735,
+        6.007647490328982
+      ],
+      "native_status": 4,
+      "final_map_pose": [
+        -7.957456512663435,
+        7.012932137880574
+      ],
+      "estimated_goal_error_m": 0.04446558787330543,
+      "gate_at_result": {
+        "wall": 688.652043794,
+        "sim": 50.609998869,
+        "armed": true,
+        "reason": "ENABLED",
+        "fault": null,
+        "output": [
+          0.0,
+          0.0
+        ],
+        "predicted_clearance_m": 2.4672293663024902,
+        "scan_stamp": 50.449997674,
+        "stream_wall_ages": {
+          "clock": 0.056097851000004084,
+          "scan": 0.3460826310000584,
+          "odom": 0.06391434799991202,
+          "input": 0.021837062000031437
+        },
+        "raw_candidate": [
+          0.0,
+          0.0
+        ],
+        "clipped_candidate": [
+          0.0,
+          0.0
+        ]
+      },
+      "disarm_success": true
+    },
+    {
+      "id": "random_aisle_02",
+      "goal": [
+        0.0,
+        7.0,
+        0.0
+      ],
+      "passed": true,
+      "truth_input": false,
+      "velocity_publisher": false,
+      "request_sha256": "d0b5a310038e79747526f74bbdfcda074317b712561bad13882417def3c5d978",
+      "start_map_pose": [
+        -7.948410250656713,
+        7.018120929947818
+      ],
+      "native_status": 4,
+      "final_map_pose": [
+        -0.03499298301777561,
+        7.000246723602973
+      ],
+      "estimated_goal_error_m": 0.03499385278900562,
+      "gate_at_result": {
+        "wall": 839.855260712,
+        "sim": 87.149998052,
+        "armed": true,
+        "reason": "ENABLED",
+        "fault": null,
+        "output": [
+          0.0,
+          0.0
+        ],
+        "predicted_clearance_m": 1.8035340309143066,
+        "scan_stamp": 87.009996857,
+        "stream_wall_ages": {
+          "clock": 0.01513261299999158,
+          "scan": 0.15246092600000338,
+          "odom": 0.02391284700001961,
+          "input": 0.013475901999981943
+        },
+        "raw_candidate": [
+          0.0,
+          0.0
+        ],
+        "clipped_candidate": [
+          0.0,
+          0.0
+        ]
+      },
+      "disarm_success": true
+    }
+  ],
+  "model": "/home/admin/datasets/warehouse9_runs/real_synth120_adamw_fixed20/weights/last.pt",
+  "navigation_passed": true,
+  "capture_exit": 0,
+  "capture_summary": {
+    "images": 41,
+    "scans": 154,
+    "planar_packets": 648,
+    "tf_misses": 400,
+    "map_messages": 1,
+    "scan_tf_recovered": 0,
+    "scan_tf_expired": 14,
+    "scan_queue_evicted": 0,
+    "scan_pending_at_stop": 1,
+    "tf_misses_definition": "failed lookup attempts including retries; not dropped frames",
+    "estimated_path_length_m": 18.304835847230887,
+    "error": null,
+    "passed": true,
+    "scope": "map-frame observation atlas, not SLAM; scan endpoints only; vision classes unverified"
+  }
+}

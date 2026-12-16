@@ -1,0 +1,121 @@
+{
+  "frames": 43,
+  "objects": 9,
+  "objects_with_three_views": 3,
+  "rejected_components": 0,
+  "hypotheses": [
+    {
+      "object_id": "surface-map:0001",
+      "class_name": "box",
+      "observations": 26,
+      "first_stamp": 3.689999918,
+      "last_stamp": 25.889999421,
+      "image_track_ids": [],
+      "widest_evidence_pair_angle_deg": 71.34291355944178,
+      "persistence_roundtrip": true,
+      "validated_physical_identity": false,
+      "evidence_pair_gap_sim_s": 21.599999517
+    },
+    {
+      "object_id": "surface-map:0002",
+      "class_name": "box",
+      "observations": 21,
+      "first_stamp": 3.689999918,
+      "last_stamp": 15.689999649,
+      "image_track_ids": [],
+      "widest_evidence_pair_angle_deg": 61.571484967868386,
+      "persistence_roundtrip": true,
+      "validated_physical_identity": false,
+      "evidence_pair_gap_sim_s": 11.999999731
+    },
+    {
+      "object_id": "surface-map:0003",
+      "class_name": "box",
+      "observations": 17,
+      "first_stamp": 15.689999649,
+      "last_stamp": 28.889999354,
+      "image_track_ids": [],
+      "widest_evidence_pair_angle_deg": 11.738561999949475,
+      "persistence_roundtrip": true,
+      "validated_physical_identity": false,
+      "evidence_pair_gap_sim_s": 13.199999705
+    },
+    {
+      "object_id": "surface-map:0004",
+      "class_name": "box",
+      "observations": 2,
+      "first_stamp": 16.289999636,
+      "last_stamp": 16.889999622,
+      "image_track_ids": [],
+      "widest_evidence_pair_angle_deg": 3.4740271735714012,
+      "persistence_roundtrip": true,
+      "validated_physical_identity": false,
+      "evidence_pair_gap_sim_s": 0.5999999860000003
+    },
+    {
+      "object_id": "surface-map:0005",
+      "class_name": "box",
+      "observations": 1,
+      "first_stamp": 17.489999609,
+      "last_stamp": 17.489999609,
+      "image_track_ids": [],
+      "widest_evidence_pair_angle_deg": 0,
+      "persistence_roundtrip": true,
+      "validated_physical_identity": false
+    },
+    {
+      "object_id": "surface-map:0006",
+      "class_name": "box",
+      "observations": 1,
+      "first_stamp": 21.089999529,
+      "last_stamp": 21.089999529,
+      "image_track_ids": [],
+      "widest_evidence_pair_angle_deg": 0,
+      "persistence_roundtrip": true,
+      "validated_physical_identity": false
+    },
+    {
+      "object_id": "surface-map:0007",
+      "class_name": "box",
+      "observations": 1,
+      "first_stamp": 21.089999529,
+      "last_stamp": 21.089999529,
+      "image_track_ids": [],
+      "widest_evidence_pair_angle_deg": 0,
+      "persistence_roundtrip": true,
+      "validated_physical_identity": false
+    },
+    {
+      "object_id": "surface-map:0008",
+      "class_name": "box",
+      "observations": 2,
+      "first_stamp": 22.889999488,
+      "last_stamp": 27.089999394,
+      "image_track_ids": [],
+      "widest_evidence_pair_angle_deg": 0.4263125664623476,
+      "persistence_roundtrip": true,
+      "validated_physical_identity": false,
+      "evidence_pair_gap_sim_s": 4.199999905999999
+    },
+    {
+      "object_id": "surface-map:0009",
+      "class_name": "box",
+      "observations": 1,
+      "first_stamp": 27.089999394,
+      "last_stamp": 27.089999394,
+      "image_track_ids": [],
+      "widest_evidence_pair_angle_deg": 0,
+      "persistence_roundtrip": true,
+      "validated_physical_identity": false
+    }
+  ],
+  "navigation_input": false,
+  "validated_physical_identity": false,
+  "ros_imported": false,
+  "published_topics": [],
+  "missing": [
+    "independent physical-instance labels",
+    "navigation consumer qualification"
+  ],
+  "note": "Measured depth components + HSV + 3D surface overlap; not ConceptGraphs or an instance segmentation model"
+}

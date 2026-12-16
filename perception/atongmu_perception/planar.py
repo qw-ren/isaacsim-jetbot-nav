@@ -43,6 +43,8 @@ def planar_observations(result: PerceptionResult, session_id: str, sequence: int
             position=list(obj.position) if obj else None,
             output_status=("not_localized" if obj is None else
                            "unconfirmed_track" if obj.track_id is None else "localized_track")))
+    if result.diagnostics:
+        diagnostics = result.diagnostics
     objects = []
     for obj in result.objects:
         loc = obj.localization
@@ -79,5 +81,5 @@ def planar_observations(result: PerceptionResult, session_id: str, sequence: int
         "diagnostics": json_finite(dict(schema="atongmu.association_evidence", version=1,
             navigation_input=False, camera_frame_id=result.camera_frame_id,
             image_size=list(result.image_size) if result.image_size else None,
-            detections=diagnostics)),
+            mask_format=None, detections=diagnostics)),
     }

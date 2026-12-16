@@ -1,0 +1,358 @@
+{
+  "case": "/home/admin/jetbot-warehouse/artifacts/warehouse_validation_20261211_01",
+  "passed": true,
+  "missions": [
+    {
+      "id": "random_aisle_01",
+      "goal": [
+        -13.0,
+        7.0,
+        3.141592653589793
+      ],
+      "passed": true,
+      "truth_input": false,
+      "velocity_publisher": false,
+      "request_sha256": "5bbac739848fcf1016dd0745fdd0f5b104d289085f0cd920163adb4f2927eb94",
+      "start_map_pose": [
+        -0.015764313055480567,
+        6.00756944316581
+      ],
+      "native_status": 4,
+      "final_map_pose": [
+        -12.972790806733618,
+        7.001814338790661
+      ],
+      "estimated_goal_error_m": 0.02726961722237044,
+      "gate_at_result": {
+        "wall": 838.700562069,
+        "sim": 68.409998471,
+        "armed": true,
+        "reason": "ENABLED",
+        "fault": null,
+        "output": [
+          0.0,
+          0.0
+        ],
+        "predicted_clearance_m": 2.651655673980713,
+        "scan_stamp": 68.289997275,
+        "stream_wall_ages": {
+          "odom": 0.055106000000023414,
+          "clock": 0.042125271999907454,
+          "scan": 0.20863789199995608,
+          "input": 0.019086539999989327
+        },
+        "raw_candidate": [
+          0.0,
+          0.0
+        ],
+        "clipped_candidate": [
+          0.0,
+          0.0
+        ]
+      },
+      "disarm_success": true
+    },
+    {
+      "id": "random_aisle_02",
+      "goal": [
+        -13.0,
+        12.0,
+        1.5707963267948966
+      ],
+      "passed": true,
+      "truth_input": false,
+      "velocity_publisher": false,
+      "request_sha256": "fbd4e1f4d002c92640b42b57e498fd78c248fdbc89ef841976cabc41e0d3c422",
+      "start_map_pose": [
+        -12.97172957583842,
+        7.001708827988568
+      ],
+      "native_status": 4,
+      "final_map_pose": [
+        -13.012011327180623,
+        11.960623362919563
+      ],
+      "estimated_goal_error_m": 0.041167845807188366,
+      "gate_at_result": {
+        "wall": 954.423786499,
+        "sim": 90.929997968,
+        "armed": true,
+        "reason": "ENABLED",
+        "fault": null,
+        "output": [
+          0.0,
+          0.0
+        ],
+        "predicted_clearance_m": 1.9540472030639648,
+        "scan_stamp": 90.849996771,
+        "stream_wall_ages": {
+          "odom": 0.09842907000006562,
+          "clock": 0.08490896000000703,
+          "scan": 0.058928510999976425,
+          "input": 0.010326173000066774
+        },
+        "raw_candidate": [
+          0.0,
+          0.0
+        ],
+        "clipped_candidate": [
+          0.0,
+          0.0
+        ]
+      },
+      "disarm_success": true
+    },
+    {
+      "id": "random_aisle_03",
+      "goal": [
+        -13.0,
+        20.0,
+        1.5707963267948966
+      ],
+      "passed": true,
+      "truth_input": false,
+      "velocity_publisher": false,
+      "request_sha256": "3db01e835282221bcd149394b5782c4e4162e3715f4970dbfe06ec2edaa33ffe",
+      "start_map_pose": [
+        -13.008909736716932,
+        11.958840972070199
+      ],
+      "native_status": 4,
+      "final_map_pose": [
+        -12.968263610746487,
+        19.96628698619625
+      ],
+      "estimated_goal_error_m": 0.04630081751527143,
+      "gate_at_result": {
+        "wall": 1099.188219278,
+        "sim": 118.829997344,
+        "armed": true,
+        "reason": "ENABLED",
+        "fault": null,
+        "output": [
+          0.0,
+          0.0
+        ],
+        "predicted_clearance_m": 1.906834363937378,
+        "scan_stamp": 118.709996148,
+        "stream_wall_ages": {
+          "odom": 0.02753251000012824,
+          "clock": 0.014425442999936422,
+          "scan": 0.1695650569999998,
+          "input": 0.02196015799995621
+        },
+        "raw_candidate": [
+          0.0,
+          0.0
+        ],
+        "clipped_candidate": [
+          0.0,
+          0.0
+        ]
+      },
+      "disarm_success": true
+    },
+    {
+      "id": "random_aisle_04",
+      "goal": [
+        -13.0,
+        20.0,
+        -1.5707963267948966
+      ],
+      "passed": true,
+      "truth_input": false,
+      "velocity_publisher": false,
+      "request_sha256": "361510c14e9a17595068a826d500d4a8f68e1665da50376cc5c51dd53d716bac",
+      "start_map_pose": [
+        -12.967240680433239,
+        19.96649619402664
+      ],
+      "native_status": 4,
+      "final_map_pose": [
+        -12.987192862692503,
+        19.994472433016856
+      ],
+      "estimated_goal_error_m": 0.01394907748800017,
+      "gate_at_result": {
+        "wall": 1151.349939267,
+        "sim": 129.28999711,
+        "armed": true,
+        "reason": "ENABLED",
+        "fault": null,
+        "output": [
+          0.0,
+          0.040000000000000015
+        ],
+        "predicted_clearance_m": 1.9157687425613406,
+        "scan_stamp": 129.169995914,
+        "stream_wall_ages": {
+          "odom": 0.010966699000164226,
+          "clock": 0.054028731000016705,
+          "scan": 0.13335559600000124,
+          "input": 0.049129321999998865
+        },
+        "raw_candidate": [
+          0.0,
+          0.040000000000000015
+        ],
+        "clipped_candidate": [
+          0.0,
+          0.040000000000000015
+        ]
+      },
+      "disarm_success": true
+    },
+    {
+      "id": "random_aisle_05",
+      "goal": [
+        -13.0,
+        12.0,
+        -1.5707963267948966
+      ],
+      "passed": true,
+      "truth_input": false,
+      "velocity_publisher": false,
+      "request_sha256": "ae4cce873e49017747c133e12988927de55a2fba95ff87aa679e105f59175348",
+      "start_map_pose": [
+        -12.985909469843458,
+        19.994374317867248
+      ],
+      "native_status": 4,
+      "final_map_pose": [
+        -13.027661293709622,
+        12.01060512301476
+      ],
+      "estimated_goal_error_m": 0.02962458107464401,
+      "gate_at_result": {
+        "wall": 1281.475561817,
+        "sim": 157.709996475,
+        "armed": true,
+        "reason": "ENABLED",
+        "fault": null,
+        "output": [
+          0.0,
+          0.0
+        ],
+        "predicted_clearance_m": 2.076699733734131,
+        "scan_stamp": 157.609995279,
+        "stream_wall_ages": {
+          "odom": 0.045187606999888885,
+          "clock": 0.0318211409999094,
+          "scan": 0.01000929199994971,
+          "input": 0.011692904000028648
+        },
+        "raw_candidate": [
+          0.0,
+          0.0
+        ],
+        "clipped_candidate": [
+          0.0,
+          0.0
+        ]
+      },
+      "disarm_success": true
+    },
+    {
+      "id": "random_aisle_06",
+      "goal": [
+        -13.0,
+        7.0,
+        -1.5707963267948966
+      ],
+      "passed": true,
+      "truth_input": false,
+      "velocity_publisher": false,
+      "request_sha256": "0f2d507b20a594f77e5f5edd1501518319eb04132e1851bbf312c10fbe60533f",
+      "start_map_pose": [
+        -13.035264521459737,
+        12.006504914681827
+      ],
+      "native_status": 4,
+      "final_map_pose": [
+        -13.022332763011118,
+        7.033340274736445
+      ],
+      "estimated_goal_error_m": 0.04012887019606198,
+      "gate_at_result": {
+        "wall": 1362.556120576,
+        "sim": 176.769996049,
+        "armed": true,
+        "reason": "ENABLED",
+        "fault": null,
+        "output": [
+          0.0,
+          -0.03999999999999999
+        ],
+        "predicted_clearance_m": 2.6000638008117676,
+        "scan_stamp": 176.569994855,
+        "stream_wall_ages": {
+          "odom": 0.06335291200002757,
+          "clock": 0.05062388199985435,
+          "scan": 0.5043709950000448,
+          "input": 0.050346876000048724
+        },
+        "raw_candidate": [
+          0.0,
+          -0.03999999999999999
+        ],
+        "clipped_candidate": [
+          0.0,
+          -0.03999999999999999
+        ]
+      },
+      "disarm_success": true
+    },
+    {
+      "id": "random_aisle_07",
+      "goal": [
+        0.0,
+        7.0,
+        0.0
+      ],
+      "passed": true,
+      "truth_input": false,
+      "velocity_publisher": false,
+      "request_sha256": "2e88c31ba5bb976d97d73d39c170729cd046a5605d7584b95e86b69971be3704",
+      "start_map_pose": [
+        -13.028594760415727,
+        7.0331488835207
+      ],
+      "native_status": 4,
+      "final_map_pose": [
+        -0.013471801806205372,
+        6.961528863919933
+      ],
+      "estimated_goal_error_m": 0.0407617192374989,
+      "gate_at_result": {
+        "wall": 1563.362310283,
+        "sim": 222.529995026,
+        "armed": true,
+        "reason": "ENABLED",
+        "fault": null,
+        "output": [
+          0.0,
+          0.0
+        ],
+        "predicted_clearance_m": 1.8290024995803835,
+        "scan_stamp": 222.399993832,
+        "stream_wall_ages": {
+          "odom": 0.027655496000079438,
+          "clock": 0.01612137100005384,
+          "scan": 0.17130421899992143,
+          "input": 0.027036653000095612
+        },
+        "raw_candidate": [
+          0.0,
+          0.0
+        ],
+        "clipped_candidate": [
+          0.0,
+          0.0
+        ]
+      },
+      "disarm_success": true
+    }
+  ],
+  "model": "/home/admin/datasets/warehouse9_runs/real_synth120_adamw_fixed20/weights/last.pt",
+  "navigation_passed": true
+}

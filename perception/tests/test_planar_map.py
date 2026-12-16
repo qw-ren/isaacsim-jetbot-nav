@@ -18,9 +18,9 @@ def test_store_updates_one_track_and_keeps_only_xy():
     store = PlanarObjectStore()
     store.update(packet(), 10., 100.)
     p = packet(sequence=2, stamp=11.)
-    p["objects"][0]["position_xy"] = [4., 5.]
+    p["objects"][0]["position_xy"] = [2.3, 3.]
     out = store.update(p, 11., 101.)
-    assert len(out["objects"]) == 1 and out["objects"][0]["position_xy"] == [4., 5.]
+    assert len(out["objects"]) == 1 and out["objects"][0]["position_xy"] == [2.3, 3.]
     assert "dimensions" not in out["objects"][0]
 
 
@@ -62,3 +62,24 @@ def test_store_rejects_stale_or_wrong_frame():
             pass
         else:
             raise AssertionError("invalid packet accepted")
+
+
+def test_compact_track_jump_does_not_move_or_refresh_target():
+    store = PlanarObjectStore(max_age=5.)
+    store.update(packet(), 10., 100.)
+    bad = packet(sequence=2, stamp=11.)
+    bad["objects"][0]["position_xy"] = [6., 3.]
+    out = store.update(bad, 11., 101.)
+    assert out["objects"][0]["position_xy"] == [2., 3.]
+    assert out["objects"][0]["last_seen"] == 10.
+    assert store.rejected_spatial_jumps == 1
+    assert not store.snapshot(16., 106.)["objects"]
+
+
+def test_compact_track_small_motion_still_updates():
+    store = PlanarObjectStore()
+    store.update(packet(), 10., 100.)
+    next_packet = packet(sequence=2, stamp=11.)
+    next_packet["objects"][0]["position_xy"] = [2.3, 3.]
+    out = store.update(next_packet, 11., 101.)
+    assert out["objects"][0]["position_xy"] == [2.3, 3.]

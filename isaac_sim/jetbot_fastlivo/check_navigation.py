@@ -15,7 +15,7 @@ from std_srvs.srv import SetBool
 from lifecycle_msgs.srv import GetState
 from tf2_ros import Buffer,TransformListener
 from builtin_interfaces.msg import Time
-p=argparse.ArgumentParser();p.add_argument('--case',type=Path,required=True);a=p.parse_args();cfg=json.loads((a.case/'CASE.json').read_text()).get('navigation',{});goals=cfg.get('goals',[[1.5,6.,0.]]);through=len(goals)>1;action=NavigateThroughPoses if through else NavigateToPose;rclpy.init();node=Node('jetbot_navigation_check',parameter_overrides=[Parameter('use_sim_time',value=True)]);buffer=Buffer();listener=TransformListener(buffer,node);client=ActionClient(node,action,'navigate_through_poses' if through else 'navigate_to_pose');arm=node.create_client(SetBool,'/jetbot/arm');initial=node.create_publisher(PoseWithCovarianceStamped,'/initialpose',10);result=dict(passed=False,goal=goals[-1],goals=goals,action=action.__name__,truth_input=False,velocity_publisher=False,initial_pose_source='declared CAD scene spawn, one initialization only',scope='JetBot FAST-LIVO + AMCL + native Nav2 configured route')
+p=argparse.ArgumentParser();p.add_argument('--case',type=Path,required=True);a=p.parse_args();cfg=json.loads((a.case/'CASE.json').read_text()).get('navigation',{});goals=cfg.get('goals',[[1.5,6.,0.]]);through=len(goals)>1 and cfg.get('route_mode')!='sequential';action=NavigateThroughPoses if through else NavigateToPose;rclpy.init();node=Node('jetbot_navigation_check',parameter_overrides=[Parameter('use_sim_time',value=True)]);buffer=Buffer();listener=TransformListener(buffer,node);client=ActionClient(node,action,'navigate_through_poses' if through else 'navigate_to_pose');arm=node.create_client(SetBool,'/jetbot/arm');initial=node.create_publisher(PoseWithCovarianceStamped,'/initialpose',10);result=dict(passed=False,goal=goals[-1],goals=goals,action=action.__name__,route_mode=cfg.get('route_mode','through'),truth_input=False,velocity_publisher=False,initial_pose_source='declared CAD scene spawn, one initialization only',scope='JetBot FAST-LIVO + AMCL + native Nav2 configured route')
 def wait(future,timeout):
  end=time.monotonic()+timeout
  while rclpy.ok()and time.monotonic()<end and not future.done():rclpy.spin_once(node,timeout_sec=.05)
@@ -71,21 +71,31 @@ try:
   try:result['start_map_pose']=pose();break
   except Exception:
    if time.monotonic()>end:raise TimeoutError('AMCL map->chassis unavailable')
- goal=action.Goal();poses=[]
+ poses=[]
  for x,y,yaw in goals:
   m=PoseStamped();m.header.frame_id='map';m.header.stamp=node.get_clock().now().to_msg();m.pose.position.x=float(x);m.pose.position.y=float(y);m.pose.orientation.z=math.sin(yaw/2);m.pose.orientation.w=math.cos(yaw/2);poses.append(m)
- if through:goal.poses=poses
- else:goal.pose=poses[0]
- handle=wait(client.send_goal_async(goal,feedback_callback=progress),10)
- if not handle.accepted:raise RuntimeError('Nav2 rejected goal')
- # The active action may plan while the gate remains disarmed and outputs zero.
- end=time.monotonic()+10
- while True:
-  request=SetBool.Request();request.data=True;reply=wait(arm.call_async(request),3)
-  if reply.success:break
-  if time.monotonic()>end:raise RuntimeError('Gate refused enable: '+reply.message)
-  rclpy.spin_once(node,timeout_sec=.1)
- response=wait(handle.get_result_async(),float(cfg.get('timeout_wall_s',120)));result['native_status']=response.status;result['final_map_pose']=pose();result['estimated_goal_error_m']=math.hypot(result['final_map_pose'][0]-goals[-1][0],result['final_map_pose'][1]-goals[-1][1])
+ # Out-and-back evidence needs each turning pose reached. Through-poses may
+ # legitimately prune an intermediate pose when a later pose is near the start.
+ groups=[poses] if through else [[m] for m in poses]
+ deadline=time.monotonic()+float(cfg.get('timeout_wall_s',120));result['legs']=[]
+ for index,group in enumerate(groups):
+  goal=action.Goal()
+  if through:goal.poses=group
+  else:goal.pose=group[0]
+  handle=wait(client.send_goal_async(goal,feedback_callback=progress),10)
+  if not handle.accepted:raise RuntimeError('Nav2 rejected goal')
+  # Arm once. A later protection fault must never be cleared by the next leg.
+  if index==0:
+   end=time.monotonic()+10
+   while True:
+    request=SetBool.Request();request.data=True;reply=wait(arm.call_async(request),3)
+    if reply.success:break
+    if time.monotonic()>end:raise RuntimeError('Gate refused enable: '+reply.message)
+    rclpy.spin_once(node,timeout_sec=.1)
+  response=wait(handle.get_result_async(),max(.01,deadline-time.monotonic()))
+  result['legs'].append(dict(index=index,native_status=response.status,final_map_pose=pose()))
+  if response.status!=4:break
+ result['native_status']=response.status;result['final_map_pose']=pose();result['estimated_goal_error_m']=math.hypot(result['final_map_pose'][0]-goals[-1][0],result['final_map_pose'][1]-goals[-1][1])
  gate=json.loads((a.case/'GATE_PROGRESS.json').read_text());result['gate']=gate;expected=int(cfg.get('expected_native_status',4));assert expected in(4,6);result['expected_native_status']=expected;result['navigation_succeeded']=response.status==4;result['passed']=response.status==expected and gate['fault']is None and gate['reason']=='ENABLED'
 except Exception as exc:
  result['error']=repr(exc)

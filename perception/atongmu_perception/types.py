@@ -63,6 +63,7 @@ class Localization:
     n_points: int = 0                    # 参与估计的像素/激光点数
     xyz_base: Optional[Tuple[float, float, float]] = None  # 机器人坐标系
     yaw_base: Optional[float] = None     # 目标相对机器人朝向（弧度，逆时针为正）
+    depth_iqr_m: Optional[float] = None  # 有效深度像素的四分位距；不是定位误差
 
     def to_dict(self) -> dict:
         d = {
@@ -75,6 +76,8 @@ class Localization:
             d["xyz_base"] = [round(float(v), 3) for v in self.xyz_base]
         if self.yaw_base is not None:
             d["yaw_base"] = round(float(self.yaw_base), 4)
+        if self.depth_iqr_m is not None:
+            d["depth_iqr_m"] = round(float(self.depth_iqr_m), 4)
         return d
 
 
@@ -121,6 +124,7 @@ class PerceptionResult:
     frame_id: str = "map"
     camera_frame_id: str = "camera_link"
     image_size: Optional[Tuple[int, int]] = None  # (width, height)
+    diagnostics: List[dict] = field(default_factory=list)
 
     def to_dict(self) -> dict:
         d = {
@@ -130,6 +134,7 @@ class PerceptionResult:
             "latency_ms": round(float(self.latency_ms), 2),
             "detections": [det.to_dict() for det in self.detections],
             "objects": [obj.to_dict() for obj in self.objects],
+            "diagnostics": self.diagnostics,
         }
         if self.image_size is not None:
             d["image_size"] = [int(self.image_size[0]), int(self.image_size[1])]
