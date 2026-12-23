@@ -1,0 +1,80 @@
+{
+  "source": "LANGUAGE_PROBE.json",
+  "source_sha256": "c2d130303a0ca8fbc1a8f016c3f763c9591ac4ce0426a0d38822221b748fc301",
+  "checkpoint_sha256": "5ade3359aedd464ae3ac86505a1738395b37bfd46b14d3836093ab42d67cf6f4",
+  "sample_count": 18,
+  "map_confirmed_regions": 29,
+  "robot_xy": [
+    0.0,
+    6.0
+  ],
+  "threshold_confidence_margin": [
+    0.8,
+    0.2
+  ],
+  "model": "Existing Chinese pretrained encoder plus trained semantic-slot/intent heads",
+  "target_selection": "Deterministic class filter and Euclidean sort to measured visible surface points; no independent box identity assumed",
+  "groups": {
+    "nearest": {
+      "examples": 7,
+      "selected_object_ids": [
+        "vision-map:region:surface-map:0083"
+      ],
+      "within_batch_consistent": true
+    },
+    "farthest": {
+      "examples": 7,
+      "selected_object_ids": [
+        "vision-map:region:surface-map:0029"
+      ],
+      "within_batch_consistent": true
+    }
+  },
+  "nonselected": [
+    {
+      "text": "去箱子那里",
+      "state": "AMBIGUOUS",
+      "expected_group": "ambiguous",
+      "object_id": null
+    },
+    {
+      "text": "不要去箱子那里",
+      "state": "NOT_FOUND",
+      "expected_group": "negative",
+      "object_id": null
+    },
+    {
+      "text": "去找叉车",
+      "state": "NOT_FOUND",
+      "expected_group": "unsupported",
+      "object_id": null
+    },
+    {
+      "text": "去第二排货架旁边的箱子",
+      "state": "REFERENCE_NOT_FOUND",
+      "expected_group": "reference",
+      "object_id": null
+    }
+  ],
+  "latency_wall_ms": {
+    "first_observed_query": 417.0157079997807,
+    "remaining_queries": 17,
+    "remaining_median": 3.60982599977433,
+    "remaining_min": 3.0741339996893657,
+    "remaining_max": 4.726139000013063,
+    "scope": "Observed sequential calls in this probe, not cold model loading or a throughput benchmark"
+  },
+  "evidence": {
+    "offline_inference_and_map_selection": true,
+    "new_path_preview": false,
+    "new_navigation_execution": false,
+    "actuator_command_published": false
+  },
+  "limitations": [
+    "A bounded example set, not held-out generalization accuracy",
+    "29 regions are visual hypotheses, not a ground-truth count of individual boxes",
+    "Nearest/farthest uses Euclidean surface-point distance, not planned path distance",
+    "Shelf row identity not established; reference commands remain refused",
+    "Selection, safe path preview and executed arrival must be reported separately"
+  ]
+}

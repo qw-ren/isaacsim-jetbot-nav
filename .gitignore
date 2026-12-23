@@ -76,3 +76,6 @@ assets/textures/
 !perception/weights/
 !perception/weights/obstacles_best.pt
 !perception/weights/obstacles_best.manifest.json
+
+# Demo movies and model remain in the matching GitHub Release assets.
+experiments/demo_showcase_20261221/**/*.mp4

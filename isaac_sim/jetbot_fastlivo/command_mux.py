@@ -11,6 +11,7 @@ from rosgraph_msgs.msg import Clock as ClockMessage
 from extension_core import CommandLease
 p=argparse.ArgumentParser();p.add_argument('--case',type=Path,required=True);a=p.parse_args()
 source=json.loads((a.case/'CASE.json').read_text())['navigation']['extensions']['control_source'];assert source in ('nav2','ppo')
+events=[]
 stop=False
 def terminate(*_):
  global stop;stop=True
@@ -25,7 +26,9 @@ class Mux(Node):
   value=m if source=='nav2'else m.twist
   stamp=self.sim if source=='nav2'else m.header.stamp.sec+m.header.stamp.nanosec*1e-9
   if source=='ppo'and m.header.frame_id!='chassis':self.lease.fault='POLICY_FRAME';return
-  self.lease.accept([value.linear.x,value.angular.z],stamp,time.monotonic(),self.sim)
+  now=time.monotonic();before=self.lease.fault
+  self.lease.accept([value.linear.x,value.angular.z],stamp,now,self.sim)
+  events.append(dict(event='proposal',wall=now,sim=self.sim,stamp=stamp,value=[value.linear.x,value.angular.z],fault=self.lease.fault,last_wall=self.lease.last_wall))
  def tick(self):
   if len(self.get_publishers_info_by_topic(self.topic))>1:self.lease.fault='DUPLICATE_SELECTED_SOURCE'
   if self.sim is None:return
@@ -34,7 +37,8 @@ class Mux(Node):
   try:armed=bool(json.loads((a.case/'GATE_PROGRESS.json').read_text())['armed'])
   except (FileNotFoundError,json.JSONDecodeError,KeyError):pass
   if not armed and self.lease.fault is None and self.lease.last_wall is not None and time.monotonic()-self.lease.last_wall>.25:self.lease=CommandLease()
-  value=self.lease.output(time.monotonic(),self.sim)
+  now=time.monotonic();value=self.lease.output(now,self.sim)
+  events.append(dict(event='tick',wall=now,sim=self.sim,fault=self.lease.fault,last_wall=self.lease.last_wall,last_stamp=self.lease.last_stamp))
   if value is not None:
    m=Twist();m.linear.x,m.angular.z=value;self.pub.publish(m);self.sent+=1
   elif self.lease.fault and not self.zero_sent:
@@ -46,4 +50,5 @@ rclpy.init(signal_handler_options=SignalHandlerOptions.NO);node=Mux();signal.sig
 try:
  while rclpy.ok()and not stop:rclpy.spin_once(node,timeout_sec=.05)
 finally:
+ (a.case/'MUX_TIMING.jsonl').write_text(''.join(json.dumps(x)+'\n'for x in events))
  node.pub.publish(Twist());(a.case/'MUX_RESULT.json').write_text(json.dumps(dict(source=source,fault=node.lease.fault,published=node.sent,shutdown_zero=True,automatic_fallback=False),indent=2)+'\n');node.destroy_node();rclpy.shutdown()

@@ -1,0 +1,20 @@
+{
+  "speed_preview": {
+    "reduced": false,
+    "raw_clearance": 2.2174854278564453,
+    "output_clearance": 2.2174854278564453
+  },
+  "visibility": "blind_hold",
+  "controller": "ppo",
+  "fault": null,
+  "inferences": 134,
+  "proposals": 2241,
+  "computation_stamp": 32.909999264,
+  "heartbeat_wall_hz": 20.0,
+  "inference_sim_hz": 5.0,
+  "path_max_age_sim_s": 2.0,
+  "wall": 2909.503394202,
+  "checkpoint_sha256": "45632f018e58d9872ef5128d7c20c3109397d39f4622b7042b2f924734f75b1d",
+  "contract_id": "jetbot.ppo.local_v65.314",
+  "experimental_simulation_candidate": true
+}

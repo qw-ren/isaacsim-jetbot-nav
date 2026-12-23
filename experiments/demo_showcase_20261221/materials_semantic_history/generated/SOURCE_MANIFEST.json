@@ -1,0 +1,47 @@
+[
+  {
+    "path": "artifacts/demo_region_reload_20261221_01/CASE.json",
+    "bytes": 8816,
+    "sha256": "db0b5186fdd0ffc41eaea6c9b4f7f86ddb0514103cbc18772ccb5a0e138443d3"
+  },
+  {
+    "path": "artifacts/demo_region_reload_20261221_01/semantic_tasks/demo_far_execute01.json",
+    "bytes": 122576,
+    "sha256": "0cc2866f566b28d524b14de6440fa061aedc060b5ffd194721c09afac83762dc"
+  },
+  {
+    "path": "artifacts/demo_region_reload_20261221_01/semantic_tasks/demo_far_preview01.json",
+    "bytes": 121812,
+    "sha256": "5fc0f6ad5054ffab2a2fe416009cf90a5a9400a899769e5305fb780fc4343a79"
+  },
+  {
+    "path": "artifacts/demo_region_reload_20261221_01/semantic_tasks.jsonl",
+    "bytes": 175810,
+    "sha256": "492e5914eedfea34872e084552bd88acad20891ac154394332445397147e7c49"
+  },
+  {
+    "path": "artifacts/demo_region_reload_20261221_01/localization_probe.jsonl",
+    "bytes": 418346,
+    "sha256": "787e8db664cae32a6918be9e77dfc6d2ff1983aa337e9881d2f08efc878a6d12"
+  },
+  {
+    "path": "artifacts/demo_region_reload_20261221_01/map/map.yaml",
+    "bytes": 139,
+    "sha256": "3f9b0271afb41887ba9288f57635d869d833aa847fc07dc1c2fd2f703d31a734"
+  },
+  {
+    "path": "artifacts/demo_region_reload_20261221_01/map/map.pgm",
+    "bytes": 1125630,
+    "sha256": "d42be37e98acac1017e473188ad1f69bd8f202818d985ed9976450a9e8aed4d0"
+  },
+  {
+    "path": "stored_map/NAVIGATION_REGIONS.json",
+    "bytes": 20399,
+    "sha256": "61320b11b108f865c91de79c402a57b7a0b6b06aced8fa3716d0f8c5aecff34d"
+  },
+  {
+    "path": "artifacts/demo_region_reload_20261221_01/GATE_RESULT.json",
+    "bytes": 164,
+    "sha256": "22af8e8277a55d0de72da0e86d14564d76ac28418e4cbf33a06d0e3813752d76"
+  }
+]

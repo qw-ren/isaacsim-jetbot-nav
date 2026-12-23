@@ -1,10 +1,12 @@
-"""Experimental RGB-D surface identity mapper. No navigation or TF publication.
+"""RGB-D surface region mapper. No velocity or TF publication.
 
 Consumes the perception node's actual acquisition-time estimated camera pose.
-Publish a separate experimental topic; the task manager cannot consume it as a
-qualified physical-object map. Tools path must be supplied by the deployment.
+Default output is experimental. Explicit surface_region CASEs publish measured
+semantic regions for the existing task manager; individual-box identity is not
+claimed. Tools path must be supplied by the deployment.
 """
 import argparse
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -46,11 +48,28 @@ class SurfaceMapper(Node):
         contract=json.loads((self.case/'camera_contract.json').read_text());self.k=np.array(contract['k'])
         self.rgb={};self.depth={};self.pending=[];self.last=0.;self.store=SurfaceMap();self.errors=[];self.processed=0
         self.log=(self.case/'surface_mapper_events.jsonl').open('x')
-        self.pub=self.create_publisher(String,'/semantic/objects/surface_map',10)
+        self.semantic=cfg.get('navigation',{}).get('semantic',cfg.get('navigation',{}).get('surface_mapping',{}))
+        self.region_mode=self.semantic.get('map_backend')=='surface_region'
+        self.persistent=self.region_mode and self.semantic.get('persistent_regions',False)
+        self.max_observation_hz=float(self.semantic.get('max_observation_hz',10.))
+        if not 0<self.max_observation_hz<=10:raise ValueError('Invalid mapping update rate')
+        self.last_queued_stamp=None;self.throttled_frames=0
+        self.loaded_from=self.semantic.get('load_region_map')
+        if self.persistent:
+            actual=hashlib.sha256((self.case/'map/map.pgm').read_bytes()).hexdigest()
+            if actual!=self.semantic['world_to_map']['planning_map_sha256']:
+                raise ValueError('Active planning image differs from region map binding')
+        if self.loaded_from:
+            if not self.persistent:raise ValueError('Reload requires persistent region mode')
+            self.store=SurfaceMap.load_bound(self.loaded_from,self.semantic['world_to_map'],self.case.name)
+        else:self.store.session_id=self.case.name
+        self.topic=self.semantic['topics']['objects'] if self.region_mode else '/semantic/objects/surface_map'
+        self.pub=self.create_publisher(String,self.topic,10)
         self.create_subscription(Image,'/jetbot/image_raw',lambda m:self.cache(self.rgb,m),qos_profile_sensor_data)
         self.create_subscription(Image,'/jetbot/depth/image_rect_raw',lambda m:self.cache(self.depth,m),qos_profile_sensor_data)
         self.create_subscription(String,'/perception/objects_2d',self.receive,10)
         self.create_timer(.05,self.tick,clock=Clock(clock_type=ClockType.STEADY_TIME))
+        if self.persistent:self.create_timer(.5,self.publish_stored,clock=Clock(clock_type=ClockType.STEADY_TIME))
 
     def cache(self, target, message):
         stamp=round(message.header.stamp.sec+message.header.stamp.nanosec*1e-9,6)
@@ -58,9 +77,13 @@ class SurfaceMapper(Node):
         while len(target)>100:target.pop(next(iter(target)))
 
     def receive(self, message):
+        if self.semantic.get('mapping_updates_enabled',True)is False:return
         try:
             packet=json.loads(message.data)
             if packet['stamp']<=self.last:return
+            if self.last_queued_stamp is not None and packet['stamp']-self.last_queued_stamp<1./self.max_observation_hz:
+                self.throttled_frames+=1;return
+            self.last_queued_stamp=packet['stamp']
             self.pending.append((packet,time.monotonic()))
             if len(self.pending)>10:
                 self.pending.pop(0);raise ValueError('Mapper input queue overflow')
@@ -95,18 +118,40 @@ class SurfaceMapper(Node):
                 self.log.write(json.dumps(dict(stamp=stamp,events=events))+'\n');self.log.flush()
                 objects=[dict(object_id=k,class_name=o['class_name'],observations=len(o['views']),
                     observed_surface_anchor=np.median(o['points'],axis=0).tolist())for k,o in self.store.objects.items()]
-                self.pub.publish(String(data=json.dumps(dict(schema='jetbot.experimental_surface_object_map',version=1,
-                    frame_id='map',stamp=stamp,objects=objects,navigation_input=False,validated_physical_identity=False))))
+                packet_out=dict(schema='jetbot.experimental_surface_object_map',version=1,
+                    frame_id='map',stamp=stamp,objects=objects,navigation_input=False,validated_physical_identity=False)
+                if self.region_mode:
+                    packet_out.update(schema='jetbot.visual_object_map',source='vision',navigation_input=True,
+                        identity_scope='semantic_region',objects=self.store.navigation_rows(stamp,
+                        max_age=self.semantic['object_ttl_s'],persistent=self.persistent),
+                        map_binding=self.semantic['world_to_map'])
+                self.pub.publish(String(data=json.dumps(packet_out)))
             except Exception as exc:self.errors.append(str(exc))
         self.pending=waiting
+
+    def publish_stored(self):
+        now=self.get_clock().now().nanoseconds*1e-9
+        if now<=0:return
+        self.pub.publish(String(data=json.dumps(dict(schema='jetbot.visual_object_map',version=1,
+            frame_id='map',source='vision',stamp=now,identity_scope='semantic_region',
+            map_binding=self.semantic['world_to_map'],navigation_input=True,
+            objects=self.store.navigation_rows(now,persistent=True)))))
 
     def persist(self):
         self.log.close()
         self.store.save(self.output,dict(source_dataset=str(self.case),uses_robot_truth=False,uses_usd_object_labels=False,
-            pose_source='per-message acquisition_time_estimated_tf',experimental_navigation_consumer=False))
+            pose_source='per-message acquisition_time_estimated_tf',experimental_navigation_consumer=False,
+            map_binding=self.semantic.get('world_to_map'),session_id=self.case.name,loaded_from=self.loaded_from))
+        if self.region_mode:
+            (self.output/'NAVIGATION_REGIONS.json').write_text(json.dumps(dict(
+                schema='jetbot.visual_object_map',version=1,source='vision',frame_id='map',
+                stamp=self.last,identity_scope='semantic_region',
+                world_to_map=self.semantic['world_to_map'],
+                objects=self.store.navigation_rows(self.last,persistent=self.persistent)),indent=2))
         (self.output/'ROS_RESULT.json').write_text(json.dumps(dict(processed=self.processed,errors=self.errors,
-            published_topics=['/semantic/objects/surface_map'],actuator_topics=[],tf_publisher=False,
-            navigation_input=False),indent=2))
+            published_topics=[self.topic],actuator_topics=[],tf_publisher=False,
+            navigation_input=self.region_mode,persistent_regions=self.persistent,loaded_from=self.loaded_from,
+            max_observation_hz=self.max_observation_hz,throttled_frames=self.throttled_frames),indent=2))
 
 
 def main():

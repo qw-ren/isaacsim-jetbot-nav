@@ -1,0 +1,69 @@
+{
+  "files": [
+    {
+      "path": "CHAPTERS_AND_VERIFICATION.json",
+      "bytes": 6571,
+      "sha256": "547c6acb51aac48aa4e7b858b097ab3adaa9fc2c6dfa7dbec9fdf7d6c55722be"
+    },
+    {
+      "path": "CHAPTER_01.png",
+      "bytes": 355889,
+      "sha256": "10965f4b41c0dc47cb0df173ffb0dddc476ee29394bb4584dc7ffdb3e860fc32"
+    },
+    {
+      "path": "CHAPTER_02.png",
+      "bytes": 512736,
+      "sha256": "7979977242d41ab9c20d1c38862b404cba104118d280abc90242e066d48e60f7"
+    },
+    {
+      "path": "CHAPTER_03.png",
+      "bytes": 282510,
+      "sha256": "aff8f63d164eb35f44dcc59928acff0a488e315adf1e8c3fbcbde7a8f6eab898"
+    },
+    {
+      "path": "CHAPTER_04.png",
+      "bytes": 629226,
+      "sha256": "6fbf9f9f65b26e091f8cc30fc68442400df45928d40ceaadd668e37ce8747dfe"
+    },
+    {
+      "path": "CHAPTER_05.png",
+      "bytes": 395242,
+      "sha256": "064686c7768136d4c3e0f0cdcaecd8304fa8b617a4576a73001315f00efdd26a"
+    },
+    {
+      "path": "CHAPTER_06.png",
+      "bytes": 812601,
+      "sha256": "5c195e1a2a80b2ccf659785160d242d02860bf28ef9bd9c8a821500a76f4effa"
+    },
+    {
+      "path": "CHAPTER_07.png",
+      "bytes": 235744,
+      "sha256": "5cd659607c3236f1886698391ba00f32fd69b2bf5b12c2fa48bf179e4c3aba46"
+    },
+    {
+      "path": "CHAPTER_08.png",
+      "bytes": 547205,
+      "sha256": "fa51b440516c557bf2b643dc846ea4250a92fd42f52c1a8d7c43106b30874408"
+    },
+    {
+      "path": "CHAPTER_09.png",
+      "bytes": 193264,
+      "sha256": "c59f41ba62ce385f8ab0a026a20343b2f68c9ad7313354c0bf6e3095e1b39638"
+    },
+    {
+      "path": "CHAPTER_10.png",
+      "bytes": 215803,
+      "sha256": "7f914b9b8310127975e6a9147177808f8a0ae9db14c7a9168c561232fab23a62"
+    },
+    {
+      "path": "END_SUMMARY.png",
+      "bytes": 93330,
+      "sha256": "3dba36b78313a95d6c98c240f513d5452e424e4442c2c499357f646c87d20e9a"
+    },
+    {
+      "path": "WAREHOUSE_DEMO_REEL.mp4",
+      "bytes": 9507313,
+      "sha256": "b801a322121df5e965dfece06c60e6a800ca0622abda52d951e2f1dca488bfd0"
+    }
+  ]
+}

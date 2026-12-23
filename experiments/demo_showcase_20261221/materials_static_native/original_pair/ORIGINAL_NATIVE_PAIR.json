@@ -1,0 +1,146 @@
+{
+  "cases": [
+    {
+      "case": "ppo_native_VideoRaw_20261223_01",
+      "native_status": 4,
+      "passed": true,
+      "estimated_goal_error_m": 0.041203844881368835,
+      "estimated_path_m": 6.533345815263319,
+      "recorded_until_result_sim_s": 16.219999637,
+      "completion_time_sim_s": 16.219999637,
+      "gate_fault": null,
+      "shutdown_zero_published": true
+    },
+    {
+      "case": "ppo_native_VideoDWB_20261223_01",
+      "native_status": 6,
+      "passed": false,
+      "estimated_goal_error_m": 0.15041696665963766,
+      "estimated_path_m": 6.401442058250342,
+      "recorded_until_result_sim_s": 25.93999942,
+      "completion_time_sim_s": null,
+      "gate_fault": null,
+      "shutdown_zero_published": true
+    }
+  ],
+  "matching_checks": {
+    "actual_obstacle_parts": true,
+    "planning_map": true,
+    "localization_map": true,
+    "goals": true,
+    "motion_limits": true,
+    "nav_parameter_overrides": true
+  },
+  "no_truth": true,
+  "scope": "Single original unchanged pair. Recording duration includes terminal convergence and failure is not arrival. Path from estimated feedback includes jitter.",
+  "sources": [
+    {
+      "case": "ppo_native_VideoRaw_20261223_01",
+      "path": "CASE.json",
+      "bytes": 5370,
+      "sha256": "f664fac34a43dac863348431411d19611f35b515c0413455fe3010b906a853a5"
+    },
+    {
+      "case": "ppo_native_VideoRaw_20261223_01",
+      "path": "NAVIGATION_RESULT.json",
+      "bytes": 1414,
+      "sha256": "7a4f6d8c4e322913fc527ecffdb5bfb7972a2d91e4a33ff914072d51f17b63ab"
+    },
+    {
+      "case": "ppo_native_VideoRaw_20261223_01",
+      "path": "GATE_RESULT.json",
+      "bytes": 164,
+      "sha256": "22af8e8277a55d0de72da0e86d14564d76ac28418e4cbf33a06d0e3813752d76"
+    },
+    {
+      "case": "ppo_native_VideoRaw_20261223_01",
+      "path": "gate_states.jsonl",
+      "bytes": 766611,
+      "sha256": "35d73e8ba683e8d1d17386b4be1c3dc99e950bf42e72678a46f85f92bdf2b640"
+    },
+    {
+      "case": "ppo_native_VideoRaw_20261223_01",
+      "path": "navigation_feedback.jsonl",
+      "bytes": 865465,
+      "sha256": "0724ddff2d5ee7ad5e59b85fb24be132acc78d486c780ca58ed881518feacb69"
+    },
+    {
+      "case": "ppo_native_VideoRaw_20261223_01",
+      "path": "obstacle_events.jsonl",
+      "bytes": 888,
+      "sha256": "7da297f6ed3a05c02bd3f39a8c7ca440adc15acb37fffe6cfb22a4e0c74b58f7"
+    },
+    {
+      "case": "ppo_native_VideoRaw_20261223_01",
+      "path": "controller_server.log",
+      "bytes": 9782,
+      "sha256": "9a5d4ee3876b3a6bfd6b00e4bc25cef2478eae184e9c1ade1a4674684a0e47e6"
+    },
+    {
+      "case": "ppo_native_VideoRaw_20261223_01",
+      "path": "map/map.pgm",
+      "bytes": 1125630,
+      "sha256": "d42be37e98acac1017e473188ad1f69bd8f202818d985ed9976450a9e8aed4d0"
+    },
+    {
+      "case": "ppo_native_VideoRaw_20261223_01",
+      "path": "localization_map/map.pgm",
+      "bytes": 7020949,
+      "sha256": "275de5668cc828c0ae5c4a88bf60b37750c525a97839f2798aff6bb2f576200d"
+    },
+    {
+      "case": "ppo_native_VideoDWB_20261223_01",
+      "path": "CASE.json",
+      "bytes": 5049,
+      "sha256": "6087560e777ba31bcca5f1e7f459f0b5351a2a76e68b749b0ce021981b83bc21"
+    },
+    {
+      "case": "ppo_native_VideoDWB_20261223_01",
+      "path": "NAVIGATION_RESULT.json",
+      "bytes": 1370,
+      "sha256": "fd6bb32b95cd53e71406a0fc40f3b808ba96453e437d3729dcab449c26629b32"
+    },
+    {
+      "case": "ppo_native_VideoDWB_20261223_01",
+      "path": "GATE_RESULT.json",
+      "bytes": 164,
+      "sha256": "22af8e8277a55d0de72da0e86d14564d76ac28418e4cbf33a06d0e3813752d76"
+    },
+    {
+      "case": "ppo_native_VideoDWB_20261223_01",
+      "path": "gate_states.jsonl",
+      "bytes": 1145518,
+      "sha256": "afaecac62411973d2e603049ab66c1b5765e3902164ff4a1c5977f267b8e35a6"
+    },
+    {
+      "case": "ppo_native_VideoDWB_20261223_01",
+      "path": "navigation_feedback.jsonl",
+      "bytes": 1334801,
+      "sha256": "02c666ffaacc6cb47bc8ea98152d02911215ef6024d5bb5e7f24072554c51814"
+    },
+    {
+      "case": "ppo_native_VideoDWB_20261223_01",
+      "path": "obstacle_events.jsonl",
+      "bytes": 888,
+      "sha256": "7da297f6ed3a05c02bd3f39a8c7ca440adc15acb37fffe6cfb22a4e0c74b58f7"
+    },
+    {
+      "case": "ppo_native_VideoDWB_20261223_01",
+      "path": "controller_server.log",
+      "bytes": 12542,
+      "sha256": "f22b3bd3a076576c1566afe0956bef2993282ea1d8ff802513f3829edea78128"
+    },
+    {
+      "case": "ppo_native_VideoDWB_20261223_01",
+      "path": "map/map.pgm",
+      "bytes": 1125630,
+      "sha256": "d42be37e98acac1017e473188ad1f69bd8f202818d985ed9976450a9e8aed4d0"
+    },
+    {
+      "case": "ppo_native_VideoDWB_20261223_01",
+      "path": "localization_map/map.pgm",
+      "bytes": 7020949,
+      "sha256": "275de5668cc828c0ae5c4a88bf60b37750c525a97839f2798aff6bb2f576200d"
+    }
+  ]
+}

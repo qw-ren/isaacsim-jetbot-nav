@@ -1,0 +1,26 @@
+{
+  "raw_candidate": [
+    0.7719647859272204,
+    -0.3221794009208679
+  ],
+  "clipped_candidate": [
+    0.7719647859272204,
+    -0.3221794009208679
+  ],
+  "sim": 5.329999881,
+  "scan_stamp": 5.229998685,
+  "odom_stamp": 5.324999809,
+  "threshold": 0.4,
+  "min_predicted_center_clearance_m": 0.013892308481669394,
+  "nearest_current_return_m": 1.12303626537323,
+  "closest_point": [
+    1.0995077887308558,
+    -0.27413820938258654
+  ],
+  "closest_prediction": [
+    1.11339769257939,
+    -0.274396678004156
+  ],
+  "prediction_time_s": 1.5,
+  "scan_points": 668
+}

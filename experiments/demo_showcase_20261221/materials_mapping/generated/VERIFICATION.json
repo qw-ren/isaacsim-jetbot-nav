@@ -1,0 +1,53 @@
+{
+  "source_case": "region_survey_20261216_02",
+  "source_date": "2026-12-16",
+  "historical_data_redraw": true,
+  "live_screen_recording": false,
+  "prior_geometry_map": true,
+  "new_occupancy_slam": false,
+  "uses_truth": false,
+  "uses_usd_object_labels": false,
+  "reads_final_point_clouds": false,
+  "anchor_rule": "saved anchor frozen at third observed view; saved observer equals third-view camera",
+  "frames_available_only_at_or_before_animation": true,
+  "codec": "avc1",
+  "width": 1600,
+  "height": 900,
+  "fps": 12,
+  "speed": 4.0,
+  "simulation_start": 3.13,
+  "simulation_end": 160.029996423,
+  "video_frames": 472,
+  "video_seconds": 39.333333333333336,
+  "source_rgb_frames": 281,
+  "final_confirmed_regions": 29,
+  "physical_box_count_claim": false,
+  "stages": [
+    {
+      "file": "STAGE_01.png",
+      "stamp": 18.8199996423,
+      "regions": 5,
+      "source_frame_number": 28
+    },
+    {
+      "file": "STAGE_02.png",
+      "stamp": 65.8899985692,
+      "regions": 12,
+      "source_frame_number": 113
+    },
+    {
+      "file": "STAGE_03.png",
+      "stamp": 112.95999749609999,
+      "regions": 22,
+      "source_frame_number": 198
+    },
+    {
+      "file": "STAGE_04.png",
+      "stamp": 160.029996423,
+      "regions": 29,
+      "source_frame_number": 281
+    }
+  ],
+  "actual_association_history_verified": true,
+  "third_view_observer_verified_regions": 29
+}

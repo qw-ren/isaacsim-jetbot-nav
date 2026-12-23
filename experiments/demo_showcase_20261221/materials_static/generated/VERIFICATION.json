@@ -1,0 +1,10 @@
+{
+  "decoded_frames": 186,
+  "fps": 15,
+  "speed": 4,
+  "duration_s": 12.4,
+  "native_video": false,
+  "truth_trajectory_used": false,
+  "matched_asset_and_prior": true,
+  "success_visible_only_in_postroll": true
+}

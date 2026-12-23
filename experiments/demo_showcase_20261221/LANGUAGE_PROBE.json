@@ -1,0 +1,341 @@
+{
+  "checkpoint_sha256": "5ade3359aedd464ae3ac86505a1738395b37bfd46b14d3836093ab42d67cf6f4",
+  "map_objects": 29,
+  "robot_xy": [
+    0.0,
+    6.0
+  ],
+  "thresholds": [
+    0.8,
+    0.2
+  ],
+  "results": [
+    {
+      "text": "到最近的箱子",
+      "expected_group": "nearest",
+      "prediction": {
+        "backend": "pretrained_language_planar_selection",
+        "confidence": 0.9917441010475159,
+        "margin": 0.9834882616996765,
+        "slots": {
+          "object_class": "box",
+          "reference_row": 0,
+          "selection": "nearest_euclidean"
+        },
+        "object_id": "vision-map:region:surface-map:0083",
+        "metric": "Euclidean distance to measured visible surface point; not object centre",
+        "state": "SELECTED"
+      },
+      "latency_wall_ms": 417.0157079997807
+    },
+    {
+      "text": "带我去最近的箱子",
+      "expected_group": "nearest",
+      "prediction": {
+        "backend": "pretrained_language_planar_selection",
+        "confidence": 0.9973601698875427,
+        "margin": 0.9967342615127563,
+        "slots": {
+          "object_class": "box",
+          "reference_row": 0,
+          "selection": "nearest_euclidean"
+        },
+        "object_id": "vision-map:region:surface-map:0083",
+        "metric": "Euclidean distance to measured visible surface point; not object centre",
+        "state": "SELECTED"
+      },
+      "latency_wall_ms": 4.726139000013063
+    },
+    {
+      "text": "请到离我最近的箱子旁边",
+      "expected_group": "nearest",
+      "prediction": {
+        "backend": "pretrained_language_planar_selection",
+        "confidence": 0.9971893429756165,
+        "margin": 0.9965152740478516,
+        "slots": {
+          "object_class": "box",
+          "reference_row": 0,
+          "selection": "nearest_euclidean"
+        },
+        "object_id": "vision-map:region:surface-map:0083",
+        "metric": "Euclidean distance to measured visible surface point; not object centre",
+        "state": "SELECTED"
+      },
+      "latency_wall_ms": 3.8560510001843795
+    },
+    {
+      "text": "导航到最近的纸箱",
+      "expected_group": "nearest",
+      "prediction": {
+        "backend": "pretrained_language_planar_selection",
+        "confidence": 0.9974262118339539,
+        "margin": 0.9965559840202332,
+        "slots": {
+          "object_class": "box",
+          "reference_row": 0,
+          "selection": "nearest_euclidean"
+        },
+        "object_id": "vision-map:region:surface-map:0083",
+        "metric": "Euclidean distance to measured visible surface point; not object centre",
+        "state": "SELECTED"
+      },
+      "latency_wall_ms": 3.131896000013512
+    },
+    {
+      "text": "我想去最近的箱子那里",
+      "expected_group": "nearest",
+      "prediction": {
+        "backend": "pretrained_language_planar_selection",
+        "confidence": 0.9981119632720947,
+        "margin": 0.9962239861488342,
+        "slots": {
+          "object_class": "box",
+          "reference_row": 0,
+          "selection": "nearest_euclidean"
+        },
+        "object_id": "vision-map:region:surface-map:0083",
+        "metric": "Euclidean distance to measured visible surface point; not object centre",
+        "state": "SELECTED"
+      },
+      "latency_wall_ms": 3.960302999985288
+    },
+    {
+      "text": "去离我最近的那堆箱子",
+      "expected_group": "nearest",
+      "prediction": {
+        "backend": "pretrained_language_planar_selection",
+        "confidence": 0.9968439340591431,
+        "margin": 0.9936878681182861,
+        "slots": {
+          "object_class": "box",
+          "reference_row": 0,
+          "selection": "nearest_euclidean"
+        },
+        "object_id": "vision-map:region:surface-map:0083",
+        "metric": "Euclidean distance to measured visible surface point; not object centre",
+        "state": "SELECTED"
+      },
+      "latency_wall_ms": 3.7900300003457232
+    },
+    {
+      "text": "帮我找最近的箱子",
+      "expected_group": "nearest",
+      "prediction": {
+        "backend": "pretrained_language_planar_selection",
+        "confidence": 0.9951305389404297,
+        "margin": 0.9902610778808594,
+        "slots": {
+          "object_class": "box",
+          "reference_row": 0,
+          "selection": "nearest_euclidean"
+        },
+        "object_id": "vision-map:region:surface-map:0083",
+        "metric": "Euclidean distance to measured visible surface point; not object centre",
+        "state": "SELECTED"
+      },
+      "latency_wall_ms": 3.6220659994796733
+    },
+    {
+      "text": "到最远的箱子",
+      "expected_group": "farthest",
+      "prediction": {
+        "backend": "pretrained_language_planar_selection",
+        "confidence": 0.9926738142967224,
+        "margin": 0.9853476285934448,
+        "slots": {
+          "object_class": "box",
+          "reference_row": 0,
+          "selection": "farthest_euclidean"
+        },
+        "object_id": "vision-map:region:surface-map:0029",
+        "metric": "Euclidean distance to measured visible surface point; not object centre",
+        "state": "SELECTED"
+      },
+      "latency_wall_ms": 3.163576000588364
+    },
+    {
+      "text": "带我去最远的箱子",
+      "expected_group": "farthest",
+      "prediction": {
+        "backend": "pretrained_language_planar_selection",
+        "confidence": 0.9981597065925598,
+        "margin": 0.9973763227462769,
+        "slots": {
+          "object_class": "box",
+          "reference_row": 0,
+          "selection": "farthest_euclidean"
+        },
+        "object_id": "vision-map:region:surface-map:0029",
+        "metric": "Euclidean distance to measured visible surface point; not object centre",
+        "state": "SELECTED"
+      },
+      "latency_wall_ms": 3.224598000088008
+    },
+    {
+      "text": "请到离我最远的箱子旁边",
+      "expected_group": "farthest",
+      "prediction": {
+        "backend": "pretrained_language_planar_selection",
+        "confidence": 0.998211145401001,
+        "margin": 0.9977474212646484,
+        "slots": {
+          "object_class": "box",
+          "reference_row": 0,
+          "selection": "farthest_euclidean"
+        },
+        "object_id": "vision-map:region:surface-map:0029",
+        "metric": "Euclidean distance to measured visible surface point; not object centre",
+        "state": "SELECTED"
+      },
+      "latency_wall_ms": 3.7492500005100737
+    },
+    {
+      "text": "导航到最远的纸箱",
+      "expected_group": "farthest",
+      "prediction": {
+        "backend": "pretrained_language_planar_selection",
+        "confidence": 0.9968763589859009,
+        "margin": 0.9937527775764465,
+        "slots": {
+          "object_class": "box",
+          "reference_row": 0,
+          "selection": "farthest_euclidean"
+        },
+        "object_id": "vision-map:region:surface-map:0029",
+        "metric": "Euclidean distance to measured visible surface point; not object centre",
+        "state": "SELECTED"
+      },
+      "latency_wall_ms": 3.5487640006977017
+    },
+    {
+      "text": "我想去最远的箱子那里",
+      "expected_group": "farthest",
+      "prediction": {
+        "backend": "pretrained_language_planar_selection",
+        "confidence": 0.998306393623352,
+        "margin": 0.9966127872467041,
+        "slots": {
+          "object_class": "box",
+          "reference_row": 0,
+          "selection": "farthest_euclidean"
+        },
+        "object_id": "vision-map:region:surface-map:0029",
+        "metric": "Euclidean distance to measured visible surface point; not object centre",
+        "state": "SELECTED"
+      },
+      "latency_wall_ms": 3.54705500012642
+    },
+    {
+      "text": "去离我最远的那堆箱子",
+      "expected_group": "farthest",
+      "prediction": {
+        "backend": "pretrained_language_planar_selection",
+        "confidence": 0.9973976612091064,
+        "margin": 0.9947953224182129,
+        "slots": {
+          "object_class": "box",
+          "reference_row": 0,
+          "selection": "farthest_euclidean"
+        },
+        "object_id": "vision-map:region:surface-map:0029",
+        "metric": "Euclidean distance to measured visible surface point; not object centre",
+        "state": "SELECTED"
+      },
+      "latency_wall_ms": 3.427992000069935
+    },
+    {
+      "text": "帮我找最远的箱子",
+      "expected_group": "farthest",
+      "prediction": {
+        "backend": "pretrained_language_planar_selection",
+        "confidence": 0.9947328567504883,
+        "margin": 0.9894657135009766,
+        "slots": {
+          "object_class": "box",
+          "reference_row": 0,
+          "selection": "farthest_euclidean"
+        },
+        "object_id": "vision-map:region:surface-map:0029",
+        "metric": "Euclidean distance to measured visible surface point; not object centre",
+        "state": "SELECTED"
+      },
+      "latency_wall_ms": 3.639556000052835
+    },
+    {
+      "text": "去箱子那里",
+      "expected_group": "ambiguous",
+      "prediction": {
+        "backend": "pretrained_language_planar_selection",
+        "confidence": 0.9916875958442688,
+        "margin": 0.9833751916885376,
+        "slots": {
+          "object_class": "box",
+          "reference_row": 0,
+          "selection": "unique"
+        },
+        "object_id": null,
+        "metric": "Euclidean distance to measured visible surface point; not object centre",
+        "state": "AMBIGUOUS"
+      },
+      "latency_wall_ms": 3.653568000117957
+    },
+    {
+      "text": "不要去箱子那里",
+      "expected_group": "negative",
+      "prediction": {
+        "backend": "pretrained_language_planar_selection",
+        "confidence": 0.997108519077301,
+        "margin": 0.995249330997467,
+        "slots": {
+          "object_class": "box",
+          "reference_row": 0,
+          "selection": "unique"
+        },
+        "object_id": null,
+        "metric": "Euclidean distance to measured visible surface point; not object centre",
+        "state": "NOT_FOUND"
+      },
+      "latency_wall_ms": 3.60982599977433
+    },
+    {
+      "text": "去找叉车",
+      "expected_group": "unsupported",
+      "prediction": {
+        "backend": "pretrained_language_planar_selection",
+        "confidence": 0.9729046821594238,
+        "margin": 0.9458094239234924,
+        "slots": {
+          "object_class": "unsupported",
+          "reference_row": 0,
+          "selection": "unique"
+        },
+        "object_id": null,
+        "metric": "Euclidean distance to measured visible surface point; not object centre",
+        "state": "NOT_FOUND"
+      },
+      "latency_wall_ms": 3.0741339996893657
+    },
+    {
+      "text": "去第二排货架旁边的箱子",
+      "expected_group": "reference",
+      "prediction": {
+        "backend": "pretrained_language_planar_selection",
+        "confidence": 0.9930955767631531,
+        "margin": 0.9861912131309509,
+        "slots": {
+          "object_class": "box",
+          "reference_row": 2,
+          "selection": "unique"
+        },
+        "object_id": null,
+        "metric": "Euclidean distance to measured visible surface point; not object centre",
+        "state": "REFERENCE_NOT_FOUND",
+        "reason": "Visual shelf row identities not established"
+      },
+      "latency_wall_ms": 3.4843539997382322
+    }
+  ],
+  "actual_navigation": false,
+  "raw_model_no_rule_rewrite": true
+}

@@ -1,0 +1,175 @@
+{
+  "case": "ppo_native_Bdwb_20261221_01",
+  "native_status": 4,
+  "estimated_goal_error_m": 0.048584360253212076,
+  "obstacle_trigger_sim_s": 29.0499993506819,
+  "trigger_estimated_pose": {
+    "stamp": 29.034999847,
+    "xy": [
+      -8.082160280412673,
+      11.503019469181236
+    ]
+  },
+  "initial_plan_min_x_m": -8.1,
+  "replanned_min_x_m": -12.207877869276377,
+  "replanned_stamp": 30.149999326,
+  "estimated_trace_length_m": 53.42667354677741,
+  "asset_parts": [
+    {
+      "path": "/World/JetbotDynamicTrial/event_0/asset_0",
+      "asset": "/home/admin/isaacsim_assets/Assets/Isaac/4.5/Isaac/Environments/Simple_Warehouse/Props/SM_CardBoxA_01_467.usd",
+      "asset_sha256": "bb0990532d404294b05880d7b048b0b5bb15f0f78d5663a00eb44d540424d541",
+      "min": [
+        -9.84999999217689,
+        15.750000005587935,
+        0.0
+      ],
+      "max": [
+        -9.15000000782311,
+        16.249999994412065,
+        0.4999999888241291
+      ],
+      "center": [
+        -9.5,
+        16.0,
+        0.24999999441206455
+      ],
+      "size": [
+        0.6999999843537807,
+        0.4999999888241291,
+        0.4999999888241291
+      ],
+      "yaw_rad": 0.0,
+      "collision": true,
+      "authored_colliders": [
+        "/World/JetbotDynamicTrial/event_0/asset_0/content/SM_CardBoxA_01/SM_CardBoxA_01"
+      ],
+      "procedural_geometry": false
+    },
+    {
+      "path": "/World/JetbotDynamicTrial/event_0/asset_1",
+      "asset": "/home/admin/isaacsim_assets/Assets/Isaac/4.5/Isaac/Environments/Simple_Warehouse/Props/SM_CardBoxA_01_467.usd",
+      "asset_sha256": "bb0990532d404294b05880d7b048b0b5bb15f0f78d5663a00eb44d540424d541",
+      "min": [
+        -9.14999999217689,
+        15.750000005587935,
+        0.0
+      ],
+      "max": [
+        -8.450000007823109,
+        16.249999994412065,
+        0.4999999888241291
+      ],
+      "center": [
+        -8.799999999999999,
+        16.0,
+        0.24999999441206455
+      ],
+      "size": [
+        0.6999999843537807,
+        0.4999999888241291,
+        0.4999999888241291
+      ],
+      "yaw_rad": 0.0,
+      "collision": true,
+      "authored_colliders": [
+        "/World/JetbotDynamicTrial/event_0/asset_1/content/SM_CardBoxA_01/SM_CardBoxA_01"
+      ],
+      "procedural_geometry": false
+    },
+    {
+      "path": "/World/JetbotDynamicTrial/event_0/asset_2",
+      "asset": "/home/admin/isaacsim_assets/Assets/Isaac/4.5/Isaac/Environments/Simple_Warehouse/Props/SM_CardBoxA_01_467.usd",
+      "asset_sha256": "bb0990532d404294b05880d7b048b0b5bb15f0f78d5663a00eb44d540424d541",
+      "min": [
+        -8.44999999217689,
+        15.750000005587935,
+        0.0
+      ],
+      "max": [
+        -7.750000007823109,
+        16.249999994412065,
+        0.4999999888241291
+      ],
+      "center": [
+        -8.1,
+        16.0,
+        0.24999999441206455
+      ],
+      "size": [
+        0.6999999843537807,
+        0.4999999888241291,
+        0.4999999888241291
+      ],
+      "yaw_rad": 0.0,
+      "collision": true,
+      "authored_colliders": [
+        "/World/JetbotDynamicTrial/event_0/asset_2/content/SM_CardBoxA_01/SM_CardBoxA_01"
+      ],
+      "procedural_geometry": false
+    },
+    {
+      "path": "/World/JetbotDynamicTrial/event_0/asset_3",
+      "asset": "/home/admin/isaacsim_assets/Assets/Isaac/4.5/Isaac/Environments/Simple_Warehouse/Props/SM_CardBoxA_01_467.usd",
+      "asset_sha256": "bb0990532d404294b05880d7b048b0b5bb15f0f78d5663a00eb44d540424d541",
+      "min": [
+        -7.74999999217689,
+        15.750000005587935,
+        0.0
+      ],
+      "max": [
+        -7.050000007823109,
+        16.249999994412065,
+        0.4999999888241291
+      ],
+      "center": [
+        -7.3999999999999995,
+        16.0,
+        0.24999999441206455
+      ],
+      "size": [
+        0.6999999843537807,
+        0.4999999888241291,
+        0.4999999888241291
+      ],
+      "yaw_rad": 0.0,
+      "collision": true,
+      "authored_colliders": [
+        "/World/JetbotDynamicTrial/event_0/asset_3/content/SM_CardBoxA_01/SM_CardBoxA_01"
+      ],
+      "procedural_geometry": false
+    },
+    {
+      "path": "/World/JetbotDynamicTrial/event_0/asset_4",
+      "asset": "/home/admin/isaacsim_assets/Assets/Isaac/4.5/Isaac/Environments/Simple_Warehouse/Props/SM_CardBoxA_01_467.usd",
+      "asset_sha256": "bb0990532d404294b05880d7b048b0b5bb15f0f78d5663a00eb44d540424d541",
+      "min": [
+        -7.04999999217689,
+        15.750000005587935,
+        0.0
+      ],
+      "max": [
+        -6.350000007823109,
+        16.249999994412065,
+        0.4999999888241291
+      ],
+      "center": [
+        -6.699999999999999,
+        16.0,
+        0.24999999441206455
+      ],
+      "size": [
+        0.6999999843537807,
+        0.4999999888241291,
+        0.4999999888241291
+      ],
+      "yaw_rad": 0.0,
+      "collision": true,
+      "authored_colliders": [
+        "/World/JetbotDynamicTrial/event_0/asset_4/content/SM_CardBoxA_01/SM_CardBoxA_01"
+      ],
+      "procedural_geometry": false
+    }
+  ],
+  "scope": "Native estimated feedback, actual asset event and global plans. PPO did not reach the B trigger; this is not evidence that PPO handled the same active closure."
+}

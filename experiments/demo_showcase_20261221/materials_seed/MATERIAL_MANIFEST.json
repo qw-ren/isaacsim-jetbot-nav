@@ -1,0 +1,59 @@
+{
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 3823,
+      "sha256": "0b79ff432da9e60c536c0139e2f096b3b5f97ddb4832c4deb02230e0f71e8c44"
+    },
+    {
+      "path": "analysis/SEED_1001_PAIR.json",
+      "bytes": 23096,
+      "sha256": "265cda8d18583cf404ff5feef751708a05fb5147ed85143accf329f955b61896"
+    },
+    {
+      "path": "analysis/SEED_1001_PAIR.png",
+      "bytes": 277832,
+      "sha256": "31c5bb8e1df9a330dbd0bad781c76ada675b0737eb052a00ad74470127d75bfa"
+    },
+    {
+      "path": "analysis/SEED_1001_PAIR.svg",
+      "bytes": 122967,
+      "sha256": "60f58f852825b6008e082e169691d2c7899e9ec6d00a0c74a2e0b39d1a3fb914"
+    },
+    {
+      "path": "analysis/SEED_3001_PAIR.json",
+      "bytes": 24178,
+      "sha256": "7b0ef0aff319070e9e5c8ae1966d68c9ae18fad103cbbcb913c1ee0c3bd55705"
+    },
+    {
+      "path": "analysis/SEED_3001_PAIR.png",
+      "bytes": 318175,
+      "sha256": "d3f8d47b3ca409c21cb737ed2d8db0ba26c322adf545ca4076e21f5f79ce49a4"
+    },
+    {
+      "path": "analysis/SEED_3001_PAIR.svg",
+      "bytes": 163100,
+      "sha256": "440473d1c0443fff95eed051d586ba1b3430ecc93460ac9788ca17bc85fdf65e"
+    },
+    {
+      "path": "analysis/SEED_PAIR_SUMMARY.json",
+      "bytes": 54278,
+      "sha256": "50beb2610479594f594e7d1111cd56739c8dd5168a2c3e4a103c3fe736e3f86d"
+    },
+    {
+      "path": "analyze_seed_pairs.py",
+      "bytes": 24394,
+      "sha256": "8cf550c1f7e3289e825cf819dac1018b893e76c1af27e667af5381f00555bf76"
+    },
+    {
+      "path": "failure_records/INVALID_GOAL_NOTE.json",
+      "bytes": 317,
+      "sha256": "164394f4b16bce3ab8de50b5a402c318e80e195e07c061cf3b54ed3cd6507b18"
+    },
+    {
+      "path": "failure_records/Seed3001Raw_STOPLOSS_NOTE.json",
+      "bytes": 312,
+      "sha256": "acd61c9f8e53caa88f76decb3199c38ab3d90ef9b048e42bc81ae8f5dddf8f2a"
+    }
+  ]
+}

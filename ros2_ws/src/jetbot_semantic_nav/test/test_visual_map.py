@@ -1,5 +1,5 @@
 import copy,unittest,math
-from jetbot_semantic_nav.planar_objects import VisualMap,point_approaches,validate_point
+from jetbot_semantic_nav.planar_objects import VisualMap,point_approaches,validate_point,observer_retreat_approaches
 from jetbot_semantic_nav.core import distance_to_object
 
 
@@ -97,6 +97,23 @@ class VisualMapTests(unittest.TestCase):
         # A nearby inflated obstacle can cover the entire first fixed-radius ring.
         self.assertTrue(any(math.dist(g[:2],o['position_xy'])>2.6 for g in goals))
         self.assertEqual(goals[:3],point_approaches(o,.4,.01,.8,3))
+
+    def test_observer_fallback_keeps_ray_clearance_and_observer_bound(self):
+        obj=dict(position_xy=[0.,0.],observed_from_xy=[-6.,-4.],position_uncertainty_m=.25)
+        goals=observer_retreat_approaches(obj,.4,.01,.8)
+        self.assertEqual(len(goals),4)
+        for goal in goals:
+            d=math.dist(goal[:2],obj['position_xy'])
+            self.assertGreater(d,.4+.01+.8+.25+.02+1.2)
+            self.assertLessEqual(d,math.hypot(6,4)-.02+1e-9)
+            self.assertAlmostEqual(goal[0]*4,goal[1]*6)
+    def test_observer_fallback_no_extra_retreat_space(self):
+        obj=dict(position_xy=[0.,0.],observed_from_xy=[-2.,0.],position_uncertainty_m=.25)
+        self.assertEqual(observer_retreat_approaches(obj,.4,.01,.8),[])
+    def test_observer_fallback_faces_target(self):
+        obj=dict(position_xy=[0.,0.],observed_from_xy=[-7.,0.],position_uncertainty_m=.25)
+        for goal in observer_retreat_approaches(obj,.4,.01,.8):
+            self.assertAlmostEqual(math.remainder(goal[2],2*math.pi),0.)
 
     def test_expired_raw_track_cannot_refresh_other_class_spatial_memory(self):
         s,r=self.confirmed();old=r['objects'][0]['object_id']

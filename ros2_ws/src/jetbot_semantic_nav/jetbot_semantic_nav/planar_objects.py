@@ -167,3 +167,22 @@ def point_approaches(row, radius, padding, margin, count=12):
                            math.atan2(-math.sin(a),-math.cos(a))])
         if len(candidates)>=count:return candidates
     return candidates
+
+
+def observer_retreat_approaches(row, radius, padding, margin):
+    """Fallback view poses on the observed side, never beyond the old observer.
+
+    Used only after all ordinary approach candidates fail. These points are not
+    certified free: the same current costmap, object and native-path checks apply.
+    """
+    x,y=row['position_xy'];ox,oy=row['observed_from_xy']
+    observed=math.hypot(ox-x,oy-y)
+    stand=radius+padding+margin+row['position_uncertainty_m']+.02
+    start=stand+1.2;end=observed-.02
+    if not all(math.isfinite(v)for v in (x,y,ox,oy,stand)) or stand<=0:
+        raise ValueError('Invalid observer-retreat geometry')
+    if end<=start:return []
+    angle=math.atan2(oy-y,ox-x)
+    return [[x+(start+(end-start)*f)*math.cos(angle),
+             y+(start+(end-start)*f)*math.sin(angle),
+             math.atan2(-math.sin(angle),-math.cos(angle))]for f in(.25,.5,.75,1.)]

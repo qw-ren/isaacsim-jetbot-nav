@@ -32,6 +32,9 @@ try:
    if mux_enabled:
     assert extensions.get('control_source')in('nav2','ppo')
     extension_children.append(spawn([python,str(source/'command_mux.py'),'--case',str(a.case)],'command_mux.log'))
+   candidate=cfg['navigation'].get('ppo_candidate')
+   if mux_enabled and extensions.get('control_source')=='ppo' and candidate:
+    extension_children.append(spawn([python,candidate['entry'],'--ros-args','-p','use_sim_time:=true','-p','case_path:='+str(a.case/'CASE.json'),'-p','checkpoint:='+candidate['checkpoint'],'-p','candidate_sha256:='+candidate['sha256']],'ppo_candidate.log'))
    if extensions.get('localization_probe',False):extension_children.append(spawn([python,str(source/'localization_probe.py'),'--case',str(a.case)],'localization_probe.log'))
    if extensions.get('probe',False):extension_children.append(spawn([python,str(source/'module_probe.py'),'--case',str(a.case)],'module_probe.log'))
    if extensions.get('controller_probe',False):extension_children.append(spawn([python,str(source/'controller_probe.py'),'--case',str(a.case)],'controller_probe.log'))
@@ -52,7 +55,9 @@ try:
      assert semantic['mode']=='vision' and not semantic.get('fixtures') and not semantic.get('registered_groups') and not semantic.get('registered_prims')
      paths=semantic['vision_pythonpath'];assert all(Path(v).is_dir()for v in paths)
      environment['PYTHONPATH']=environment['PYTHONPATH']+':'+':'.join(paths)
-     extension_children.append(spawn([python,'-m','jetbot_semantic_nav.vision_mapper','--case',str(a.case)],'semantic_mapper.log',environment))
+     mapper='surface_mapper' if semantic.get('map_backend')=='surface_region' else 'vision_mapper'
+     mapper_args=['--output',str(a.case/'surface_region_map')] if mapper=='surface_mapper' else []
+     extension_children.append(spawn([python,'-m','jetbot_semantic_nav.'+mapper,'--case',str(a.case),*mapper_args],'semantic_mapper.log',environment))
      vision_python=semantic['vision_python'];assert Path(vision_python).is_absolute() and Path(vision_python).is_file()
      vision_environment=environment.copy();vision_dependencies=semantic.get('vision_dependency_dir')
      if vision_dependencies:
@@ -63,7 +68,8 @@ try:
      assert all(Path(v).is_absolute() and Path(v).is_dir() for v in vision_libraries)
      vision_environment['LD_LIBRARY_PATH']=':'.join([*vision_libraries,str(root/'fastlivo_trial_20261022/lib'),str(root/'fastlio_eval_20261019/lib'),vision_environment.get('LD_LIBRARY_PATH','')])
      vision_environment['YOLO_CONFIG_DIR']=str(a.case/'vision_config');vision_environment['OMP_NUM_THREADS']='4'
-     extension_children.append(spawn([vision_python,'-m','atongmu_perception_ros.perception_node','--ros-args','--params-file',semantic['vision_ros_params']],'vision_detector.log',vision_environment))
+     if semantic.get('mapping_updates_enabled',True):
+      extension_children.append(spawn([vision_python,'-m','atongmu_perception_ros.perception_node','--ros-args','--params-file',semantic['vision_ros_params']],'vision_detector.log',vision_environment))
     else:
      extension_children.append(spawn([python,'-m','jetbot_semantic_nav.mapper','--case',str(a.case)],'semantic_mapper.log',environment))
     grounding=cfg['navigation']['semantic'].get('object_grounding',{})

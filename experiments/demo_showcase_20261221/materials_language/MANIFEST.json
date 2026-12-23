@@ -1,0 +1,89 @@
+{
+  "files": [
+    {
+      "path": "LANGUAGE_EQUIVALENCE.png",
+      "bytes": 350381,
+      "sha256": "68dc1cfcb165da4be3a26fe0a6733a374584e231d0cd7b0f616428f8e5ccf405"
+    },
+    {
+      "path": "LANGUAGE_EQUIVALENCE.svg",
+      "bytes": 181243,
+      "sha256": "49f41eb42edeb8abf968dafe05c0862110e0a828a05294899704abcf8dd2a917"
+    },
+    {
+      "path": "LANGUAGE_PIPELINE.png",
+      "bytes": 333003,
+      "sha256": "28f23a16b725ca977d76ce0ca02bbebd0536422001cc4233587405e9e9d4ad2a"
+    },
+    {
+      "path": "LANGUAGE_PIPELINE.svg",
+      "bytes": 216472,
+      "sha256": "910eaea88131e9d15e3177801872671131d6f02cb535e93874fe3e9d675f7a22"
+    },
+    {
+      "path": "LANGUAGE_PROBE.json",
+      "bytes": 11374,
+      "sha256": "c2d130303a0ca8fbc1a8f016c3f763c9591ac4ce0426a0d38822221b748fc301"
+    },
+    {
+      "path": "LANGUAGE_SUMMARY.json",
+      "bytes": 2486,
+      "sha256": "cc65d70a4ec89c47ca71b5e0fc0891f5e3cf985332a1684946fed8cba944776e"
+    },
+    {
+      "path": "build_materials.py",
+      "bytes": 14367,
+      "sha256": "fc7df41e206df842acb3c3d09e693fc08a91e041f45d6b02fa11fcebe8407937"
+    },
+    {
+      "path": "build_runtime_language.py",
+      "bytes": 14111,
+      "sha256": "24768d31a6038d7ce7cab1ed21f23c486d99f135e049a005c647f5cb02433752"
+    },
+    {
+      "path": "runtime01/MANIFEST.json",
+      "bytes": 515,
+      "sha256": "f919a30f01f13ebb00e09a355f509bacf403738ab57e5c49bafb9309e8101750"
+    },
+    {
+      "path": "runtime01/RUNTIME_LANGUAGE_RESULTS.json",
+      "bytes": 15087,
+      "sha256": "d59bfb7415be559c5435b7e37da997be07bee8f052dd57b561cb81827e7781c5"
+    },
+    {
+      "path": "runtime01/RUNTIME_LANGUAGE_RESULTS.png",
+      "bytes": 430892,
+      "sha256": "e7a5dd2c081fc1b1d69477ba5458676bc310d0c113c1664fc9676d68c6bbbd88"
+    },
+    {
+      "path": "runtime01/RUNTIME_LANGUAGE_RESULTS.svg",
+      "bytes": 239998,
+      "sha256": "f8eea19fab60967ad10fcf8cf41ab98a02e2a63887ef0d8bc978e4a11b655285"
+    },
+    {
+      "path": "runtime02/MANIFEST.json",
+      "bytes": 515,
+      "sha256": "e336bd8a2dee999865a3e2d683bf3a39cdcc1738720c49ba65c0986ef517e9d4"
+    },
+    {
+      "path": "runtime02/RUNTIME_LANGUAGE_RESULTS.json",
+      "bytes": 15038,
+      "sha256": "5dd917659ed7dcb0f4fdb92a43da4fc6468c415b8c4e6cbaf6cc0cefbcc26c92"
+    },
+    {
+      "path": "runtime02/RUNTIME_LANGUAGE_RESULTS.png",
+      "bytes": 431542,
+      "sha256": "269bbed0558c91568cdbf41fdab5c32553da71e7a682555d21e12c3933fdbf7d"
+    },
+    {
+      "path": "runtime02/RUNTIME_LANGUAGE_RESULTS.svg",
+      "bytes": 239996,
+      "sha256": "715878d162314eb52e0a1f907823be40ff00b9d20d2464ebce6de31d920da68a"
+    },
+    {
+      "path": "\u8bf7\u5148\u8bfb_\u8bed\u8a00\u7d20\u6750.md",
+      "bytes": 4900,
+      "sha256": "0c6b93e6ff5b6f19b6ff2a8269ac74988d6255499816ae8f72d19494d71c2436"
+    }
+  ]
+}

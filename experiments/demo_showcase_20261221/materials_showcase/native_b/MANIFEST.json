@@ -1,0 +1,44 @@
+{
+  "files": [
+    {
+      "path": "B_STAGE_01.png",
+      "bytes": 423482,
+      "sha256": "28f128a0aefa818f1b201b2344f9c329a2ce10b51a8351462a58f515961f0895"
+    },
+    {
+      "path": "B_STAGE_02.png",
+      "bytes": 429948,
+      "sha256": "93b43ae03062f364567631e0cd205d1f843ab7609d6006c119fae4d59a0584c2"
+    },
+    {
+      "path": "B_STAGE_03.png",
+      "bytes": 376234,
+      "sha256": "59fbefc144d08dfdf3e2441eb4873344fb40453a0afc91e5e95a39a68daa8a2c"
+    },
+    {
+      "path": "B_STAGE_04.png",
+      "bytes": 459854,
+      "sha256": "c9a35e053c30073748222f7b5e4a0dced665495b25b3e85ccb33c13494001ed3"
+    },
+    {
+      "path": "DWB_B_NATIVE_REPLAN_4X.mp4",
+      "bytes": 2497903,
+      "sha256": "4f988a599c215a5010388932027223e490645f70a5cb531c696f9f621b0bb610"
+    },
+    {
+      "path": "SOURCE_MANIFEST.json",
+      "bytes": 34307,
+      "sha256": "8b0bf7e11fe816468b5103920ddb174e0f846cb2fa3426b24f88f06e3db41a8c"
+    },
+    {
+      "path": "TIMELINE_AUDIT.jsonl",
+      "bytes": 143487,
+      "sha256": "17133e0ba8ce6d8c09ec0ecd6e30326d20b6f0809789e5751fca490cdc36a788"
+    },
+    {
+      "path": "VERIFICATION.json",
+      "bytes": 792,
+      "sha256": "cb33470ed59e13644c18390828242f19697a580d8a8dab887179a917554a26fb"
+    }
+  ]
+}

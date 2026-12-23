@@ -89,7 +89,7 @@ class Recorder(Node):
   self.raw.flush();self.aligned.flush();self.info()
   (self.out/'RESULT.json').write_text(json.dumps(dict(counts=self.counts,aligned_samples=self.rows,missing_tf_samples=self.tf_missing,
    published_topics=[],truth_subscriptions=[],ros_domain_id=__import__('os').environ.get('ROS_DOMAIN_ID'),python=platform.python_version(),
-   schema='jetbot.ppo_capture.v1',ranges='original float values; nonfinite null with per-beam invalid_encoding',capture_source='actual sensor_bridge ROS topics; Nav2 drives; PPO not selected'),indent=2))
+   schema='jetbot.ppo_capture.v1',ranges='original float values; nonfinite null with per-beam invalid_encoding',capture_source='actual sensor_bridge ROS topics; selected controller recorded from CASE',selected_control_source=json.loads((self.case/'CASE.json').read_text()).get('navigation',{}).get('extensions',{}).get('control_source','nav2')),indent=2))
   self.raw.close();self.aligned.close()
 
 if __name__=='__main__':

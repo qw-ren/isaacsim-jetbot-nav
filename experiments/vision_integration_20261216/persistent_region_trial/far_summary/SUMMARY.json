@@ -1,0 +1,23 @@
+{
+  "region_count": 29,
+  "tentative_count": 62,
+  "by_class": {
+    "box": 29,
+    "pallet": 0,
+    "barrier": 0,
+    "sign": 0
+  },
+  "estimated_path_m": 29.379501825813076,
+  "estimated_start": [
+    -0.0011154749226944297,
+    5.998676999208171
+  ],
+  "estimated_end": [
+    -12.773299866823898,
+    21.75112842522299
+  ],
+  "physical_object_count": false,
+  "uses_truth": false,
+  "estimated_trace_source": "estimated map->chassis TF probe",
+  "task_id": "far_execute03"
+}

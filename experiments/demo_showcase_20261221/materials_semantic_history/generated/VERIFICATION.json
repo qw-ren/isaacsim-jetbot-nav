@@ -1,0 +1,16 @@
+{
+  "case": "demo_region_reload_20261221_01",
+  "task_id": "demo_far_execute01",
+  "fps": 12,
+  "speed": 4,
+  "decoded_frames": 241,
+  "duration_s": 20.083333333333332,
+  "success_stamp": 78.669998242,
+  "native_status": 4,
+  "estimated_goal_error_m": 0.04348634479542836,
+  "historical_log_visualization": true,
+  "native_screen_recording": false,
+  "new_phrase_trial_substituted": false,
+  "uses_truth": false,
+  "all_time_checks_passed": true
+}

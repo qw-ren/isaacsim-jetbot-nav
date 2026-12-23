@@ -1,0 +1,41 @@
+{
+  "trials": [
+    {
+      "variant": "Raw PPO",
+      "case": "ppo_native_StaticRaw_20261221_01",
+      "success": true,
+      "native_status": 4,
+      "estimated_goal_error_m": 0.036779918155821406,
+      "estimated_trace_length_m": 6.369508628264153,
+      "gate_recorded_active_interval_sim_s": 18.539999586,
+      "max_gate_linear_m_s": 0.7935013871443899,
+      "gate_fault": null,
+      "collision": "not inferred from prediction gate"
+    },
+    {
+      "variant": "DWB",
+      "case": "ppo_native_StaticDWB_20261221_01",
+      "success": true,
+      "native_status": 4,
+      "estimated_goal_error_m": 0.04178508265979464,
+      "estimated_trace_length_m": 7.20567761580023,
+      "gate_recorded_active_interval_sim_s": 37.279999167,
+      "max_gate_linear_m_s": 0.7999999999999999,
+      "gate_fault": null,
+      "collision": "not inferred from prediction gate"
+    },
+    {
+      "variant": "PPO + speed preview",
+      "case": "ppo_native_StaticPPO_20261221_01",
+      "success": true,
+      "native_status": 4,
+      "estimated_goal_error_m": 0.04080878621836965,
+      "estimated_trace_length_m": 6.17055324013391,
+      "gate_recorded_active_interval_sim_s": 16.119999639,
+      "max_gate_linear_m_s": 0.7931539736296,
+      "gate_fault": null,
+      "collision": "not inferred from prediction gate"
+    }
+  ],
+  "scope": "Descriptive pilot, not a statistical ranking. Preview variant also waits for PPO readiness before enabling."
+}

@@ -1,0 +1,45 @@
+{
+  "case": "ppo_native_Bdwb_20261221_01",
+  "files": [
+    {
+      "path": "navigation_paths.jsonl",
+      "bytes": 24078077,
+      "sha256": "53767de684ad6236c652d857844b4d82980a0ad96e4226159f963db2eb3d2306"
+    },
+    {
+      "path": "navigation_feedback.jsonl",
+      "bytes": 5070348,
+      "sha256": "88e482900d86c8166157748060baa4d63ea991b879d41afba4c526d368a99374"
+    },
+    {
+      "path": "obstacle_events.jsonl",
+      "bytes": 4132,
+      "sha256": "9e2e7b32696d5efd258b931ff4c5664f1e125e520e25eeba8322ef090c68fb89"
+    },
+    {
+      "path": "NAVIGATION_RESULT.json",
+      "bytes": 1522,
+      "sha256": "2566e6d492d799a749684f3e8026720a21cd1a8f6e06b13485641807f1e4859f"
+    },
+    {
+      "path": "GATE_RESULT.json",
+      "bytes": 164,
+      "sha256": "22af8e8277a55d0de72da0e86d14564d76ac28418e4cbf33a06d0e3813752d76"
+    },
+    {
+      "path": "CASE.json",
+      "bytes": 5133,
+      "sha256": "0839c0f02606360db1c76951fd59d885d59983422b1e0d85c0f268cc56138056"
+    },
+    {
+      "path": "map/map.yaml",
+      "bytes": 139,
+      "sha256": "3f9b0271afb41887ba9288f57635d869d833aa847fc07dc1c2fd2f703d31a734"
+    },
+    {
+      "path": "map/map.pgm",
+      "bytes": 1125630,
+      "sha256": "d42be37e98acac1017e473188ad1f69bd8f202818d985ed9976450a9e8aed4d0"
+    }
+  ]
+}

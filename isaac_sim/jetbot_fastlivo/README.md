@@ -1,3 +1,5 @@
+> **2026-12-23：** 当前JetBot已接入持久语义区域地图和显式V67 PPO候选托管。先读[当前状态与复现](../../docs/PROJECT_STATUS_20261223.md)、[当前接口](../../docs/CURRENT_INTERFACES_20261223.md)。下文按日期保留原尺寸/旧参数/仅留接口的历史；不覆盖当前3倍配置或模型契约。
+
 ## 2026-11-12：独立对象语义导航
 
 显式`warehouse_semantic_oracle_20261112.json`启用USD对象oracle、对象地图、中文规则查询和安全接近点选择；使用operator模式，由语义manager独占任务。Python包在`ros2_ws/src/jetbot_semantic_nav`，部署时把内部同名模块目录置于本目录旁。原Nav2参数、安全门、估计定位和旧语义地点目录保留；普通配置不启动此功能。见[语义实现、接口与实际验证记录](../../docs/JETBOT_SEMANTIC_ORACLE_20261112.md)。

@@ -1,0 +1,50 @@
+{
+  "source_case": "demo_semantic_phrases_20261222_02",
+  "simulation_only": true,
+  "robot_scale": 3.0,
+  "motion_limits": {
+    "max_linear_m_s": 0.8,
+    "max_angular_rad_s": 0.6,
+    "wheel_radius_m": 0.10086589826198145,
+    "wheel_base_m": 0.28020000000000067,
+    "footprint_radius_m": 0.34,
+    "scan_clearance_m": 0.4,
+    "max_wheel_rad_s": 12.560000333031704,
+    "joint_limits_modified": false
+  },
+  "algorithm_camera": {
+    "width": 320,
+    "height": 240,
+    "K": [
+      [
+        102.1276626586914,
+        0.0,
+        160.0
+      ],
+      [
+        0.0,
+        102.1276626586914,
+        120.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "planning_radius_m": 0.4,
+  "local_costmap_radius_m": 0.4,
+  "distinct_radii_note": "CASE motion_limits footprint_radius .34 is not the Nav2 planning radius .40 or scan_clearance .40; do not collapse them into one geometry claim.",
+  "frames": "map → odom → chassis → sensor frames; each TF edge has one owner",
+  "source_of_odom": "FAST-LIVO estimated feedback; AMCL owns map→odom",
+  "no_truth_for_control": true,
+  "control_proposals": {
+    "ppo": "/jetbot/policy_proposal",
+    "dwb": "/jetbot/nav2_proposal",
+    "mux": "/jetbot/nav_cmd_vel",
+    "actuator_gate": "/jetbot/cmd_vel",
+    "message": "TwistStamped proposals in chassis, physical m/s and rad/s; preserve original computation stamp"
+  },
+  "current_policy_contract_note": "V67 actual observation encoding/checkpoint is retained in the PPO handoff and runtime; older interface documents describing unfilled interfaces are historical, not current activation evidence."
+}

@@ -1,0 +1,76 @@
+{
+  "exit_code": 0,
+  "error": null,
+  "elapsed_wall_s": 152.50424633000057,
+  "children": [
+    {
+      "pid": 42081,
+      "exit_code": 0
+    },
+    {
+      "pid": 42610,
+      "exit_code": -6
+    },
+    {
+      "pid": 42611,
+      "exit_code": 0
+    },
+    {
+      "pid": 42612,
+      "exit_code": 0
+    },
+    {
+      "pid": 42766,
+      "exit_code": 0
+    },
+    {
+      "pid": 42767,
+      "exit_code": 0
+    },
+    {
+      "pid": 42768,
+      "exit_code": 0
+    },
+    {
+      "pid": 42769,
+      "exit_code": 0
+    },
+    {
+      "pid": 42771,
+      "exit_code": 0
+    },
+    {
+      "pid": 42773,
+      "exit_code": 0
+    },
+    {
+      "pid": 42774,
+      "exit_code": 0
+    },
+    {
+      "pid": 42782,
+      "exit_code": 0
+    },
+    {
+      "pid": 42784,
+      "exit_code": 0
+    },
+    {
+      "pid": 42785,
+      "exit_code": 0
+    },
+    {
+      "pid": 42787,
+      "exit_code": 0
+    },
+    {
+      "pid": 42792,
+      "exit_code": 0
+    },
+    {
+      "pid": 42798,
+      "exit_code": 0
+    }
+  ],
+  "power_operation": false
+}

@@ -1,0 +1,13 @@
+{
+  "exact_stamp": true,
+  "stamp": 143.62999679,
+  "bbox": [
+    0.6,
+    25.0,
+    94.6,
+    62.3
+  ],
+  "source_case": "region_survey_20261216_02",
+  "source_frame": "0252",
+  "scope": "Qualitative RGB review only; not segmentation or ground-truth class validation"
+}

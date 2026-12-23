@@ -1,0 +1,10 @@
+{
+  "binary": "/home/admin/go2-warehouse/nav_stage2/deps/fastlivo_trial_20261022/bin/fastlivo_mapping",
+  "sha256": "8a8e61dd543befa5f9da26bdf2674af804f7d2d5a81542d9f1fb7a9cf11e958f",
+  "base_params": "livo_base.yaml copied byte-for-byte from Go2 B_native_long_09",
+  "base_params_sha256": "29a44e8ac7972b6b97b23fca33a4354a6482c42b3e476a0b579bf45dd8990620",
+  "sensor_params": "native JetBot camera_contract.json",
+  "truth_input": false,
+  "added_imu_noise": false,
+  "community_ros2_port": true
+}

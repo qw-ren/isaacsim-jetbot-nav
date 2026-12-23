@@ -126,10 +126,49 @@ class SurfaceMap:
                 self.objects[key] = obj; event['decision'] = 'new_surface_hypothesis'
             obj['views'].append(dict(stamp=float(stamp), camera_xyz=patch['camera_xyz'],
                 camera_forward=patch['camera_forward'], image_track_id=patch.get('track_id'),
-                bbox=patch.get('bbox'), confidence=patch['confidence']))
+                bbox=patch.get('bbox'), confidence=patch['confidence'],
+                session_id=getattr(self,'session_id','legacy')))
             event['object_id'] = key; used.add(key); events.append(event)
         self.events.extend(events)
         return events
+
+    def navigation_rows(self, now, min_hits=3, max_age=45., persistent=False):
+        """Navigable category regions; no claim of unique physical-box identity.
+
+        Freeze a measured point and its observing camera at confirmation. Retain
+        actual last observation time: publication never refreshes stale evidence.
+        """
+        rows=[]
+        for key,obj in self.objects.items():
+            views=obj['views']
+            if len(views)<min_hits or (not persistent and not 0<=now-views[-1]['stamp']<=max_age):continue
+            if 'navigation_anchor' not in obj:
+                # Choose an actual surface sample, not an invented box centre.
+                median=np.median(obj['points'],axis=0)
+                point=obj['points'][np.argmin(np.linalg.norm(obj['points']-median,axis=1))]
+                obj['navigation_anchor']=point.tolist()
+                obj['navigation_observer']=list(views[-1]['camera_xyz'])
+            rows.append(dict(object_id='vision-map:region:'+key,class_name=obj['class_name'],
+                source='vision',geometry='measured_point',position_reference='visible_surface',
+                identity_scope='semantic_region',position_xy=obj['navigation_anchor'][:2],
+                observed_from_xy=obj['navigation_observer'][:2],
+                confidence=min(v['confidence'] for v in views[-min_hits:]),
+                position_uncertainty_m=.25,last_seen=views[-1]['stamp'],
+                observation_count=len(views),map_state='confirmed',
+                persistence='stored_region' if persistent else 'live_observation',
+                observation_session=views[-1].get('session_id','legacy')))
+        return rows
+
+    @classmethod
+    def load_bound(cls, output, map_binding, session_id):
+        """Explicit new clock epoch; old observations keep their original stamps."""
+        meta=json.loads((Path(output)/'MAP.json').read_text())
+        if not map_binding or meta['provenance'].get('map_binding')!=map_binding:
+            raise ValueError('Stored region map coordinate binding mismatch')
+        result=cls.load(output)
+        result.last_stamp=None
+        result.session_id=session_id
+        return result
 
     def save(self, output, provenance):
         if (provenance.get('uses_robot_truth') is not False or
@@ -140,6 +179,7 @@ class SurfaceMap:
         for i, (key, obj) in enumerate(sorted(self.objects.items())):
             arrays['points_%d' % i] = obj['points']; arrays['feature_%d' % i] = obj['feature']
             rows.append(dict(object_id=key, class_name=obj['class_name'], views=obj['views'], array_index=i,
+                navigation_anchor=obj.get('navigation_anchor'), navigation_observer=obj.get('navigation_observer'),
                 observation_count=len(obj['views']), geometry='observed_depth_component', instance_mask=False,
                 observed_surface_anchor=np.median(obj['points'], axis=0).tolist()))
         np.savez_compressed(output/'arrays.npz', **arrays)
@@ -171,4 +211,6 @@ class SurfaceMap:
                 if key in result.objects: raise ValueError('Duplicate object ID')
                 result.objects[key] = dict(class_name=row['class_name'], points=arrays['points_%d' % i].copy(),
                     feature=arrays['feature_%d' % i].copy(), views=row['views'])
+                if row.get('navigation_anchor') is not None:
+                    result.objects[key].update(navigation_anchor=row['navigation_anchor'], navigation_observer=row['navigation_observer'])
         return result

@@ -1,0 +1,548 @@
+[
+  {
+    "seed": 1001,
+    "hash": "7594defff90702247d681a5b855e1965dd2dd0ca5531b702f84591d959147f8e",
+    "objects": [
+      {
+        "id": "blockage_0001",
+        "kind": "B",
+        "asset_key": "box_A",
+        "position": [
+          -19.475,
+          13.975,
+          0.0
+        ],
+        "yaw_rad": 0.0,
+        "segment": 1
+      },
+      {
+        "id": "blockage_0002",
+        "kind": "B",
+        "asset_key": "box_A",
+        "position": [
+          -18.775,
+          13.975,
+          0.0
+        ],
+        "yaw_rad": 0.0,
+        "segment": 1
+      },
+      {
+        "id": "blockage_0003",
+        "kind": "B",
+        "asset_key": "box_A",
+        "position": [
+          -18.075,
+          13.975,
+          0.0
+        ],
+        "yaw_rad": 0.0,
+        "segment": 1
+      },
+      {
+        "id": "blockage_0004",
+        "kind": "B",
+        "asset_key": "box_A",
+        "position": [
+          -17.375,
+          13.975,
+          0.0
+        ],
+        "yaw_rad": 0.0,
+        "segment": 1
+      },
+      {
+        "id": "blockage_0005",
+        "kind": "B",
+        "asset_key": "box_B",
+        "position": [
+          -16.775,
+          13.975,
+          0.0
+        ],
+        "yaw_rad": 0.0,
+        "segment": 1
+      },
+      {
+        "id": "blockage_0006",
+        "kind": "B",
+        "asset_key": "box_B",
+        "position": [
+          -16.275,
+          13.975,
+          0.0
+        ],
+        "yaw_rad": 0.0,
+        "segment": 1
+      },
+      {
+        "id": "pallet_0002",
+        "kind": "A",
+        "asset_key": "pallet_main",
+        "position": [
+          -23.075,
+          10.175,
+          0.0
+        ],
+        "yaw_rad": 0.0,
+        "segment": 0
+      },
+      {
+        "id": "pallet_0004",
+        "kind": "A",
+        "asset_key": "pallet_main",
+        "position": [
+          -13.875,
+          21.325,
+          0.0
+        ],
+        "yaw_rad": 0.0,
+        "segment": 2
+      },
+      {
+        "id": "box_0001",
+        "kind": "A",
+        "asset_key": "box_D",
+        "position": [
+          -7.425,
+          19.425,
+          0.0
+        ],
+        "yaw_rad": 0.0,
+        "segment": 3
+      },
+      {
+        "id": "box_0002",
+        "kind": "A",
+        "asset_key": "box_D",
+        "position": [
+          2.125,
+          9.025,
+          0.0
+        ],
+        "yaw_rad": 0.0,
+        "segment": 4
+      },
+      {
+        "id": "box_0003",
+        "kind": "A",
+        "asset_key": "box_B",
+        "position": [
+          -19.225,
+          7.475,
+          0.0
+        ],
+        "yaw_rad": 0.0,
+        "segment": 6
+      },
+      {
+        "id": "box_0004",
+        "kind": "A",
+        "asset_key": "box_A",
+        "position": [
+          -7.325,
+          25.925,
+          0.0
+        ],
+        "yaw_rad": 0.0,
+        "segment": 7
+      },
+      {
+        "id": "barrier_0001",
+        "kind": "A",
+        "asset_key": "barrier_cone",
+        "position": [
+          -2.825,
+          24.725,
+          0.0
+        ],
+        "yaw_rad": 0.0,
+        "segment": 5
+      },
+      {
+        "id": "cart_0001",
+        "kind": "A",
+        "asset_key": "dolly",
+        "position": [
+          -17.375,
+          -17.175,
+          0.0
+        ],
+        "yaw_rad": 0.0,
+        "segment": 12
+      }
+    ]
+  },
+  {
+    "seed": 2001,
+    "hash": "bde36bccd196b629f53aac304358ed41a1609ab68566b2b4ebf3db484a4d7d0e",
+    "objects": [
+      {
+        "id": "blockage_0001",
+        "kind": "B",
+        "asset_key": "box_A",
+        "position": [
+          -24.325,
+          20.975,
+          0.0
+        ],
+        "yaw_rad": 0.0,
+        "segment": 0
+      },
+      {
+        "id": "blockage_0002",
+        "kind": "B",
+        "asset_key": "box_B",
+        "position": [
+          -23.725,
+          20.975,
+          0.0
+        ],
+        "yaw_rad": 0.0,
+        "segment": 0
+      },
+      {
+        "id": "blockage_0003",
+        "kind": "B",
+        "asset_key": "box_B",
+        "position": [
+          -23.225,
+          20.975,
+          0.0
+        ],
+        "yaw_rad": 0.0,
+        "segment": 0
+      },
+      {
+        "id": "blockage_0004",
+        "kind": "B",
+        "asset_key": "box_B",
+        "position": [
+          -22.725,
+          20.975,
+          0.0
+        ],
+        "yaw_rad": 0.0,
+        "segment": 0
+      },
+      {
+        "id": "blockage_0005",
+        "kind": "B",
+        "asset_key": "box_B",
+        "position": [
+          -22.225,
+          20.975,
+          0.0
+        ],
+        "yaw_rad": 0.0,
+        "segment": 0
+      },
+      {
+        "id": "blockage_0006",
+        "kind": "B",
+        "asset_key": "box_B",
+        "position": [
+          -21.725,
+          20.975,
+          0.0
+        ],
+        "yaw_rad": 0.0,
+        "segment": 0
+      },
+      {
+        "id": "blockage_0007",
+        "kind": "B",
+        "asset_key": "box_B",
+        "position": [
+          -21.225,
+          20.975,
+          0.0
+        ],
+        "yaw_rad": 0.0,
+        "segment": 0
+      },
+      {
+        "id": "pallet_0001",
+        "kind": "A",
+        "asset_key": "pallet_main",
+        "position": [
+          -17.575,
+          21.475,
+          0.0
+        ],
+        "yaw_rad": 0.0,
+        "segment": 1
+      },
+      {
+        "id": "pallet_0003",
+        "kind": "A",
+        "asset_key": "pallet_prop",
+        "position": [
+          -13.425,
+          9.575,
+          0.0
+        ],
+        "yaw_rad": 0.0,
+        "segment": 2
+      },
+      {
+        "id": "box_0001",
+        "kind": "A",
+        "asset_key": "box_A",
+        "position": [
+          -8.825,
+          22.825,
+          0.0
+        ],
+        "yaw_rad": 0.0,
+        "segment": 3
+      },
+      {
+        "id": "box_0002",
+        "kind": "A",
+        "asset_key": "box_C",
+        "position": [
+          0.725,
+          22.675,
+          0.0
+        ],
+        "yaw_rad": 0.0,
+        "segment": 4
+      },
+      {
+        "id": "box_0004",
+        "kind": "A",
+        "asset_key": "box_A",
+        "position": [
+          -4.125,
+          22.625,
+          0.0
+        ],
+        "yaw_rad": 0.0,
+        "segment": 5
+      },
+      {
+        "id": "box_0006",
+        "kind": "A",
+        "asset_key": "box_C",
+        "position": [
+          -6.225,
+          8.075,
+          0.0
+        ],
+        "yaw_rad": 0.0,
+        "segment": 6
+      },
+      {
+        "id": "box_0007",
+        "kind": "A",
+        "asset_key": "box_A",
+        "position": [
+          -13.275,
+          27.025,
+          0.0
+        ],
+        "yaw_rad": 0.0,
+        "segment": 7
+      },
+      {
+        "id": "barrier_0001",
+        "kind": "A",
+        "asset_key": "barrier_wet_sign",
+        "position": [
+          -13.425,
+          19.625,
+          0.0
+        ],
+        "yaw_rad": 0.0,
+        "segment": 2
+      },
+      {
+        "id": "cart_0001",
+        "kind": "A",
+        "asset_key": "dolly",
+        "position": [
+          -20.525,
+          -15.075,
+          0.0
+        ],
+        "yaw_rad": 0.0,
+        "segment": 12
+      }
+    ]
+  },
+  {
+    "seed": 3001,
+    "hash": "d22ca642cdce08c59b44513a6aff956399709de50e23308c3eca3bf9c68ba16e",
+    "objects": [
+      {
+        "id": "blockage_0001",
+        "kind": "B",
+        "asset_key": "box_A",
+        "position": [
+          -14.55,
+          18.375,
+          0.0
+        ],
+        "yaw_rad": 0.0,
+        "segment": 2
+      },
+      {
+        "id": "blockage_0002",
+        "kind": "B",
+        "asset_key": "box_A",
+        "position": [
+          -13.85,
+          18.375,
+          0.0
+        ],
+        "yaw_rad": 0.0,
+        "segment": 2
+      },
+      {
+        "id": "blockage_0003",
+        "kind": "B",
+        "asset_key": "box_A",
+        "position": [
+          -13.15,
+          18.375,
+          0.0
+        ],
+        "yaw_rad": 0.0,
+        "segment": 2
+      },
+      {
+        "id": "blockage_0004",
+        "kind": "B",
+        "asset_key": "box_A",
+        "position": [
+          -12.45,
+          18.375,
+          0.0
+        ],
+        "yaw_rad": 0.0,
+        "segment": 2
+      },
+      {
+        "id": "blockage_0005",
+        "kind": "B",
+        "asset_key": "box_B",
+        "position": [
+          -11.85,
+          18.375,
+          0.0
+        ],
+        "yaw_rad": 0.0,
+        "segment": 2
+      },
+      {
+        "id": "blockage_0006",
+        "kind": "B",
+        "asset_key": "box_B",
+        "position": [
+          -11.35,
+          18.375,
+          0.0
+        ],
+        "yaw_rad": 0.0,
+        "segment": 2
+      },
+      {
+        "id": "pallet_0002",
+        "kind": "A",
+        "asset_key": "pallet_prop",
+        "position": [
+          -21.975,
+          12.625,
+          0.0
+        ],
+        "yaw_rad": 0.0,
+        "segment": 0
+      },
+      {
+        "id": "pallet_0003",
+        "kind": "A",
+        "asset_key": "pallet_prop",
+        "position": [
+          -17.375,
+          17.175,
+          0.0
+        ],
+        "yaw_rad": 0.0,
+        "segment": 1
+      },
+      {
+        "id": "box_0001",
+        "kind": "A",
+        "asset_key": "box_A",
+        "position": [
+          -8.725,
+          9.025,
+          0.0
+        ],
+        "yaw_rad": 0.0,
+        "segment": 3
+      },
+      {
+        "id": "box_0002",
+        "kind": "A",
+        "asset_key": "box_D",
+        "position": [
+          0.775,
+          8.925,
+          0.0
+        ],
+        "yaw_rad": 0.0,
+        "segment": 4
+      },
+      {
+        "id": "box_0003",
+        "kind": "A",
+        "asset_key": "box_C",
+        "position": [
+          -0.325,
+          7.725,
+          0.0
+        ],
+        "yaw_rad": 0.0,
+        "segment": 6
+      },
+      {
+        "id": "box_0004",
+        "kind": "A",
+        "asset_key": "box_A",
+        "position": [
+          0.175,
+          27.025,
+          0.0
+        ],
+        "yaw_rad": 0.0,
+        "segment": 7
+      },
+      {
+        "id": "barrier_0001",
+        "kind": "A",
+        "asset_key": "barrier_cone",
+        "position": [
+          -1.775,
+          17.925,
+          0.0
+        ],
+        "yaw_rad": 0.0,
+        "segment": 5
+      },
+      {
+        "id": "cart_0001",
+        "kind": "A",
+        "asset_key": "dolly",
+        "position": [
+          -21.875,
+          -16.725,
+          0.0
+        ],
+        "yaw_rad": 0.0,
+        "segment": 12
+      }
+    ]
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "semantic_native_frames_checked": 213,
+  "no_future_frames": true,
+  "no_future_estimated_pose": true,
+  "success_visible_only_after_event": true,
+  "negative_case_rejected": true,
+  "original_static_pair_matching_checks": 6
+}

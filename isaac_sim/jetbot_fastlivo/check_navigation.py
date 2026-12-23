@@ -88,6 +88,14 @@ try:
   if index==0:
    end=time.monotonic()+10
    while True:
+    if cfg.get('extensions',{}).get('control_source')=='ppo' and cfg.get('ppo_candidate'):
+     try:
+      status=json.loads((a.case/'PPO_NATIVE_CANDIDATE_STATUS.json').read_text())
+      ready=status.get('fault')is None and status.get('inferences',0)>=3 and time.monotonic()-status['wall']<.75
+     except (FileNotFoundError,KeyError,json.JSONDecodeError):ready=False
+     if not ready:
+      if time.monotonic()>end:raise RuntimeError('PPO not ready within enable budget')
+      rclpy.spin_once(node,timeout_sec=.05);continue
     request=SetBool.Request();request.data=True;reply=wait(arm.call_async(request),3)
     if reply.success:break
     if time.monotonic()>end:raise RuntimeError('Gate refused enable: '+reply.message)

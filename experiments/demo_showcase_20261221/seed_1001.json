@@ -1,0 +1,414 @@
+{
+  "schema_version": "1.6.0",
+  "seed": 1001,
+  "density": "easy",
+  "mode": "A_B_mixed",
+  "layout_version": "1.6.0",
+  "metadata": {
+    "mode": "A_B_mixed",
+    "aisle_pref": 1.4,
+    "num_blocked_aisles": 1,
+    "robot_radius_m": 0.42
+  },
+  "objects": [
+    {
+      "id": "blockage_0001",
+      "class": "blockage",
+      "kind": "B",
+      "asset_key": "box_A",
+      "region": "aisle",
+      "segment": 1,
+      "blockage_aisle": 1,
+      "blockage_station_y": 13.975,
+      "position": [
+        -19.475,
+        13.975,
+        0.0
+      ],
+      "yaw_rad": 0.0,
+      "size": [
+        0.7,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "blockage_0002",
+      "class": "blockage",
+      "kind": "B",
+      "asset_key": "box_A",
+      "region": "aisle",
+      "segment": 1,
+      "blockage_aisle": 1,
+      "blockage_station_y": 13.975,
+      "position": [
+        -18.775,
+        13.975,
+        0.0
+      ],
+      "yaw_rad": 0.0,
+      "size": [
+        0.7,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "blockage_0003",
+      "class": "blockage",
+      "kind": "B",
+      "asset_key": "box_A",
+      "region": "aisle",
+      "segment": 1,
+      "blockage_aisle": 1,
+      "blockage_station_y": 13.975,
+      "position": [
+        -18.075,
+        13.975,
+        0.0
+      ],
+      "yaw_rad": 0.0,
+      "size": [
+        0.7,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "blockage_0004",
+      "class": "blockage",
+      "kind": "B",
+      "asset_key": "box_A",
+      "region": "aisle",
+      "segment": 1,
+      "blockage_aisle": 1,
+      "blockage_station_y": 13.975,
+      "position": [
+        -17.375,
+        13.975,
+        0.0
+      ],
+      "yaw_rad": 0.0,
+      "size": [
+        0.7,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "blockage_0005",
+      "class": "blockage",
+      "kind": "B",
+      "asset_key": "box_B",
+      "region": "aisle",
+      "segment": 1,
+      "blockage_aisle": 1,
+      "blockage_station_y": 13.975,
+      "position": [
+        -16.775,
+        13.975,
+        0.0
+      ],
+      "yaw_rad": 0.0,
+      "size": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "blockage_0006",
+      "class": "blockage",
+      "kind": "B",
+      "asset_key": "box_B",
+      "region": "aisle",
+      "segment": 1,
+      "blockage_aisle": 1,
+      "blockage_station_y": 13.975,
+      "position": [
+        -16.275,
+        13.975,
+        0.0
+      ],
+      "yaw_rad": 0.0,
+      "size": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "pallet_0002",
+      "class": "pallet",
+      "asset_key": "pallet_main",
+      "region": "aisle",
+      "segment": 0,
+      "position": [
+        -23.075,
+        10.175,
+        0.0
+      ],
+      "yaw_rad": 0.0,
+      "size": [
+        1.213,
+        0.802,
+        0.143
+      ],
+      "kind": "A"
+    },
+    {
+      "id": "pallet_0004",
+      "class": "pallet",
+      "asset_key": "pallet_main",
+      "region": "aisle",
+      "segment": 2,
+      "position": [
+        -13.875,
+        21.325,
+        0.0
+      ],
+      "yaw_rad": 0.0,
+      "size": [
+        1.213,
+        0.802,
+        0.143
+      ],
+      "kind": "A"
+    },
+    {
+      "id": "box_0001",
+      "class": "box",
+      "asset_key": "box_D",
+      "region": "aisle",
+      "segment": 3,
+      "position": [
+        -7.425,
+        19.425,
+        0.0
+      ],
+      "yaw_rad": 0.0,
+      "size": [
+        0.38,
+        0.25,
+        0.149
+      ],
+      "kind": "A"
+    },
+    {
+      "id": "box_0002",
+      "class": "box",
+      "asset_key": "box_D",
+      "region": "aisle",
+      "segment": 4,
+      "position": [
+        2.125,
+        9.025,
+        0.0
+      ],
+      "yaw_rad": 0.0,
+      "size": [
+        0.38,
+        0.25,
+        0.149
+      ],
+      "kind": "A"
+    },
+    {
+      "id": "box_0003",
+      "class": "box",
+      "asset_key": "box_B",
+      "region": "shelf_edge",
+      "segment": 6,
+      "position": [
+        -19.225,
+        7.475,
+        0.0
+      ],
+      "yaw_rad": 0.0,
+      "size": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "kind": "A"
+    },
+    {
+      "id": "box_0004",
+      "class": "box",
+      "asset_key": "box_A",
+      "region": "shelf_edge",
+      "segment": 7,
+      "position": [
+        -7.325,
+        25.925,
+        0.0
+      ],
+      "yaw_rad": 0.0,
+      "size": [
+        0.7,
+        0.5,
+        0.5
+      ],
+      "kind": "A"
+    },
+    {
+      "id": "barrier_0001",
+      "class": "barrier",
+      "asset_key": "barrier_cone",
+      "region": "aisle",
+      "segment": 5,
+      "position": [
+        -2.825,
+        24.725,
+        0.0
+      ],
+      "yaw_rad": 0.0,
+      "size": [
+        0.336,
+        0.334,
+        0.463
+      ],
+      "kind": "A"
+    },
+    {
+      "id": "cart_0001",
+      "class": "cart",
+      "asset_key": "dolly",
+      "region": "open",
+      "segment": 12,
+      "position": [
+        -17.375,
+        -17.175,
+        0.0
+      ],
+      "yaw_rad": 0.0,
+      "size": [
+        0.865,
+        1.242,
+        0.495
+      ],
+      "kind": "A"
+    }
+  ],
+  "blockages": [
+    {
+      "ok": true,
+      "aisle": 1,
+      "station_y": 13.975,
+      "span_m": 3.85,
+      "covered_m": 3.8,
+      "left_gap_m": 0.0,
+      "right_gap_m": 0.05,
+      "pieces": 6,
+      "asset": "box_A",
+      "assets": [
+        "box_A",
+        "box_B"
+      ],
+      "piece_size": [
+        0.7,
+        0.5,
+        0.5
+      ],
+      "verify": {
+        "aisle": 1,
+        "before_passable": true,
+        "after_local_passable": false,
+        "global_alternative_exists": true,
+        "legal": true,
+        "problems": [],
+        "ok": true
+      }
+    }
+  ],
+  "blocked_aisles": [
+    1
+  ],
+  "B_requested": 1,
+  "a_stats": {
+    "requested": {
+      "box": 4,
+      "pallet": 2,
+      "barrier": 1,
+      "cart": 1
+    },
+    "placed": {
+      "pallet": 2,
+      "box": 4,
+      "barrier": 1,
+      "cart": 1
+    },
+    "by_region": {
+      "aisle": 5,
+      "shelf_edge": 2,
+      "open": 1
+    },
+    "connectivity_removed": [],
+    "target_total": 8
+  },
+  "aisle_state": {
+    "0": {
+      "passable": true,
+      "was_passable": true,
+      "blocked_by_design": false
+    },
+    "1": {
+      "passable": false,
+      "was_passable": true,
+      "blocked_by_design": true
+    },
+    "2": {
+      "passable": true,
+      "was_passable": true,
+      "blocked_by_design": false
+    },
+    "3": {
+      "passable": true,
+      "was_passable": true,
+      "blocked_by_design": false
+    },
+    "4": {
+      "passable": true,
+      "was_passable": true,
+      "blocked_by_design": false
+    },
+    "5": {
+      "passable": false,
+      "was_passable": false,
+      "blocked_by_design": false
+    }
+  },
+  "global_alternative_after_all": {
+    "1": true
+  },
+  "validation": {
+    "valid": true,
+    "A": {
+      "valid": true,
+      "checks": {
+        "in_bounds": 0,
+        "on_structure": 0,
+        "outside_placeable": 0,
+        "outside_interior": 0,
+        "in_keep_clear": 0,
+        "in_protected": 0,
+        "too_close": 0
+      },
+      "reasons": []
+    },
+    "B_legal": true,
+    "B_sealed_with_alternative": true,
+    "A_B_no_overlap": true,
+    "B_global_after_A": true
+  },
+  "object_count": 14,
+  "counts_by_class": {
+    "box": 4,
+    "pallet": 2,
+    "barrier": 1,
+    "cart": 1,
+    "blockage": 6
+  },
+  "scene_type": "A_B_mixed",
+  "layout_hash": "7594defff90702247d681a5b855e1965dd2dd0ca5531b702f84591d959147f8e"
+}

@@ -1,0 +1,782 @@
+{
+  "version": 1,
+  "task_id": "region_execute01",
+  "state": "SUCCEEDED",
+  "wall": 3010.695949959,
+  "stamp": 28.509999363000002,
+  "mode": "vision",
+  "robot_truth_input": false,
+  "velocity_publisher": false,
+  "result": {
+    "request": {
+      "version": 1,
+      "task_id": "region_execute01",
+      "text": "到最近的箱子",
+      "dry_run": false,
+      "preview_task_id": "region_preview01"
+    },
+    "parsed": {
+      "intent": "neural_object_grounding",
+      "selection": "unique"
+    },
+    "passed": true,
+    "mode": "vision",
+    "speed_policy": {
+      "topic": "/speed_limit",
+      "near_speed_m_s": 0.4,
+      "near_distance_m": 2.0,
+      "release_distance_m": 2.5
+    },
+    "preview_trial_scope": {
+      "preview_task_id": "region_preview01",
+      "expected_object_id": "vision-map:region:surface-map:0001",
+      "one_shot": true
+    },
+    "grounding": {
+      "backend": "pretrained_language_planar_selection",
+      "confidence": 0.9917441010475159,
+      "margin": 0.9834882616996765,
+      "slots": {
+        "object_class": "box",
+        "reference_row": 0,
+        "selection": "nearest_euclidean"
+      },
+      "object_id": "vision-map:region:surface-map:0001",
+      "metric": "Euclidean distance to measured visible surface point; not object centre",
+      "state": "SELECTED"
+    },
+    "relation_audit": {
+      "reference_objects": [],
+      "backend": "pretrained_language_planar_selection"
+    },
+    "objects": [
+      {
+        "object_id": "vision-map:region:surface-map:0001",
+        "class_name": "box",
+        "source": "vision",
+        "geometry": "measured_point",
+        "position_reference": "visible_surface",
+        "identity_scope": "semantic_region",
+        "position_xy": [
+          3.8608235290704336,
+          9.611120705410436
+        ],
+        "observed_from_xy": [
+          0.1384527934056324,
+          5.997348715818633
+        ],
+        "confidence": 0.7675,
+        "position_uncertainty_m": 0.25,
+        "last_seen": 12.889999712,
+        "observation_count": 77
+      }
+    ],
+    "obstacle_objects": [
+      {
+        "object_id": "vision-map:region:surface-map:0001",
+        "class_name": "box",
+        "source": "vision",
+        "geometry": "measured_point",
+        "position_reference": "visible_surface",
+        "identity_scope": "semantic_region",
+        "position_xy": [
+          3.8608235290704336,
+          9.611120705410436
+        ],
+        "observed_from_xy": [
+          0.1384527934056324,
+          5.997348715818633
+        ],
+        "confidence": 0.7675,
+        "position_uncertainty_m": 0.25,
+        "last_seen": 12.889999712,
+        "observation_count": 77
+      },
+      {
+        "object_id": "vision-map:region:surface-map:0002",
+        "class_name": "box",
+        "source": "vision",
+        "geometry": "measured_point",
+        "position_reference": "visible_surface",
+        "identity_scope": "semantic_region",
+        "position_xy": [
+          3.9235837347173717,
+          9.827803791894425
+        ],
+        "observed_from_xy": [
+          0.1384527934056324,
+          5.997348715818633
+        ],
+        "confidence": 0.7584,
+        "position_uncertainty_m": 0.25,
+        "last_seen": 12.889999712,
+        "observation_count": 77
+      }
+    ],
+    "approach_audit": [
+      {
+        "object_id": "vision-map:region:surface-map:0001",
+        "goal": [
+          2.798929969313461,
+          8.580207485131123,
+          0.7705959957536775
+        ],
+        "goal_cost": 34,
+        "required_object_clearance_m": 1.209,
+        "object_clearances": [
+          {
+            "object_id": "vision-map:region:surface-map:0001",
+            "distance_m": 1.2299999999999995
+          },
+          {
+            "object_id": "vision-map:region:surface-map:0002",
+            "distance_m": 1.429685279058737
+          }
+        ],
+        "blocking_object_ids": [],
+        "rejected": "unsafe_goal"
+      },
+      {
+        "object_id": "vision-map:region:surface-map:0001",
+        "goal": [
+          2.5768896561424355,
+          8.87497275156684,
+          0.5205959957536775
+        ],
+        "goal_cost": 154,
+        "required_object_clearance_m": 1.209,
+        "object_clearances": [
+          {
+            "object_id": "vision-map:region:surface-map:0001",
+            "distance_m": 1.2300000000000002
+          },
+          {
+            "object_id": "vision-map:region:surface-map:0002",
+            "distance_m": 1.399688435032671
+          }
+        ],
+        "blocking_object_ids": [],
+        "rejected": "unsafe_goal"
+      },
+      {
+        "object_id": "vision-map:region:surface-map:0001",
+        "goal": [
+          3.0869936808323004,
+          8.349539409585333,
+          1.0205959957536777
+        ],
+        "goal_cost": 26,
+        "required_object_clearance_m": 1.209,
+        "object_clearances": [
+          {
+            "object_id": "vision-map:region:surface-map:0001",
+            "distance_m": 1.229999999999999
+          },
+          {
+            "object_id": "vision-map:region:surface-map:0002",
+            "distance_m": 1.4485724895520675
+          }
+        ],
+        "blocking_object_ids": [],
+        "rejected": "unsafe_goal"
+      },
+      {
+        "object_id": "vision-map:region:surface-map:0001",
+        "goal": [
+          2.5119317099196845,
+          8.301582290461038,
+          0.7705959957536775
+        ],
+        "goal_cost": 0,
+        "required_object_clearance_m": 1.209,
+        "object_clearances": [
+          {
+            "object_id": "vision-map:region:surface-map:0001",
+            "distance_m": 1.6299999999999992
+          },
+          {
+            "object_id": "vision-map:region:surface-map:0002",
+            "distance_m": 1.8289693385312327
+          }
+        ],
+        "blocking_object_ids": [],
+        "path_length_m": 3.4095921742607116
+      },
+      {
+        "object_id": "vision-map:region:surface-map:0001",
+        "goal": [
+          2.224933450525908,
+          8.022957095790952,
+          0.7705959957536775
+        ],
+        "goal_cost": 0,
+        "required_object_clearance_m": 1.209,
+        "object_clearances": [
+          {
+            "object_id": "vision-map:region:surface-map:0001",
+            "distance_m": 2.0300000000000002
+          },
+          {
+            "object_id": "vision-map:region:surface-map:0002",
+            "distance_m": 2.228484291743517
+          }
+        ],
+        "blocking_object_ids": [],
+        "path_length_m": 3.0074147355080787
+      },
+      {
+        "object_id": "vision-map:region:surface-map:0001",
+        "goal": [
+          1.9379351911321319,
+          7.744331901120868,
+          0.7705959957536775
+        ],
+        "goal_cost": 0,
+        "required_object_clearance_m": 1.209,
+        "object_clearances": [
+          {
+            "object_id": "vision-map:region:surface-map:0001",
+            "distance_m": 2.4299999999999997
+          },
+          {
+            "object_id": "vision-map:region:surface-map:0002",
+            "distance_m": 2.6281339889389663
+          }
+        ],
+        "blocking_object_ids": [],
+        "path_length_m": 2.608067655026645
+      },
+      {
+        "object_id": "vision-map:region:surface-map:0001",
+        "goal": [
+          1.535862191606221,
+          8.278096032234197,
+          0.5205959957536775
+        ],
+        "goal_cost": 0,
+        "required_object_clearance_m": 1.209,
+        "object_clearances": [
+          {
+            "object_id": "vision-map:region:surface-map:0001",
+            "distance_m": 2.4299999999999997
+          },
+          {
+            "object_id": "vision-map:region:surface-map:0002",
+            "distance_m": 2.59654322078345
+          }
+        ],
+        "blocking_object_ids": [],
+        "path_length_m": 2.7606172473758734
+      },
+      {
+        "object_id": "vision-map:region:surface-map:0001",
+        "goal": [
+          2.4595640741527327,
+          7.326635656213627,
+          1.0205959957536777
+        ],
+        "goal_cost": 0,
+        "required_object_clearance_m": 1.209,
+        "object_clearances": [
+          {
+            "object_id": "vision-map:region:surface-map:0001",
+            "distance_m": 2.4299999999999993
+          },
+          {
+            "object_id": "vision-map:region:surface-map:0002",
+            "distance_m": 2.648136575364377
+          }
+        ],
+        "blocking_object_ids": [],
+        "path_length_m": 2.806921851759606
+      }
+    ],
+    "object_ranking": [
+      {
+        "object_id": "vision-map:region:surface-map:0001",
+        "shortest_approach_path_m": 2.608067655026645,
+        "goal": [
+          1.9379351911321319,
+          7.744331901120868,
+          0.7705959957536775
+        ]
+      }
+    ],
+    "selected_object": {
+      "object_id": "vision-map:region:surface-map:0001",
+      "class_name": "box",
+      "source": "vision",
+      "geometry": "measured_point",
+      "position_reference": "visible_surface",
+      "identity_scope": "semantic_region",
+      "position_xy": [
+        3.8608235290704336,
+        9.611120705410436
+      ],
+      "observed_from_xy": [
+        0.1384527934056324,
+        5.997348715818633
+      ],
+      "confidence": 0.7675,
+      "position_uncertainty_m": 0.25,
+      "last_seen": 12.889999712,
+      "observation_count": 77
+    },
+    "goal": [
+      1.9379351911321319,
+      7.744331901120868,
+      0.7705959957536775
+    ],
+    "path_length_m": 2.608067655026645,
+    "planned_path": [
+      [
+        4.2542815137380785e-07,
+        6.0000007137656155
+      ],
+      [
+        0.039398619374605204,
+        6.030332135116026
+      ],
+      [
+        0.058612486848414136,
+        6.046326398049672
+      ],
+      [
+        0.0768192742290914,
+        6.063458966664342
+      ],
+      [
+        0.0950718379776383,
+        6.080539655395427
+      ],
+      [
+        0.1138187864991771,
+        6.097083234743508
+      ],
+      [
+        0.13205914321629209,
+        6.114179182263882
+      ],
+      [
+        0.1507694706435352,
+        6.130759382706259
+      ],
+      [
+        0.16936688303003322,
+        6.147467756978671
+      ],
+      [
+        0.1876560678728758,
+        6.1645118246154595
+      ],
+      [
+        0.20626568729080574,
+        6.181204940098581
+      ],
+      [
+        0.22479290924657036,
+        6.197989608317442
+      ],
+      [
+        0.24311566342585067,
+        6.214997054859936
+      ],
+      [
+        0.26167035120233706,
+        6.231754257258075
+      ],
+      [
+        0.280157900305948,
+        6.2485816500869475
+      ],
+      [
+        0.2985081203059501,
+        6.265558579050861
+      ],
+      [
+        0.31702923874599875,
+        6.282352402543296
+      ],
+      [
+        0.33549847730246185,
+        6.2992011576771745
+      ],
+      [
+        0.3540592685946642,
+        6.31594920480174
+      ],
+      [
+        0.372565128245423,
+        6.332755235325607
+      ],
+      [
+        0.3910343668018861,
+        6.349607042217343
+      ],
+      [
+        0.40957989930479854,
+        6.366373399889056
+      ],
+      [
+        0.4280766036819834,
+        6.383188585686497
+      ],
+      [
+        0.4464756518077131,
+        6.400116686524683
+      ],
+      [
+        0.46500897727919366,
+        6.416895251227828
+      ],
+      [
+        0.48350262989852055,
+        6.433716540540985
+      ],
+      [
+        0.5020817317378707,
+        6.450446277118402
+      ],
+      [
+        0.5206120054514933,
+        6.467227893579405
+      ],
+      [
+        0.5391117615865362,
+        6.484043079376846
+      ],
+      [
+        0.5576817081523124,
+        6.50077891946998
+      ],
+      [
+        0.576211981865935,
+        6.517560535930983
+      ],
+      [
+        0.5947178415166938,
+        6.534369618212708
+      ],
+      [
+        0.6132877880824701,
+        6.551108510063699
+      ],
+      [
+        0.6318211135539507,
+        6.567887074766844
+      ],
+      [
+        0.6503880083618689,
+        6.5846259666178355
+      ],
+      [
+        0.6689579549276452,
+        6.601364858468827
+      ],
+      [
+        0.6874973839148417,
+        6.618137319656256
+      ],
+      [
+        0.70606427872276,
+        6.6348792632651055
+      ],
+      [
+        0.7246372770463942,
+        6.651615103358239
+      ],
+      [
+        0.7431828095493067,
+        6.668378409272094
+      ],
+      [
+        0.761749704357225,
+        6.6851203528809435
+      ],
+      [
+        0.7803257544387172,
+        6.701850089458361
+      ],
+      [
+        0.7988773904573456,
+        6.7186072918565
+      ],
+      [
+        0.8174473370231219,
+        6.735346183707492
+      ],
+      [
+        0.83602949062033,
+        6.752072868527051
+      ],
+      [
+        0.8546238512489701,
+        6.768781242799463
+      ],
+      [
+        0.8731999013304623,
+        6.785514031134738
+      ],
+      [
+        0.8917851066855285,
+        6.802231560680724
+      ],
+      [
+        0.9103855708298845,
+        6.818939934953136
+      ],
+      [
+        0.9289646726692347,
+        6.835663568014837
+      ],
+      [
+        0.9475590332978747,
+        6.852378045802965
+      ],
+      [
+        0.9661594974422307,
+        6.869080316559661
+      ],
+      [
+        0.9847477545551548,
+        6.885797846105646
+      ],
+      [
+        1.0033726327623746,
+        6.90247265104162
+      ],
+      [
+        1.0219822521803046,
+        6.9191688182826
+      ],
+      [
+        1.0405766128089446,
+        6.9358802443128695
+      ],
+      [
+        1.0592075945318804,
+        6.9525489457331275
+      ],
+      [
+        1.0778202657076683,
+        6.969239009458391
+      ],
+      [
+        1.0964207298520243,
+        6.985941280215087
+      ],
+      [
+        1.115057815090676,
+        7.002606929877487
+      ],
+      [
+        1.1336765897821799,
+        7.019290890087035
+      ],
+      [
+        1.1523106232629736,
+        7.035956539749435
+      ],
+      [
+        1.1709507602594833,
+        7.052613034138261
+      ],
+      [
+        1.189578690224561,
+        7.069287839074235
+      ],
+      [
+        1.2082188272210708,
+        7.085947385220919
+      ],
+      [
+        1.2268650677332964,
+        7.102600827851887
+      ],
+      [
+        1.245502152971948,
+        7.119266477514287
+      ],
+      [
+        1.2641453417263158,
+        7.1359199201452554
+      ],
+      [
+        1.2828007375121153,
+        7.15256420750265
+      ],
+      [
+        1.3014622368136308,
+        7.16919933958647
+      ],
+      [
+        1.3201145808415724,
+        7.185843626943864
+      ],
+      [
+        1.338776080143088,
+        7.202481810785542
+      ],
+      [
+        1.3574436829603194,
+        7.219110839353647
+      ],
+      [
+        1.376102130503977,
+        7.235749023195325
+      ],
+      [
+        1.3947727850790663,
+        7.252375000005571
+      ],
+      [
+        1.4134464914120137,
+        7.26899792505796
+      ],
+      [
+        1.4321110424713872,
+        7.285626953626064
+      ],
+      [
+        1.4508030593514825,
+        7.302228516373447
+      ],
+      [
+        1.4694859209580038,
+        7.318842286152261
+      ],
+      [
+        1.4881596272909512,
+        7.3354652112046494
+      ],
+      [
+        1.5068577476867624,
+        7.352060670436316
+      ],
+      [
+        1.5255436610511417,
+        7.368665284941557
+      ],
+      [
+        1.544226522657663,
+        7.385279054720371
+      ],
+      [
+        1.5629307465691902,
+        7.401865358678464
+      ],
+      [
+        1.5816258152071434,
+        7.418463869667988
+      ],
+      [
+        1.6003300391186706,
+        7.435050173626081
+      ],
+      [
+        1.6190434183037716,
+        7.451630374068458
+      ],
+      [
+        1.6377476422152988,
+        7.468219729784408
+      ],
+      [
+        1.6564579696425419,
+        7.484799930226785
+      ],
+      [
+        1.675177452343359,
+        7.501370975395588
+      ],
+      [
+        1.69389083152846,
+        7.517948124080107
+      ],
+      [
+        1.712607262471419,
+        7.5345222210067675
+      ],
+      [
+        1.731332848687952,
+        7.551084110901996
+      ],
+      [
+        1.750058434904485,
+        7.567646000797225
+      ],
+      [
+        1.768784021121018,
+        7.584210942450312
+      ],
+      [
+        1.7875218143689828,
+        7.600760625314109
+      ],
+      [
+        1.8062565558590897,
+        7.617316411693622
+      ],
+      [
+        1.8249912973491966,
+        7.633866094557419
+      ],
+      [
+        1.8437443493864514,
+        7.650400518631926
+      ],
+      [
+        1.8624943496658481,
+        7.666937994464291
+      ],
+      [
+        1.881244349945245,
+        7.683472418538798
+      ],
+      [
+        1.9000004537403576,
+        7.7000007390975895
+      ],
+      [
+        1.9379351911321319,
+        7.744331901120868
+      ]
+    ],
+    "native_status": 4,
+    "final_estimated_position": [
+      1.969504546770095,
+      7.749851614392581,
+      -0.0015367282648754768
+    ],
+    "gate_at_result": {
+      "wall": 3010.673747426,
+      "sim": 28.489999363,
+      "armed": false,
+      "reason": "DISARMED",
+      "fault": null,
+      "output": [
+        0.0,
+        0.0
+      ],
+      "predicted_clearance_m": null,
+      "scan_stamp": 28.389998167,
+      "stream_wall_ages": {
+        "odom": 0.13446537900017574,
+        "clock": 0.12090861300021061,
+        "scan": 0.09947306900039621,
+        "input": 0.12491938000039227
+      },
+      "raw_candidate": [
+        0.0,
+        0.0
+      ],
+      "clipped_candidate": null
+    },
+    "disarmed": true,
+    "final_estimated_yaw": 0.8201920077636506,
+    "final_estimated_goal_error_m": 0.0320482675038467,
+    "final_estimated_yaw_error_rad": 0.0495960120099731,
+    "state": "SUCCEEDED",
+    "finished_stamp": 28.509999363000002
+  }
+}

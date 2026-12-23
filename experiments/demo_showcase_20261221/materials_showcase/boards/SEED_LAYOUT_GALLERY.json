@@ -1,0 +1,43 @@
+{
+  "layouts": [
+    {
+      "seed": 1001,
+      "layout_hash": "7594defff90702247d681a5b855e1965dd2dd0ca5531b702f84591d959147f8e",
+      "objects": 14,
+      "counts": {
+        "B": 6,
+        "A": 8
+      },
+      "generator_validation_valid": true,
+      "navigation_scope": "Generator output; not a successful navigation claim",
+      "source_sha256": "235a296733e42110746b2f197d18b062f4dc609c756bc7bfea3af53e10730709"
+    },
+    {
+      "seed": 2001,
+      "layout_hash": "bde36bccd196b629f53aac304358ed41a1609ab68566b2b4ebf3db484a4d7d0e",
+      "objects": 16,
+      "counts": {
+        "B": 7,
+        "A": 9
+      },
+      "generator_validation_valid": true,
+      "navigation_scope": "Generator output; not a successful navigation claim",
+      "source_sha256": "fc253e5b9524a5a70359e23885d9b08ed74487a668e070c24bfe7ee49efe5f0b"
+    },
+    {
+      "seed": 3001,
+      "layout_hash": "d22ca642cdce08c59b44513a6aff956399709de50e23308c3eca3bf9c68ba16e",
+      "objects": 14,
+      "counts": {
+        "B": 6,
+        "A": 8
+      },
+      "generator_validation_valid": true,
+      "navigation_scope": "Seed3001 executed pair: DWB passed, raw PPO stopped before waypoint",
+      "source_sha256": "8d953e5f3deae7cc21b53f5d161fc2f6dc859234fbd20ea727560394f8af2ad0"
+    }
+  ],
+  "base_map_sha256": "d42be37e98acac1017e473188ad1f69bd8f202818d985ed9976450a9e8aed4d0",
+  "truth_trajectory_used": false,
+  "scope": "Generated-layout illustration with actual planning prior; actual 3001 layout checked against CASE; not all-seed execution validation."
+}

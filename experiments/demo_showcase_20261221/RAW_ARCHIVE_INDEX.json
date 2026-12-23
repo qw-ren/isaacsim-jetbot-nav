@@ -1,0 +1,69 @@
+{
+  "archives": [
+    {
+      "archive": "ARCHIVE_SEED.tgz",
+      "bytes": 47599047,
+      "sha256": "6187d2a8209cc51ff93bc34a26885cf7e3652378706211c5ab279fd2bf62afe8",
+      "files": 739,
+      "cases": [
+        "ppo_native_Seed1001Raw_20261222_01",
+        "ppo_native_Seed1001DWB_20261222_01",
+        "ppo_native_Seed3001Raw_20261222_01",
+        "ppo_native_Seed3001DWB_20261222_01"
+      ],
+      "local_archive": "/home/liswnux/isaac-go2-ros2/data/cloud_warehouse/demo_showcase_20261222/ARCHIVE_SEED.tgz"
+    },
+    {
+      "archive": "ARCHIVE_SEMANTIC.tgz",
+      "bytes": 33287826,
+      "sha256": "6416d8014407f7fbf631ad6c59c0c00f2d457386a89f7d0d1bdf165c8f70b725",
+      "files": 338,
+      "cases": [
+        "demo_semantic_phrases_20261222_01"
+      ],
+      "local_archive": "/home/liswnux/isaac-go2-ros2/data/cloud_warehouse/demo_showcase_20261222/ARCHIVE_SEMANTIC.tgz"
+    },
+    {
+      "archive": "ARCHIVE_SEMANTIC_RETRY.tgz",
+      "bytes": 37459426,
+      "sha256": "b9fc6e3aa26c515b5a6912666d1989973dc7bf78221c9685ff9cc76c4d574cdd",
+      "files": 423,
+      "cases": [
+        "demo_semantic_phrases_20261222_02"
+      ],
+      "local_archive": "/home/liswnux/isaac-go2-ros2/data/cloud_warehouse/demo_showcase_20261222/ARCHIVE_SEMANTIC_RETRY.tgz"
+    },
+    {
+      "archive": "ARCHIVE_VIDEO_TODAY.tgz",
+      "bytes": 32744478,
+      "sha256": "bcc2941a17b6a27a42c7be496c402b72a284b613a8cc8fbe6151a4d7d27082b6",
+      "files": 499,
+      "cases": [
+        "ppo_native_VideoRaw_20261223_01",
+        "ppo_native_VideoDWB_20261223_01"
+      ],
+      "local_archive": "/home/liswnux/isaac-go2-ros2/data/cloud_warehouse/demo_showcase_20261222/ARCHIVE_VIDEO_TODAY.tgz"
+    },
+    {
+      "archive": "ARCHIVE_DWB_GRID13.tgz",
+      "bytes": 20256387,
+      "sha256": "2e94cd9a3157e53f977b7316c68403a11ff1f0e6fd6f88797a0c79516b5ea9d4",
+      "files": 284,
+      "cases": [
+        "ppo_native_VideoDWBGrid13_20261223_01"
+      ],
+      "local_archive": "/home/liswnux/isaac-go2-ros2/data/cloud_warehouse/demo_showcase_20261222/ARCHIVE_DWB_GRID13.tgz"
+    },
+    {
+      "archive": "ARCHIVE_NATIVE_B.tgz",
+      "bytes": 67539085,
+      "sha256": "8aa800751260a535a23d11c8e8190dd98956ef4e275b63948eabc256ac80a194",
+      "files": 470,
+      "cases": [
+        "ppo_native_VideoBDWB_20261223_01"
+      ],
+      "local_archive": "/home/liswnux/isaac-go2-ros2/data/cloud_warehouse/demo_showcase_20261222/ARCHIVE_NATIVE_B.tgz"
+    }
+  ],
+  "scope": "Verified complete raw CASE archives retained separately from the small presentation package; includes failed/incomplete navigation results. See PROJECT_STATUS for per-file verification."
+}

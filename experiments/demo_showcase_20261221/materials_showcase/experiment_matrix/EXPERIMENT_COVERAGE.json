@@ -1,0 +1,119 @@
+{
+  "rows": [
+    [
+      "12/21",
+      "静态A · 启动前纸箱",
+      "到达 4",
+      "到达 4",
+      "同条件原始策略配对；两者均通过"
+    ],
+    [
+      "12/23",
+      "静态A · 原生录像复验",
+      "到达 4",
+      "未到达 6",
+      "DWB末段收敛不足；未放宽阈值"
+    ],
+    [
+      "12/21",
+      "动态A · early配对",
+      "未到达 6",
+      "到达 4",
+      "不能将附加预检版PPO通过混称原始模型通过"
+    ],
+    [
+      "12/21",
+      "动态B · 通道封路",
+      "未完成至触发点",
+      "到达 4",
+      "PPO B无实际封路处理证明"
+    ],
+    [
+      "12/22",
+      "种子3001 · 同布局同路线",
+      "blind_hold止损",
+      "到达 4",
+      "种子1001无效终点排除，不参与排名"
+    ],
+    [
+      "12/23",
+      "动态B · 新原生录像",
+      "本轮未配对",
+      "到达 4",
+      "同CASE原生路径＋观察者录像"
+    ],
+    [
+      "—",
+      "C · 无路停车/恢复",
+      "无本版通过证明",
+      "无本轮通过证明",
+      "不列为已经完成的展示能力"
+    ]
+  ],
+  "sources": {
+    "static21_raw": {
+      "path": "/home/liswnux/isaac-go2-ros2/data/cloud_warehouse/ppo_review_20261221/static_pair_01/artifacts/ppo_native_StaticRaw_20261221_01/NAVIGATION_RESULT.json",
+      "sha256": "e38fd4c815189ceaaeb8e2d4d3e194d77770696a51b985f50c4a00fbe6ba64c8",
+      "native_status": 4,
+      "passed": true,
+      "estimated_goal_error_m": 0.036779918155821406
+    },
+    "static21_dwb": {
+      "path": "/home/liswnux/isaac-go2-ros2/data/cloud_warehouse/ppo_review_20261221/static_pair_01/artifacts/ppo_native_StaticDWB_20261221_01/NAVIGATION_RESULT.json",
+      "sha256": "3a2e81b900cac2273433dec317ab2a5996d83b7d02c4e36b83d20b260910cd7d",
+      "native_status": 4,
+      "passed": true,
+      "estimated_goal_error_m": 0.04178508265979464
+    },
+    "static23_raw": {
+      "path": "/home/liswnux/isaac-go2-ros2/data/cloud_warehouse/demo_showcase_20261222/video_today/artifacts/ppo_native_VideoRaw_20261223_01/NAVIGATION_RESULT.json",
+      "sha256": "7a4f6d8c4e322913fc527ecffdb5bfb7972a2d91e4a33ff914072d51f17b63ab",
+      "native_status": 4,
+      "passed": true,
+      "estimated_goal_error_m": 0.041203844881368835
+    },
+    "static23_dwb": {
+      "path": "/home/liswnux/isaac-go2-ros2/data/cloud_warehouse/demo_showcase_20261222/video_today/artifacts/ppo_native_VideoDWB_20261223_01/NAVIGATION_RESULT.json",
+      "sha256": "fd6bb32b95cd53e71406a0fc40f3b808ba96453e437d3729dcab449c26629b32",
+      "native_status": 6,
+      "passed": false,
+      "estimated_goal_error_m": 0.15041696665963766
+    },
+    "dynamic_a_raw": {
+      "path": "/home/liswnux/isaac-go2-ros2/team_export/vision-map-20261216/experiments/ppo_native_20261221/results/ppo_native_Aearly_ppo_20261221_01/NAVIGATION_RESULT.json",
+      "sha256": "fc989406984aea15c2c3bd1b2380b3231a36feafba1c581fbbc477f9a0318aaa",
+      "native_status": 6,
+      "passed": false,
+      "estimated_goal_error_m": 3.6529423764099445
+    },
+    "dynamic_a_dwb": {
+      "path": "/home/liswnux/isaac-go2-ros2/team_export/vision-map-20261216/experiments/ppo_native_20261221/results/ppo_native_Aearly_dwb_20261221_01/NAVIGATION_RESULT.json",
+      "sha256": "8c1e72bf1d1f15491e61e8e192aa85182b3bffc48ca9f219834ee636b53c8ad0",
+      "native_status": 4,
+      "passed": true,
+      "estimated_goal_error_m": 0.042941823237799055
+    },
+    "dynamic_b_dwb": {
+      "path": "/home/liswnux/isaac-go2-ros2/team_export/vision-map-20261216/experiments/ppo_native_20261221/results/ppo_native_Bdwb_20261221_01/NAVIGATION_RESULT.json",
+      "sha256": "2566e6d492d799a749684f3e8026720a21cd1a8f6e06b13485641807f1e4859f",
+      "native_status": 4,
+      "passed": true,
+      "estimated_goal_error_m": 0.048584360253212076
+    },
+    "seed_dwb": {
+      "path": "/home/liswnux/isaac-go2-ros2/data/cloud_warehouse/demo_showcase_20261222/seed/artifacts/ppo_native_Seed3001DWB_20261222_01/NAVIGATION_RESULT.json",
+      "sha256": "c0dafcd7849a1f2b89c80ca083444eb7a9362703f470e81670d35c7c2a8b7fed",
+      "native_status": 4,
+      "passed": true,
+      "estimated_goal_error_m": 0.03774688883330092
+    },
+    "native_b_dwb": {
+      "path": "/home/liswnux/isaac-go2-ros2/data/cloud_warehouse/demo_showcase_20261222/native_b/artifacts/ppo_native_VideoBDWB_20261223_01/NAVIGATION_RESULT.json",
+      "sha256": "0737c1ce627199466f2a7dd6e25171ff668525e6aac42593984e58b893f7ee17",
+      "native_status": 4,
+      "passed": true,
+      "estimated_goal_error_m": 0.04009657876037336
+    }
+  },
+  "scope": "Dated selected test coverage. Non-identical scenario groups are not aggregated into a success rate. Raw policy and speed-preview variant remain distinct."
+}

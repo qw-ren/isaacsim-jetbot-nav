@@ -1,0 +1,44 @@
+{
+  "files": [
+    {
+      "path": "NAVIGATION_TIMELINE_AUDIT.jsonl",
+      "bytes": 111107,
+      "sha256": "608ce9831fd2daacb366fabe5c7a4e1d3b1b3dc4e234c49dbc27d4908101c928"
+    },
+    {
+      "path": "NAV_STAGE_01.png",
+      "bytes": 382534,
+      "sha256": "89e94cda32191fd1848a60b4a2e574cfe51f7ea07150eab5d3f134a074aa195b"
+    },
+    {
+      "path": "NAV_STAGE_02.png",
+      "bytes": 405608,
+      "sha256": "e887a2c79d710b962d22f3386e1d06317c2781bdaf46c9841a59a66ac748e05b"
+    },
+    {
+      "path": "NAV_STAGE_03.png",
+      "bytes": 450252,
+      "sha256": "b8410a6e9deaaafdb10a786b07549f0521f3d5a71a859040e28cc5f0263569a2"
+    },
+    {
+      "path": "NAV_STAGE_04.png",
+      "bytes": 426749,
+      "sha256": "294f5d6202a116db94118c8e7cf4ce24c560de7e4269ef2ac00c19595866cc85"
+    },
+    {
+      "path": "SEMANTIC_NAVIGATION_4X.mp4",
+      "bytes": 1916285,
+      "sha256": "50e04d7cd27fd0c154a98fd0d1da3beb85df691cbd6da997dc1dd12031e4dee8"
+    },
+    {
+      "path": "SOURCE_MANIFEST.json",
+      "bytes": 31437,
+      "sha256": "a42b41bc9d0cd44ee9e65f291101819600f37d6244f80401bf8ed8be21a98b8d"
+    },
+    {
+      "path": "VERIFICATION.json",
+      "bytes": 2293,
+      "sha256": "8c4a90be0fa3937976ea1ed37724d8eb732aeed6931dbc40cec537beee6c8d0a"
+    }
+  ]
+}

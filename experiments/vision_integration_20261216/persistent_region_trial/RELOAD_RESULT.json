@@ -1,0 +1,1869 @@
+{
+  "far_preview": 0,
+  "near_preview": 1,
+  "SEMANTIC_STATUS.json": {
+    "version": 1,
+    "task_id": "reload_near_preview01",
+    "state": "UNREACHABLE",
+    "wall": 5346.267243633,
+    "stamp": 11.569999741,
+    "mode": "vision",
+    "robot_truth_input": false,
+    "velocity_publisher": false,
+    "result": {
+      "request": {
+        "version": 1,
+        "task_id": "reload_near_preview01",
+        "text": "\u5230\u6700\u8fd1\u7684\u7bb1\u5b50",
+        "dry_run": true
+      },
+      "parsed": {
+        "intent": "neural_object_grounding",
+        "selection": "unique"
+      },
+      "passed": false,
+      "mode": "vision",
+      "speed_policy": {
+        "topic": "/speed_limit",
+        "near_speed_m_s": 0.4,
+        "near_distance_m": 2.0,
+        "release_distance_m": 2.5
+      },
+      "grounding": {
+        "backend": "pretrained_language_planar_selection",
+        "confidence": 0.9917441010475159,
+        "margin": 0.9834882616996765,
+        "slots": {
+          "object_class": "box",
+          "reference_row": 0,
+          "selection": "nearest_euclidean"
+        },
+        "object_id": "vision-map:region:surface-map:0083",
+        "metric": "Euclidean distance to measured visible surface point; not object centre",
+        "state": "SELECTED"
+      },
+      "relation_audit": {
+        "reference_objects": [],
+        "backend": "pretrained_language_planar_selection"
+      },
+      "objects": [
+        {
+          "object_id": "vision-map:region:surface-map:0083",
+          "class_name": "box",
+          "source": "vision",
+          "geometry": "measured_point",
+          "position_reference": "visible_surface",
+          "identity_scope": "semantic_region",
+          "position_xy": [
+            -1.1029002852643215,
+            10.209480086792306
+          ],
+          "observed_from_xy": [
+            -6.890290485164554,
+            6.008675154147226
+          ],
+          "confidence": 0.6558,
+          "position_uncertainty_m": 0.25,
+          "last_seen": 147.249996709,
+          "observation_count": 14,
+          "map_state": "confirmed",
+          "persistence": "stored_region",
+          "observation_session": "region_survey_20261216_02"
+        }
+      ],
+      "obstacle_objects": [
+        {
+          "object_id": "vision-map:region:surface-map:0001",
+          "class_name": "box",
+          "source": "vision",
+          "geometry": "measured_point",
+          "position_reference": "visible_surface",
+          "identity_scope": "semantic_region",
+          "position_xy": [
+            3.8528547474725463,
+            9.621623934566504
+          ],
+          "observed_from_xy": [
+            0.1286896519899289,
+            6.016414063803471
+          ],
+          "confidence": 0.7501,
+          "position_uncertainty_m": 0.25,
+          "last_seen": 160.029996423,
+          "observation_count": 21,
+          "map_state": "confirmed",
+          "persistence": "stored_region",
+          "observation_session": "region_survey_20261216_02"
+        },
+        {
+          "object_id": "vision-map:region:surface-map:0002",
+          "class_name": "box",
+          "source": "vision",
+          "geometry": "measured_point",
+          "position_reference": "visible_surface",
+          "identity_scope": "semantic_region",
+          "position_xy": [
+            3.9305941634296095,
+            9.81214010220999
+          ],
+          "observed_from_xy": [
+            0.1286896519899289,
+            6.016414063803471
+          ],
+          "confidence": 0.6709,
+          "position_uncertainty_m": 0.25,
+          "last_seen": 160.029996423,
+          "observation_count": 14,
+          "map_state": "confirmed",
+          "persistence": "stored_region",
+          "observation_session": "region_survey_20261216_02"
+        },
+        {
+          "object_id": "vision-map:region:surface-map:0007",
+          "class_name": "box",
+          "source": "vision",
+          "geometry": "measured_point",
+          "position_reference": "visible_surface",
+          "identity_scope": "semantic_region",
+          "position_xy": [
+            -10.008298561989813,
+            10.712447803931733
+          ],
+          "observed_from_xy": [
+            -4.778877106653109,
+            5.367007973079154
+          ],
+          "confidence": 0.7336,
+          "position_uncertainty_m": 0.25,
+          "last_seen": 17.309999613,
+          "observation_count": 4,
+          "map_state": "confirmed",
+          "persistence": "stored_region",
+          "observation_session": "region_survey_20261216_02"
+        },
+        {
+          "object_id": "vision-map:region:surface-map:0008",
+          "class_name": "box",
+          "source": "vision",
+          "geometry": "measured_point",
+          "position_reference": "visible_surface",
+          "identity_scope": "semantic_region",
+          "position_xy": [
+            -9.997373776704677,
+            10.895440809791769
+          ],
+          "observed_from_xy": [
+            -4.32732759452172,
+            5.341044896594952
+          ],
+          "confidence": 0.7101,
+          "position_uncertainty_m": 0.25,
+          "last_seen": 122.949997252,
+          "observation_count": 9,
+          "map_state": "confirmed",
+          "persistence": "stored_region",
+          "observation_session": "region_survey_20261216_02"
+        },
+        {
+          "object_id": "vision-map:region:surface-map:0009",
+          "class_name": "box",
+          "source": "vision",
+          "geometry": "measured_point",
+          "position_reference": "visible_surface",
+          "identity_scope": "semantic_region",
+          "position_xy": [
+            -10.204291158528797,
+            11.053759239634205
+          ],
+          "observed_from_xy": [
+            -5.646697994008112,
+            5.406159054090777
+          ],
+          "confidence": 0.7326,
+          "position_uncertainty_m": 0.25,
+          "last_seen": 121.269997289,
+          "observation_count": 9,
+          "map_state": "confirmed",
+          "persistence": "stored_region",
+          "observation_session": "region_survey_20261216_02"
+        },
+        {
+          "object_id": "vision-map:region:surface-map:0010",
+          "class_name": "box",
+          "source": "vision",
+          "geometry": "measured_point",
+          "position_reference": "visible_surface",
+          "identity_scope": "semantic_region",
+          "position_xy": [
+            -19.991547461607542,
+            9.26469155812098
+          ],
+          "observed_from_xy": [
+            -13.012108346878719,
+            6.107594113081618
+          ],
+          "confidence": 0.7025,
+          "position_uncertainty_m": 0.25,
+          "last_seen": 38.90999913,
+          "observation_count": 11,
+          "map_state": "confirmed",
+          "persistence": "stored_region",
+          "observation_session": "region_survey_20261216_02"
+        },
+        {
+          "object_id": "vision-map:region:surface-map:0011",
+          "class_name": "box",
+          "source": "vision",
+          "geometry": "measured_point",
+          "position_reference": "visible_surface",
+          "identity_scope": "semantic_region",
+          "position_xy": [
+            -10.9488629804173,
+            11.65392663627594
+          ],
+          "observed_from_xy": [
+            -13.02807435834413,
+            8.896145758794589
+          ],
+          "confidence": 0.6759,
+          "position_uncertainty_m": 0.25,
+          "last_seen": 45.029998994,
+          "observation_count": 4,
+          "map_state": "confirmed",
+          "persistence": "stored_region",
+          "observation_session": "region_survey_20261216_02"
+        },
+        {
+          "object_id": "vision-map:region:surface-map:0012",
+          "class_name": "box",
+          "source": "vision",
+          "geometry": "measured_point",
+          "position_reference": "visible_surface",
+          "identity_scope": "semantic_region",
+          "position_xy": [
+            -10.939955400978377,
+            10.39838888577713
+          ],
+          "observed_from_xy": [
+            -13.002788867514838,
+            6.120783008651029
+          ],
+          "confidence": 0.6769,
+          "position_uncertainty_m": 0.25,
+          "last_seen": 43.929999018,
+          "observation_count": 5,
+          "map_state": "confirmed",
+          "persistence": "stored_region",
+          "observation_session": "region_survey_20261216_02"
+        },
+        {
+          "object_id": "vision-map:region:surface-map:0014",
+          "class_name": "box",
+          "source": "vision",
+          "geometry": "measured_point",
+          "position_reference": "visible_surface",
+          "identity_scope": "semantic_region",
+          "position_xy": [
+            -10.90089679527899,
+            9.387034303540123
+          ],
+          "observed_from_xy": [
+            -13.002861582259765,
+            6.11173208547175
+          ],
+          "confidence": 0.7628,
+          "position_uncertainty_m": 0.25,
+          "last_seen": 41.729999067,
+          "observation_count": 9,
+          "map_state": "confirmed",
+          "persistence": "stored_region",
+          "observation_session": "region_survey_20261216_02"
+        },
+        {
+          "object_id": "vision-map:region:surface-map:0024",
+          "class_name": "box",
+          "source": "vision",
+          "geometry": "measured_point",
+          "position_reference": "visible_surface",
+          "identity_scope": "semantic_region",
+          "position_xy": [
+            -10.976299728828426,
+            21.118473048445075
+          ],
+          "observed_from_xy": [
+            -13.048456561295982,
+            18.5366954814423
+          ],
+          "confidence": 0.6828,
+          "position_uncertainty_m": 0.25,
+          "last_seen": 57.189998722,
+          "observation_count": 4,
+          "map_state": "confirmed",
+          "persistence": "stored_region",
+          "observation_session": "region_survey_20261216_02"
+        },
+        {
+          "object_id": "vision-map:region:surface-map:0027",
+          "class_name": "box",
+          "source": "vision",
+          "geometry": "measured_point",
+          "position_reference": "visible_surface",
+          "identity_scope": "semantic_region",
+          "position_xy": [
+            -10.798353199983257,
+            21.582661249621967
+          ],
+          "observed_from_xy": [
+            -13.047401024589176,
+            19.86151327157811
+          ],
+          "confidence": 0.6821,
+          "position_uncertainty_m": 0.25,
+          "last_seen": 58.829998685,
+          "observation_count": 4,
+          "map_state": "confirmed",
+          "persistence": "stored_region",
+          "observation_session": "region_survey_20261216_02"
+        },
+        {
+          "object_id": "vision-map:region:surface-map:0029",
+          "class_name": "box",
+          "source": "vision",
+          "geometry": "measured_point",
+          "position_reference": "visible_surface",
+          "identity_scope": "semantic_region",
+          "position_xy": [
+            -10.97612278660192,
+            23.15239254024631
+          ],
+          "observed_from_xy": [
+            -13.05381142871343,
+            21.587691779141434
+          ],
+          "confidence": 0.7193,
+          "position_uncertainty_m": 0.25,
+          "last_seen": 60.469998648,
+          "observation_count": 3,
+          "map_state": "confirmed",
+          "persistence": "stored_region",
+          "observation_session": "region_survey_20261216_02"
+        },
+        {
+          "object_id": "vision-map:region:surface-map:0038",
+          "class_name": "box",
+          "source": "vision",
+          "geometry": "measured_point",
+          "position_reference": "visible_surface",
+          "identity_scope": "semantic_region",
+          "position_xy": [
+            -6.008481637780836,
+            22.94281386565169
+          ],
+          "observed_from_xy": [
+            -11.512770147991098,
+            26.51780226946254
+          ],
+          "confidence": 0.7091,
+          "position_uncertainty_m": 0.25,
+          "last_seen": 84.12999812,
+          "observation_count": 10,
+          "map_state": "confirmed",
+          "persistence": "stored_region",
+          "observation_session": "region_survey_20261216_02"
+        },
+        {
+          "object_id": "vision-map:region:surface-map:0040",
+          "class_name": "box",
+          "source": "vision",
+          "geometry": "measured_point",
+          "position_reference": "visible_surface",
+          "identity_scope": "semantic_region",
+          "position_xy": [
+            -5.992757639912994,
+            22.751150367034935
+          ],
+          "observed_from_xy": [
+            -10.131307173830818,
+            26.52725382485699
+          ],
+          "confidence": 0.6648,
+          "position_uncertainty_m": 0.25,
+          "last_seen": 111.8699975,
+          "observation_count": 10,
+          "map_state": "confirmed",
+          "persistence": "stored_region",
+          "observation_session": "region_survey_20261216_02"
+        },
+        {
+          "object_id": "vision-map:region:surface-map:0041",
+          "class_name": "box",
+          "source": "vision",
+          "geometry": "measured_point",
+          "position_reference": "visible_surface",
+          "identity_scope": "semantic_region",
+          "position_xy": [
+            -5.97950993261492,
+            24.625209558830544
+          ],
+          "observed_from_xy": [
+            -7.039205281813739,
+            26.34776130842996
+          ],
+          "confidence": 0.6557,
+          "position_uncertainty_m": 0.25,
+          "last_seen": 105.269997647,
+          "observation_count": 5,
+          "map_state": "confirmed",
+          "persistence": "stored_region",
+          "observation_session": "region_survey_20261216_02"
+        },
+        {
+          "object_id": "vision-map:region:surface-map:0042",
+          "class_name": "box",
+          "source": "vision",
+          "geometry": "measured_point",
+          "position_reference": "visible_surface",
+          "identity_scope": "semantic_region",
+          "position_xy": [
+            -1.0590815306127466,
+            23.742876451527074
+          ],
+          "observed_from_xy": [
+            -7.039882298109555,
+            26.51919802620489
+          ],
+          "confidence": 0.7091,
+          "position_uncertainty_m": 0.25,
+          "last_seen": 95.249997871,
+          "observation_count": 15,
+          "map_state": "confirmed",
+          "persistence": "stored_region",
+          "observation_session": "region_survey_20261216_02"
+        },
+        {
+          "object_id": "vision-map:region:surface-map:0043",
+          "class_name": "box",
+          "source": "vision",
+          "geometry": "measured_point",
+          "position_reference": "visible_surface",
+          "identity_scope": "semantic_region",
+          "position_xy": [
+            -0.8822702842137469,
+            24.042606360583733
+          ],
+          "observed_from_xy": [
+            -7.015704884651463,
+            26.361848833776794
+          ],
+          "confidence": 0.6505,
+          "position_uncertainty_m": 0.25,
+          "last_seen": 95.789997859,
+          "observation_count": 5,
+          "map_state": "confirmed",
+          "persistence": "stored_region",
+          "observation_session": "region_survey_20261216_02"
+        },
+        {
+          "object_id": "vision-map:region:surface-map:0044",
+          "class_name": "box",
+          "source": "vision",
+          "geometry": "measured_point",
+          "position_reference": "visible_surface",
+          "identity_scope": "semantic_region",
+          "position_xy": [
+            -9.960497313167249,
+            21.71962604867452
+          ],
+          "observed_from_xy": [
+            -7.176525443131653,
+            23.81442191400028
+          ],
+          "confidence": 0.6732,
+          "position_uncertainty_m": 0.25,
+          "last_seen": 109.689997548,
+          "observation_count": 3,
+          "map_state": "confirmed",
+          "persistence": "stored_region",
+          "observation_session": "region_survey_20261216_02"
+        },
+        {
+          "object_id": "vision-map:region:surface-map:0045",
+          "class_name": "box",
+          "source": "vision",
+          "geometry": "measured_point",
+          "position_reference": "visible_surface",
+          "identity_scope": "semantic_region",
+          "position_xy": [
+            -9.956185777170303,
+            22.308664214960913
+          ],
+          "observed_from_xy": [
+            -7.009157171398525,
+            26.36160717982489
+          ],
+          "confidence": 0.717,
+          "position_uncertainty_m": 0.25,
+          "last_seen": 109.129997561,
+          "observation_count": 26,
+          "map_state": "confirmed",
+          "persistence": "stored_region",
+          "observation_session": "region_survey_20261216_02"
+        },
+        {
+          "object_id": "vision-map:region:surface-map:0046",
+          "class_name": "box",
+          "source": "vision",
+          "geometry": "measured_point",
+          "position_reference": "visible_surface",
+          "identity_scope": "semantic_region",
+          "position_xy": [
+            -5.048062081475089,
+            24.835301925786922
+          ],
+          "observed_from_xy": [
+            -7.009157171398525,
+            26.36160717982489
+          ],
+          "confidence": 0.6753,
+          "position_uncertainty_m": 0.25,
+          "last_seen": 103.629997684,
+          "observation_count": 8,
+          "map_state": "confirmed",
+          "persistence": "stored_region",
+          "observation_session": "region_survey_20261216_02"
+        },
+        {
+          "object_id": "vision-map:region:surface-map:0047",
+          "class_name": "box",
+          "source": "vision",
+          "geometry": "measured_point",
+          "position_reference": "visible_surface",
+          "identity_scope": "semantic_region",
+          "position_xy": [
+            -9.95044380882928,
+            22.37967113477501
+          ],
+          "observed_from_xy": [
+            -7.003126758667834,
+            26.36260620465832
+          ],
+          "confidence": 0.6868,
+          "position_uncertainty_m": 0.25,
+          "last_seen": 109.129997561,
+          "observation_count": 27,
+          "map_state": "confirmed",
+          "persistence": "stored_region",
+          "observation_session": "region_survey_20261216_02"
+        },
+        {
+          "object_id": "vision-map:region:surface-map:0050",
+          "class_name": "box",
+          "source": "vision",
+          "geometry": "measured_point",
+          "position_reference": "visible_surface",
+          "identity_scope": "semantic_region",
+          "position_xy": [
+            -9.962519312924917,
+            20.6212898837655
+          ],
+          "observed_from_xy": [
+            -7.196691656032358,
+            22.95567567999875
+          ],
+          "confidence": 0.688,
+          "position_uncertainty_m": 0.25,
+          "last_seen": 111.8699975,
+          "observation_count": 5,
+          "map_state": "confirmed",
+          "persistence": "stored_region",
+          "observation_session": "region_survey_20261216_02"
+        },
+        {
+          "object_id": "vision-map:region:surface-map:0053",
+          "class_name": "box",
+          "source": "vision",
+          "geometry": "measured_point",
+          "position_reference": "visible_surface",
+          "identity_scope": "semantic_region",
+          "position_xy": [
+            -9.96326723337771,
+            18.84950446691593
+          ],
+          "observed_from_xy": [
+            -7.224779292196042,
+            20.72481656608936
+          ],
+          "confidence": 0.7227,
+          "position_uncertainty_m": 0.25,
+          "last_seen": 114.08999745,
+          "observation_count": 4,
+          "map_state": "confirmed",
+          "persistence": "stored_region",
+          "observation_session": "region_survey_20261216_02"
+        },
+        {
+          "object_id": "vision-map:region:surface-map:0083",
+          "class_name": "box",
+          "source": "vision",
+          "geometry": "measured_point",
+          "position_reference": "visible_surface",
+          "identity_scope": "semantic_region",
+          "position_xy": [
+            -1.1029002852643215,
+            10.209480086792306
+          ],
+          "observed_from_xy": [
+            -6.890290485164554,
+            6.008675154147226
+          ],
+          "confidence": 0.6558,
+          "position_uncertainty_m": 0.25,
+          "last_seen": 147.249996709,
+          "observation_count": 14,
+          "map_state": "confirmed",
+          "persistence": "stored_region",
+          "observation_session": "region_survey_20261216_02"
+        },
+        {
+          "object_id": "vision-map:region:surface-map:0084",
+          "class_name": "box",
+          "source": "vision",
+          "geometry": "measured_point",
+          "position_reference": "visible_surface",
+          "identity_scope": "semantic_region",
+          "position_xy": [
+            -1.0458863526066304,
+            10.290299096010049
+          ],
+          "observed_from_xy": [
+            -4.805233907930045,
+            5.973522952721681
+          ],
+          "confidence": 0.6561,
+          "position_uncertainty_m": 0.25,
+          "last_seen": 146.049996736,
+          "observation_count": 3,
+          "map_state": "confirmed",
+          "persistence": "stored_region",
+          "observation_session": "region_survey_20261216_02"
+        },
+        {
+          "object_id": "vision-map:region:surface-map:0086",
+          "class_name": "box",
+          "source": "vision",
+          "geometry": "measured_point",
+          "position_reference": "visible_surface",
+          "identity_scope": "semantic_region",
+          "position_xy": [
+            -2.2431036091060985,
+            10.885539233673043
+          ],
+          "observed_from_xy": [
+            -6.877114586382433,
+            6.00359334357232
+          ],
+          "confidence": 0.6784,
+          "position_uncertainty_m": 0.25,
+          "last_seen": 141.80999683,
+          "observation_count": 3,
+          "map_state": "confirmed",
+          "persistence": "stored_region",
+          "observation_session": "region_survey_20261216_02"
+        },
+        {
+          "object_id": "vision-map:region:surface-map:0087",
+          "class_name": "box",
+          "source": "vision",
+          "geometry": "measured_point",
+          "position_reference": "visible_surface",
+          "identity_scope": "semantic_region",
+          "position_xy": [
+            -1.0436060760025763,
+            10.724676110054173
+          ],
+          "observed_from_xy": [
+            -6.88356023530979,
+            6.02851129509447
+          ],
+          "confidence": 0.6947,
+          "position_uncertainty_m": 0.25,
+          "last_seen": 144.229996776,
+          "observation_count": 6,
+          "map_state": "confirmed",
+          "persistence": "stored_region",
+          "observation_session": "region_survey_20261216_02"
+        },
+        {
+          "object_id": "vision-map:region:surface-map:0088",
+          "class_name": "box",
+          "source": "vision",
+          "geometry": "measured_point",
+          "position_reference": "visible_surface",
+          "identity_scope": "semantic_region",
+          "position_xy": [
+            -2.845673489982155,
+            10.555596858760083
+          ],
+          "observed_from_xy": [
+            -6.704450021360295,
+            6.023672361777774
+          ],
+          "confidence": 0.7203,
+          "position_uncertainty_m": 0.25,
+          "last_seen": 144.229996776,
+          "observation_count": 4,
+          "map_state": "confirmed",
+          "persistence": "stored_region",
+          "observation_session": "region_survey_20261216_02"
+        },
+        {
+          "object_id": "vision-map:region:surface-map:0091",
+          "class_name": "box",
+          "source": "vision",
+          "geometry": "measured_point",
+          "position_reference": "visible_surface",
+          "identity_scope": "semantic_region",
+          "position_xy": [
+            3.9602257050678547,
+            10.440772824662572
+          ],
+          "observed_from_xy": [
+            -1.0822508823469816,
+            5.915191726011052
+          ],
+          "confidence": 0.6616,
+          "position_uncertainty_m": 0.25,
+          "last_seen": 150.689996632,
+          "observation_count": 3,
+          "map_state": "confirmed",
+          "persistence": "stored_region",
+          "observation_session": "region_survey_20261216_02"
+        }
+      ],
+      "approach_audit": [
+        {
+          "object_id": "vision-map:region:surface-map:0083",
+          "goal": [
+            -2.300637018621109,
+            9.340097134597007,
+            0.6278682570201598
+          ],
+          "goal_cost": 253,
+          "required_object_clearance_m": 1.209,
+          "object_clearances": [
+            {
+              "object_id": "vision-map:region:surface-map:0001",
+              "distance_m": 5.909928429331259
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0002",
+              "distance_m": 5.9990852616550265
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0007",
+              "distance_m": 7.578881965309497
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0008",
+              "distance_m": 7.602314988027613
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0009",
+              "distance_m": 7.837297853641873
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0010",
+              "distance_m": 17.441071146279697
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0011",
+              "distance_m": 8.702408572508597
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0012",
+              "distance_m": 8.453895883014232
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0014",
+              "distance_m": 8.350387858918218
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0024",
+              "distance_m": 14.378645276620732
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0027",
+              "distance_m": 14.652736540967265
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0029",
+              "distance_m": 16.060841722098782
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0038",
+              "distance_m": 13.84900756029114
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0040",
+              "distance_m": 13.660000125285856
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0041",
+              "distance_m": 15.471601945691658
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0042",
+              "distance_m": 14.206192862645137
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0043",
+              "distance_m": 14.520766457211968
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0044",
+              "distance_m": 14.307685113590198
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0045",
+              "distance_m": 14.809586943619088
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0046",
+              "distance_m": 15.486890289917925
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0047",
+              "distance_m": 14.867871345980994
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0050",
+              "distance_m": 13.387072638057552
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0053",
+              "distance_m": 11.962482533050425
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0083",
+              "distance_m": 1.2300000000000004
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0084",
+              "distance_m": 1.323938690463186
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0086",
+              "distance_m": 1.2965126494170571
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0087",
+              "distance_m": 1.620076396829405
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0088",
+              "distance_m": 1.0821052265321283
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0091",
+              "distance_m": 6.1068773009693444
+            }
+          ],
+          "blocking_object_ids": [
+            "vision-map:region:surface-map:0088"
+          ],
+          "rejected": "unsafe_goal"
+        },
+        {
+          "object_id": "vision-map:region:surface-map:0083",
+          "goal": [
+            -2.4784910686343458,
+            9.663448955163858,
+            0.37786825702015986
+          ],
+          "goal_cost": 254,
+          "required_object_clearance_m": 1.209,
+          "object_clearances": [
+            {
+              "object_id": "vision-map:region:surface-map:0001",
+              "distance_m": 6.081483963138674
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0002",
+              "distance_m": 6.160809821627075
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0007",
+              "distance_m": 7.3525258612982345
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0008",
+              "distance_m": 7.3691470065610725
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0009",
+              "distance_m": 7.599901255182584
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0010",
+              "distance_m": 17.267595488112967
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0011",
+              "distance_m": 8.451103477314065
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0012",
+              "distance_m": 8.243321808876669
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0014",
+              "distance_m": 8.176940327535776
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0024",
+              "distance_m": 14.012900441457294
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0027",
+              "distance_m": 14.285739664874814
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0029",
+              "distance_m": 15.692438453879808
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0038",
+              "distance_m": 13.490537320067169
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0040",
+              "distance_m": 13.301309817884718
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0041",
+              "distance_m": 15.115917266710126
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0042",
+              "distance_m": 13.900795103525995
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0043",
+              "distance_m": 14.217483833841237
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0044",
+              "distance_m": 13.939144567355727
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0045",
+              "distance_m": 14.44072452674377
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0046",
+              "distance_m": 15.137911416181057
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0047",
+              "distance_m": 14.498979092565735
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0050",
+              "distance_m": 13.01970069661996
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0053",
+              "distance_m": 11.599282261019063
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0083",
+              "distance_m": 1.2300000000000002
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0084",
+              "distance_m": 1.3137446631287795
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0086",
+              "distance_m": 0.9945528935846077
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0087",
+              "distance_m": 1.5346842903876485
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0088",
+              "distance_m": 0.7147542756774801
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0091",
+              "distance_m": 6.235468841190013
+            }
+          ],
+          "blocking_object_ids": [
+            "vision-map:region:surface-map:0086",
+            "vision-map:region:surface-map:0088"
+          ],
+          "rejected": "unsafe_goal"
+        },
+        {
+          "object_id": "vision-map:region:surface-map:0083",
+          "goal": [
+            -2.048313499671341,
+            9.070799335209763,
+            0.8778682570201598
+          ],
+          "goal_cost": 253,
+          "required_object_clearance_m": 1.209,
+          "object_clearances": [
+            {
+              "object_id": "vision-map:region:surface-map:0001",
+              "distance_m": 5.676819924745122
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0002",
+              "distance_m": 5.774692770316488
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0007",
+              "distance_m": 7.877507113942773
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0008",
+              "distance_m": 7.905787871117916
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0009",
+              "distance_m": 8.14357501630485
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0010",
+              "distance_m": 17.69428151826888
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0011",
+              "distance_m": 9.017811376626122
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0012",
+              "distance_m": 8.740205209885627
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0014",
+              "distance_m": 8.608229820955566
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0024",
+              "distance_m": 14.745178558743463
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0027",
+              "distance_m": 15.017936446106699
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0029",
+              "distance_m": 16.423243411404254
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0038",
+              "distance_m": 14.176216372108438
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0040",
+              "distance_m": 13.987648820273899
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0041",
+              "distance_m": 15.793502821985822
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0042",
+              "distance_m": 14.455387679206884
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0043",
+              "distance_m": 14.767145613776009
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0044",
+              "distance_m": 14.669633706153991
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0045",
+              "distance_m": 15.169971158591236
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0046",
+              "distance_m": 15.797368428572565
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0047",
+              "distance_m": 15.228040315239381
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0050",
+              "distance_m": 13.75173152030891
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0053",
+              "distance_m": 12.33052330626866
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0083",
+              "distance_m": 1.229999999999999
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0084",
+              "distance_m": 1.3286196032497029
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0086",
+              "distance_m": 1.5751641257180464
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0087",
+              "distance_m": 1.6851344639442687
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0088",
+              "distance_m": 1.4353505985668453
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0091",
+              "distance_m": 5.9127405216098
+            }
+          ],
+          "blocking_object_ids": [],
+          "rejected": "unsafe_goal"
+        },
+        {
+          "object_id": "vision-map:region:surface-map:0083",
+          "goal": [
+            -2.624349649258079,
+            9.105128769138819,
+            0.6278682570201598
+          ],
+          "goal_cost": 253,
+          "required_object_clearance_m": 1.209,
+          "object_clearances": [
+            {
+              "object_id": "vision-map:region:surface-map:0001",
+              "distance_m": 6.24776454274366
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0002",
+              "distance_m": 6.342962415529432
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0007",
+              "distance_m": 7.30686284283629
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0008",
+              "distance_m": 7.3372723680395575
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0009",
+              "distance_m": 7.576408754627394
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0010",
+              "distance_m": 17.11793079606502
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0011",
+              "distance_m": 8.455968801240349
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0012",
+              "distance_m": 8.165570137984178
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0014",
+              "distance_m": 8.031346713586684
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0024",
+              "distance_m": 14.381319520288507
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0027",
+              "distance_m": 14.666539506493447
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0029",
+              "distance_m": 16.092513086815234
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0038",
+              "distance_m": 13.995486237612159
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0040",
+              "distance_m": 13.805606633715783
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0041",
+              "distance_m": 15.628602213216794
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0042",
+              "distance_m": 14.471199730202366
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0043",
+              "distance_m": 14.788719270903098
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0044",
+              "distance_m": 14.342621565780892
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0045",
+              "distance_m": 14.852621271674641
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0046",
+              "distance_m": 15.665801251970189
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0047",
+              "distance_m": 14.911963284877501
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0050",
+              "distance_m": 13.40542752281304
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0053",
+              "distance_m": 11.948875728768185
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0083",
+              "distance_m": 1.6300000000000006
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0084",
+              "distance_m": 1.7238731171409718
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0086",
+              "distance_m": 1.570771804854891
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0087",
+              "distance_m": 2.0131137474405847
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0088",
+              "distance_m": 1.217256597014447
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0091",
+              "distance_m": 6.468673800673197
+            }
+          ],
+          "blocking_object_ids": [],
+          "rejected": "unsafe_goal"
+        },
+        {
+          "object_id": "vision-map:region:surface-map:0083",
+          "goal": [
+            -2.9480622798950487,
+            8.87016040368063,
+            0.6278682570201598
+          ],
+          "goal_cost": 254,
+          "required_object_clearance_m": 1.209,
+          "object_clearances": [
+            {
+              "object_id": "vision-map:region:surface-map:0001",
+              "distance_m": 6.592307348503861
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0002",
+              "distance_m": 6.692855336079911
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0007",
+              "distance_m": 7.046640269612533
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0008",
+              "distance_m": 7.084477029920409
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0009",
+              "distance_m": 7.327662001930159
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0010",
+              "distance_m": 16.798050972796783
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0011",
+              "distance_m": 8.22125529583516
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0012",
+              "distance_m": 7.886696992779687
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0014",
+              "distance_m": 7.719613256453421
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0024",
+              "distance_m": 14.394922641665026
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0027",
+              "distance_m": 14.691042309292834
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0029",
+              "distance_m": 16.13389179352989
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0038",
+              "distance_m": 14.151588180018484
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0040",
+              "distance_m": 13.960983505657085
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0041",
+              "distance_m": 15.794040910954163
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0042",
+              "distance_m": 14.742195666780376
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0043",
+              "distance_m": 15.06243327771802
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0044",
+              "distance_m": 14.388408808943051
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0045",
+              "distance_m": 14.906093812023473
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0046",
+              "distance_m": 15.852662605529517
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0047",
+              "distance_m": 14.966445947405507
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0050",
+              "distance_m": 13.435454012415585
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0053",
+              "distance_m": 11.948377288467402
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0083",
+              "distance_m": 2.0300000000000007
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0084",
+              "distance_m": 2.1238296408560293
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0086",
+              "distance_m": 1.8851155837336089
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0087",
+              "distance_m": 2.408229098052063
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0088",
+              "distance_m": 1.438543605717844
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0091",
+              "distance_m": 6.834579469532795
+            }
+          ],
+          "blocking_object_ids": [],
+          "rejected": "unsafe_goal"
+        },
+        {
+          "object_id": "vision-map:region:surface-map:0083",
+          "goal": [
+            -3.271774910532018,
+            8.635192038222442,
+            0.6278682570201598
+          ],
+          "goal_cost": 253,
+          "required_object_clearance_m": 1.209,
+          "object_clearances": [
+            {
+              "object_id": "vision-map:region:surface-map:0001",
+              "distance_m": 6.9425931102658085
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0002",
+              "distance_m": 7.047898808758785
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0007",
+              "distance_m": 6.799520722916045
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0008",
+              "distance_m": 6.845238164997959
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0009",
+              "distance_m": 7.092291797285372
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0010",
+              "distance_m": 16.481618684552043
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0011",
+              "distance_m": 7.99926904678591
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0012",
+              "distance_m": 7.618281588586478
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0014",
+              "distance_m": 7.416079018914638
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0024",
+              "distance_m": 14.419424237369723
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0027",
+              "distance_m": 14.726192430901033
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0029",
+              "distance_m": 16.18490452091112
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0038",
+              "distance_m": 14.317004018249559
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0040",
+              "distance_m": 14.125813944064536
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0041",
+              "distance_m": 15.967659796011517
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0042",
+              "distance_m": 15.018861788802278
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0043",
+              "distance_m": 15.341605063626396
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0044",
+              "distance_m": 14.444945415121127
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0045",
+              "distance_m": 14.969894546351926
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0046",
+              "distance_m": 16.047200878765082
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0047",
+              "distance_m": 15.03120819466359
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0050",
+              "distance_m": 13.477075515967842
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0053",
+              "distance_m": 11.960988817358942
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0083",
+              "distance_m": 2.43
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0084",
+              "distance_m": 2.5237987030499367
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0086",
+              "distance_m": 2.2243134697223956
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0087",
+              "distance_m": 2.8046161856453913
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0088",
+              "distance_m": 1.7171088163441341
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0091",
+              "distance_m": 7.203989192398839
+            }
+          ],
+          "blocking_object_ids": [],
+          "rejected": "unsafe_goal"
+        },
+        {
+          "object_id": "vision-map:region:surface-map:0083",
+          "goal": [
+            -3.593834947042473,
+            9.220721010600252,
+            0.37786825702015986
+          ],
+          "goal_cost": 253,
+          "required_object_clearance_m": 1.209,
+          "object_clearances": [
+            {
+              "object_id": "vision-map:region:surface-map:0001",
+              "distance_m": 7.207473470341069
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0002",
+              "distance_m": 7.297636052463061
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0007",
+              "distance_m": 6.3356352991512
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0008",
+              "distance_m": 6.368911991316674
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0009",
+              "distance_m": 6.6098950774102985
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0010",
+              "distance_m": 16.147771468079835
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0011",
+              "distance_m": 7.497059247775854
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0012",
+              "distance_m": 7.1899185041208
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0014",
+              "distance_m": 7.0589543004018145
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0024",
+              "distance_m": 13.752045915092214
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0027",
+              "distance_m": 14.058132293563027
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0029",
+              "distance_m": 15.516725892082281
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0038",
+              "distance_m": 13.682923274164235
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0040",
+              "distance_m": 13.491446381507247
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0041",
+              "distance_m": 15.338127295135369
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0042",
+              "distance_m": 14.491708636808104
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0043",
+              "distance_m": 14.81787537275101
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0044",
+              "distance_m": 13.77701026003146
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0045",
+              "distance_m": 14.302448776965294
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0046",
+              "distance_m": 15.432152713050332
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0047",
+              "distance_m": 14.363844278363768
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0050",
+              "distance_m": 12.808832688415139
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0053",
+              "distance_m": 11.294831679103348
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0083",
+              "distance_m": 2.4299999999999997
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0084",
+              "distance_m": 2.5133384375925565
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0086",
+              "distance_m": 1.8938504759331125
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0087",
+              "distance_m": 2.710666856615056
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0088",
+              "distance_m": 1.2802415155232998
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0091",
+              "distance_m": 7.401951304390161
+            }
+          ],
+          "blocking_object_ids": [],
+          "rejected": "unsafe_goal"
+        },
+        {
+          "object_id": "vision-map:region:surface-map:0083",
+          "goal": [
+            -2.814864754595952,
+            8.147544671764457,
+            0.8778682570201598
+          ],
+          "goal_cost": 56,
+          "required_object_clearance_m": 1.209,
+          "object_clearances": [
+            {
+              "object_id": "vision-map:region:surface-map:0001",
+              "distance_m": 6.578718256839099
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0002",
+              "distance_m": 6.697812170880177
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0007",
+              "distance_m": 7.387029397531375
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0008",
+              "distance_m": 7.440212548301812
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0009",
+              "distance_m": 7.690384480214937
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0010",
+              "distance_m": 16.96297318835555
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0011",
+              "distance_m": 8.607575380357552
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0012",
+              "distance_m": 8.181097063116134
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0014",
+              "distance_m": 7.930479735946546
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0024",
+              "distance_m": 15.07494710567066
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0027",
+              "distance_m": 15.378129933496659
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0029",
+              "distance_m": 16.830737461282705
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0038",
+              "distance_m": 14.886022572530477
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0040",
+              "distance_m": 14.695377295119886
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0041",
+              "distance_m": 16.5288086356931
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0042",
+              "distance_m": 15.44385701637729
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0043",
+              "distance_m": 15.76211752012588
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0044",
+              "distance_m": 15.088235151528455
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0045",
+              "distance_m": 15.609879339520933
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0046",
+              "distance_m": 16.586520200740992
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0047",
+              "distance_m": 15.670738428174072
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0050",
+              "distance_m": 14.126483759915695
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0053",
+              "distance_m": 12.619794149701532
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0083",
+              "distance_m": 2.4299999999999997
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0084",
+              "distance_m": 2.528611363492338
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0086",
+              "distance_m": 2.54705649362555
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0087",
+              "distance_m": 2.8771334728011797
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0088",
+              "distance_m": 2.15824926315166
+            },
+            {
+              "object_id": "vision-map:region:surface-map:0091",
+              "distance_m": 6.902674052259898
+            }
+          ],
+          "blocking_object_ids": [],
+          "rejected": "unsafe_goal"
+        }
+      ],
+      "disarmed": true,
+      "final_estimated_position": [
+        -0.012689332902817272,
+        6.003697400130387,
+        -0.004430359543425209
+      ],
+      "final_estimated_yaw": 0.004683970165350596,
+      "state": "UNREACHABLE",
+      "finished_stamp": 11.569999741
+    }
+  },
+  "RUNNER_RESULT.json": {
+    "exit_code": 130,
+    "error": null,
+    "elapsed_wall_s": 117.99127519300055,
+    "children": [
+      {
+        "pid": 17135,
+        "exit_code": 0
+      },
+      {
+        "pid": 17606,
+        "exit_code": 0
+      },
+      {
+        "pid": 17607,
+        "exit_code": 0
+      },
+      {
+        "pid": 17608,
+        "exit_code": 0
+      },
+      {
+        "pid": 17702,
+        "exit_code": 0
+      },
+      {
+        "pid": 17703,
+        "exit_code": 0
+      },
+      {
+        "pid": 17704,
+        "exit_code": 0
+      },
+      {
+        "pid": 17709,
+        "exit_code": 0
+      },
+      {
+        "pid": 17715,
+        "exit_code": 0
+      },
+      {
+        "pid": 17716,
+        "exit_code": 0
+      },
+      {
+        "pid": 17717,
+        "exit_code": 0
+      },
+      {
+        "pid": 17718,
+        "exit_code": 0
+      },
+      {
+        "pid": 17720,
+        "exit_code": 0
+      },
+      {
+        "pid": 17721,
+        "exit_code": 0
+      },
+      {
+        "pid": 17722,
+        "exit_code": 0
+      }
+    ],
+    "power_operation": false
+  }
+}

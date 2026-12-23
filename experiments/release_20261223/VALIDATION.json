@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-23",
+  "offline_component_checks_reported": 236,
+  "asset_checks_skipped": 3,
+  "tools_tests_passed": 28,
+  "legacy_policy_transport_tests_passed": 7,
+  "syntax_new_changed_python_files": 94,
+  "received_v67_manifest_files_verified": 20,
+  "candidate_cloud_validation": {
+    "passed": true,
+    "steps": 20000,
+    "contract": "jetbot.ppo.local_v65.314",
+    "sha256": "45632f018e58d9872ef5128d7c20c3109397d39f4622b7042b2f924734f75b1d"
+  },
+  "release_restore_checks": [
+    "exact archive to fresh tmp directory",
+    "idempotent existing identical media",
+    "incorrect archive SHA rejected before restoration"
+  ],
+  "profile_generation_checked": [
+    "static-ppo",
+    "dynamic-b-dwb",
+    "semantic-reload"
+  ],
+  "scope": "Offline component/source and archive verification plus non-actuating cloud model load. Simulation conclusions use retained dated CASE results, not a fresh full cloud regression of every merged configuration.",
+  "notes": [
+    "Initial pytest collection lacked perception PYTHONPATH; existing component runner then passed.",
+    "Local Python environments lack Torch; candidate validated in existing cloud Isaac Python without installing software."
+  ]
+}

@@ -25,6 +25,42 @@ class SurfaceAssociationTests(unittest.TestCase):
             restored=SurfaceMap.load(path)
             self.assertEqual(restored.update([patch(.01,track=71)],40.)[0]['object_id'],first)
 
+    def test_region_navigation_requires_support_keeps_anchor_and_real_freshness(self):
+        store=SurfaceMap();store.update([patch()],1.)
+        self.assertEqual(store.navigation_rows(1.),[])
+        store.update([patch(.02)],2.);store.update([patch(.04)],3.)
+        first=store.navigation_rows(3.)[0]
+        store.update([patch(.1,track=999)],4.)
+        current=store.navigation_rows(4.)[0]
+        self.assertEqual(first['position_xy'],current['position_xy'])
+        self.assertEqual(current['identity_scope'],'semantic_region')
+        self.assertEqual(current['last_seen'],4.)
+        self.assertEqual(store.navigation_rows(50.),[])
+        with tempfile.TemporaryDirectory()as folder:
+            path=Path(folder)/'map'
+            store.save(path,dict(source_dataset='fixture',uses_robot_truth=False,uses_usd_object_labels=False))
+            self.assertEqual(SurfaceMap.load(path).navigation_rows(4.)[0],current)
+
+    def test_persistent_map_retains_old_evidence_and_rejects_wrong_coordinate_binding(self):
+        store=SurfaceMap();store.session_id='survey'
+        for stamp in (100.,101.,102.):store.update([patch()],stamp)
+        original=store.navigation_rows(200.,persistent=True)[0]
+        self.assertEqual(original['last_seen'],102.)
+        self.assertEqual(original['observation_session'],'survey')
+        self.assertEqual(store.navigation_rows(200.),[])
+        with tempfile.TemporaryDirectory()as folder:
+            path=Path(folder)/'map';binding={'planning_map_sha256':'fixture','translation':[0,0,0]}
+            store.save(path,dict(source_dataset='fixture',uses_robot_truth=False,uses_usd_object_labels=False,map_binding=binding))
+            with self.assertRaises(ValueError):SurfaceMap.load_bound(path,{'planning_map_sha256':'other'},'reload')
+            loaded=SurfaceMap.load_bound(path,binding,'reload')
+            self.assertEqual(loaded.navigation_rows(1.,persistent=True)[0],original)
+            loaded.update([patch(.01,track=88)],1.)
+            updated=loaded.navigation_rows(1.,persistent=True)[0]
+            self.assertEqual(updated['object_id'],original['object_id'])
+            self.assertEqual(updated['position_xy'],original['position_xy'])
+            self.assertEqual(updated['last_seen'],1.)
+            self.assertEqual(updated['observation_session'],'reload')
+
     def test_same_track_or_color_cannot_merge_distant_objects(self):
         store=SurfaceMap();store.update([patch()],1.)
         store.update([patch(3.,track=1)],2.)

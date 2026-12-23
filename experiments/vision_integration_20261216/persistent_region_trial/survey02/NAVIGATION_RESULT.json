@@ -1,0 +1,122 @@
+{
+  "passed": true,
+  "goal": [
+    0,
+    6,
+    0
+  ],
+  "goals": [
+    [
+      -13,
+      6,
+      1.5707963267948966
+    ],
+    [
+      -13,
+      26.5,
+      0
+    ],
+    [
+      -7,
+      26.5,
+      -1.5707963267948966
+    ],
+    [
+      -7,
+      6,
+      0
+    ],
+    [
+      0,
+      6,
+      0
+    ]
+  ],
+  "action": "NavigateToPose",
+  "route_mode": "sequential",
+  "truth_input": false,
+  "velocity_publisher": false,
+  "initial_pose_source": "declared CAD scene spawn, one initialization only",
+  "scope": "JetBot FAST-LIVO + AMCL + native Nav2 configured route",
+  "start_map_pose": [
+    -0.002708735505689397,
+    5.999950749832019
+  ],
+  "legs": [
+    {
+      "index": 0,
+      "native_status": 4,
+      "final_map_pose": [
+        -12.968007657791517,
+        5.985389322992897
+      ]
+    },
+    {
+      "index": 1,
+      "native_status": 4,
+      "final_map_pose": [
+        -12.984454541002831,
+        26.47404952340134
+      ]
+    },
+    {
+      "index": 2,
+      "native_status": 4,
+      "final_map_pose": [
+        -7.034442843251059,
+        26.496740963714792
+      ]
+    },
+    {
+      "index": 3,
+      "native_status": 4,
+      "final_map_pose": [
+        -7.017588129140729,
+        6.028892938609091
+      ]
+    },
+    {
+      "index": 4,
+      "native_status": 4,
+      "final_map_pose": [
+        -0.028238733047047892,
+        5.9840713758238815
+      ]
+    }
+  ],
+  "native_status": 4,
+  "final_map_pose": [
+    -0.028238733047047892,
+    5.9840713758238815
+  ],
+  "estimated_goal_error_m": 0.03242139898657154,
+  "gate": {
+    "wall": 5221.337171597,
+    "sim": 160.14999642,
+    "armed": true,
+    "reason": "ENABLED",
+    "fault": null,
+    "output": [
+      0.0,
+      0.0
+    ],
+    "predicted_clearance_m": 2.8113906383514404,
+    "scan_stamp": 160.029995225,
+    "stream_wall_ages": {
+      "clock": 0.03542769199975737,
+      "scan": 0.09794808300011937,
+      "odom": 0.04835233700032404,
+      "input": 0.008020873000532447
+    },
+    "raw_candidate": [
+      0.0,
+      0.0
+    ],
+    "clipped_candidate": [
+      0.0,
+      0.0
+    ]
+  },
+  "expected_native_status": 4,
+  "navigation_succeeded": true
+}

@@ -1,0 +1,11 @@
+{
+  "package_sha256": "0a544792d192dbf39bdeb5cfa4d57015b3087e98d754a9a18b6d25d3c291633e",
+  "checkpoint_sha256": "45632f018e58d9872ef5128d7c20c3109397d39f4622b7042b2f924734f75b1d",
+  "contract": "jetbot.ppo.local_v65.314",
+  "steps": 20000,
+  "manifest_verified": true,
+  "local_load_and_finite_action_passed": true,
+  "native_navigation_passed": null,
+  "semantic_baseline": "20261216 saved-map reload farthest-box native navigation passed; not rerun today",
+  "training_evidence_scope": "independent PhysX/geometry scan, not native RTX/ROS/estimated-feedback acceptance"
+}

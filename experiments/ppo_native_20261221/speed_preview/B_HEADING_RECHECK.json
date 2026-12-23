@@ -1,0 +1,20 @@
+{
+  "total": 239,
+  "late_samples": 102,
+  "late_aligned_20deg": 102,
+  "late_min_heading_deg": 0.11156209571023012,
+  "late_remaining_range": [
+    23.05752356319,
+    23.07541166671763
+  ],
+  "first": {
+    "sim": 3.609999919,
+    "heading_error": -3.1410738287156006,
+    "remaining": 23.18072573585196
+  },
+  "last": {
+    "sim": 33.10999926,
+    "heading_error": -0.03386774335148335,
+    "remaining": 23.0654373965751
+  }
+}

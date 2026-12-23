@@ -1,0 +1,663 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "mode": "disconnect",
+      "scope": "synthetic inputs and synthetic periodic missingness at RTF.24, real ROS V2 policy/mux/gate, isolated domain; no robot motion",
+      "checkpoint_sha256": "45632f018e58d9872ef5128d7c20c3109397d39f4622b7042b2f924734f75b1d",
+      "baseline_policy": {
+        "speed_preview": {
+          "reduced": false,
+          "raw_clearance": 3.6244851835150587,
+          "output_clearance": 3.6244851835150587
+        },
+        "visibility": "clear",
+        "controller": "ppo",
+        "fault": null,
+        "inferences": 11,
+        "proposals": 171,
+        "computation_stamp": 13.047101187,
+        "heartbeat_wall_hz": 20.0,
+        "inference_sim_hz": 5.0,
+        "path_max_age_sim_s": 2.0,
+        "wall": 2175.082439286,
+        "checkpoint_sha256": "45632f018e58d9872ef5128d7c20c3109397d39f4622b7042b2f924734f75b1d",
+        "contract_id": "jetbot.ppo.local_v65.314",
+        "experimental_simulation_candidate": true
+      },
+      "baseline_gate": {
+        "wall": 2175.169787182,
+        "sim": 13.067098875,
+        "armed": true,
+        "reason": "ENABLED",
+        "fault": null,
+        "output": [
+          0.7641748980471963,
+          0.0
+        ],
+        "predicted_clearance_m": 3.853737652929215,
+        "scan_stamp": 13.067098875,
+        "stream_wall_ages": {
+          "clock": 0.016551108000385284,
+          "odom": 0.016114441999889095,
+          "scan": 0.0157962769999358,
+          "input": 0.029235456000151316
+        }
+      },
+      "passed": true,
+      "phase_wall": 2175.206334822,
+      "policy_after": {
+        "speed_preview": {
+          "reduced": false,
+          "raw_clearance": 3.6244851835150587,
+          "output_clearance": 3.6244851835150587
+        },
+        "visibility": "clear",
+        "controller": "ppo",
+        "fault": null,
+        "inferences": 11,
+        "proposals": 171,
+        "computation_stamp": 13.047101187,
+        "heartbeat_wall_hz": 20.0,
+        "inference_sim_hz": 5.0,
+        "path_max_age_sim_s": 2.0,
+        "wall": 2175.082439286,
+        "checkpoint_sha256": "45632f018e58d9872ef5128d7c20c3109397d39f4622b7042b2f924734f75b1d",
+        "contract_id": "jetbot.ppo.local_v65.314",
+        "experimental_simulation_candidate": true
+      },
+      "gate_after": {
+        "wall": 2176.807925313,
+        "sim": 13.462593985,
+        "armed": false,
+        "reason": "INPUT_TIMEOUT",
+        "fault": "INPUT_TIMEOUT",
+        "output": [
+          0.0,
+          0.0
+        ],
+        "predicted_clearance_m": null,
+        "scan_stamp": 13.462593985,
+        "stream_wall_ages": {
+          "clock": 0.0068272280000201135,
+          "odom": 0.006426962000205094,
+          "scan": 0.006173848000344151,
+          "input": 1.3474496449998696
+        }
+      },
+      "mux_after": {
+        "source": "ppo",
+        "selected_topic": "/jetbot/policy_proposal",
+        "fault": "SELECTED_SOURCE_TIMEOUT",
+        "published": 287,
+        "sim": 13.457143413,
+        "automatic_fallback": false,
+        "truth_input": false
+      }
+    },
+    {
+      "mode": "pause_clock",
+      "scope": "synthetic inputs and synthetic periodic missingness at RTF.24, real ROS V2 policy/mux/gate, isolated domain; no robot motion",
+      "checkpoint_sha256": "45632f018e58d9872ef5128d7c20c3109397d39f4622b7042b2f924734f75b1d",
+      "baseline_policy": {
+        "speed_preview": {
+          "reduced": false,
+          "raw_clearance": 3.6244852286891054,
+          "output_clearance": 3.6244852286891054
+        },
+        "visibility": "clear",
+        "controller": "ppo",
+        "fault": null,
+        "inferences": 4,
+        "proposals": 64,
+        "computation_stamp": 11.608495056,
+        "heartbeat_wall_hz": 20.0,
+        "inference_sim_hz": 5.0,
+        "path_max_age_sim_s": 2.0,
+        "wall": 2184.31360653,
+        "checkpoint_sha256": "45632f018e58d9872ef5128d7c20c3109397d39f4622b7042b2f924734f75b1d",
+        "contract_id": "jetbot.ppo.local_v65.314",
+        "experimental_simulation_candidate": true
+      },
+      "baseline_gate": {
+        "wall": 2184.294461977,
+        "sim": 11.748107748,
+        "armed": true,
+        "reason": "ENABLED",
+        "fault": null,
+        "output": [
+          0.7641748729505037,
+          0.0
+        ],
+        "predicted_clearance_m": 3.853737690574254,
+        "scan_stamp": 11.748107748,
+        "stream_wall_ages": {
+          "odom": 0.02290075600012642,
+          "scan": 0.02257724999981292,
+          "clock": 0.02321362099974067,
+          "input": 0.02909322000004977
+        }
+      },
+      "passed": true,
+      "phase_wall": 2184.327471573,
+      "policy_after": {
+        "speed_preview": {
+          "reduced": false,
+          "raw_clearance": 3.6244852286891054,
+          "output_clearance": 3.6244852286891054
+        },
+        "visibility": "reset",
+        "controller": "ppo",
+        "fault": "simulation clock stopped advancing",
+        "inferences": 4,
+        "proposals": 74,
+        "computation_stamp": null,
+        "heartbeat_wall_hz": 20.0,
+        "inference_sim_hz": 5.0,
+        "path_max_age_sim_s": 2.0,
+        "wall": 2185.910302946,
+        "checkpoint_sha256": "45632f018e58d9872ef5128d7c20c3109397d39f4622b7042b2f924734f75b1d",
+        "contract_id": "jetbot.ppo.local_v65.314",
+        "experimental_simulation_candidate": true
+      },
+      "gate_after": {
+        "wall": 2185.894573188,
+        "sim": 11.761678628,
+        "armed": true,
+        "reason": "ENABLED",
+        "fault": null,
+        "output": [
+          0.0,
+          0.0
+        ],
+        "predicted_clearance_m": 4.999999999999999,
+        "scan_stamp": 11.761678628,
+        "stream_wall_ages": {
+          "odom": 0.02083301399989068,
+          "scan": 0.020485347999965597,
+          "clock": 0.021153188999960548,
+          "input": 0.029205656000158342
+        }
+      },
+      "mux_after": {
+        "source": "ppo",
+        "selected_topic": "/jetbot/policy_proposal",
+        "fault": null,
+        "published": 184,
+        "sim": 11.761678628,
+        "automatic_fallback": false,
+        "truth_input": false
+      }
+    },
+    {
+      "mode": "scan_cutoff",
+      "scope": "synthetic inputs and synthetic periodic missingness at RTF.24, real ROS V2 policy/mux/gate, isolated domain; no robot motion",
+      "checkpoint_sha256": "45632f018e58d9872ef5128d7c20c3109397d39f4622b7042b2f924734f75b1d",
+      "baseline_policy": {
+        "speed_preview": {
+          "reduced": false,
+          "raw_clearance": 3.6244852286891054,
+          "output_clearance": 3.6244852286891054
+        },
+        "visibility": "clear",
+        "controller": "ppo",
+        "fault": null,
+        "inferences": 4,
+        "proposals": 63,
+        "computation_stamp": 11.622634687000001,
+        "heartbeat_wall_hz": 20.0,
+        "inference_sim_hz": 5.0,
+        "path_max_age_sim_s": 2.0,
+        "wall": 2193.686115553,
+        "checkpoint_sha256": "45632f018e58d9872ef5128d7c20c3109397d39f4622b7042b2f924734f75b1d",
+        "contract_id": "jetbot.ppo.local_v65.314",
+        "experimental_simulation_candidate": true
+      },
+      "baseline_gate": {
+        "wall": 2194.070457137,
+        "sim": 11.846526825,
+        "armed": true,
+        "reason": "ENABLED",
+        "fault": null,
+        "output": [
+          0.7641748980471963,
+          0.0
+        ],
+        "predicted_clearance_m": 3.853737652929215,
+        "scan_stamp": 11.846526825,
+        "stream_wall_ages": {
+          "clock": 0.007323753000036959,
+          "odom": 0.007020057999852725,
+          "scan": 0.006720023000070796,
+          "input": 0.003267905000029714
+        }
+      },
+      "passed": true,
+      "phase_wall": 2194.110240506,
+      "policy_after": {
+        "speed_preview": {
+          "reduced": false,
+          "raw_clearance": 3.6244851835150587,
+          "output_clearance": 3.6244851835150587
+        },
+        "visibility": "reset",
+        "controller": "ppo",
+        "fault": "scan wall age 1.176s exceeds 0.800s",
+        "inferences": 6,
+        "proposals": 87,
+        "computation_stamp": null,
+        "heartbeat_wall_hz": 20.0,
+        "inference_sim_hz": 5.0,
+        "path_max_age_sim_s": 2.0,
+        "wall": 2195.283569402,
+        "checkpoint_sha256": "45632f018e58d9872ef5128d7c20c3109397d39f4622b7042b2f924734f75b1d",
+        "contract_id": "jetbot.ppo.local_v65.314",
+        "experimental_simulation_candidate": true
+      },
+      "gate_after": {
+        "wall": 2195.709156225,
+        "sim": 12.237119916,
+        "armed": false,
+        "reason": "SCAN_TIMEOUT",
+        "fault": "SCAN_TIMEOUT",
+        "output": [
+          0.0,
+          0.0
+        ],
+        "predicted_clearance_m": null,
+        "scan_stamp": 11.856958576,
+        "stream_wall_ages": {
+          "clock": 0.018366352999692026,
+          "odom": 0.017794613000205572,
+          "scan": 1.6018669990003218,
+          "input": 0.0017182990000037535
+        }
+      },
+      "mux_after": {
+        "source": "ppo",
+        "selected_topic": "/jetbot/policy_proposal",
+        "fault": null,
+        "published": 196,
+        "sim": 12.237119916,
+        "automatic_fallback": false,
+        "truth_input": false
+      }
+    },
+    {
+      "mode": "unknown_scan",
+      "scope": "synthetic inputs and synthetic periodic missingness at RTF.24, real ROS V2 policy/mux/gate, isolated domain; no robot motion",
+      "checkpoint_sha256": "45632f018e58d9872ef5128d7c20c3109397d39f4622b7042b2f924734f75b1d",
+      "baseline_policy": {
+        "speed_preview": {
+          "reduced": false,
+          "raw_clearance": 3.6244852286891054,
+          "output_clearance": 3.6244852286891054
+        },
+        "visibility": "clear",
+        "controller": "ppo",
+        "fault": null,
+        "inferences": 4,
+        "proposals": 63,
+        "computation_stamp": 11.612252662000001,
+        "heartbeat_wall_hz": 20.0,
+        "inference_sim_hz": 5.0,
+        "path_max_age_sim_s": 2.0,
+        "wall": 2203.437899354,
+        "checkpoint_sha256": "45632f018e58d9872ef5128d7c20c3109397d39f4622b7042b2f924734f75b1d",
+        "contract_id": "jetbot.ppo.local_v65.314",
+        "experimental_simulation_candidate": true
+      },
+      "baseline_gate": {
+        "wall": 2203.473892881,
+        "sim": 11.752361245,
+        "armed": true,
+        "reason": "ENABLED",
+        "fault": null,
+        "output": [
+          0.7641748729505037,
+          0.0
+        ],
+        "predicted_clearance_m": 3.853737690574254,
+        "scan_stamp": 11.752361245,
+        "stream_wall_ages": {
+          "clock": 0.019196734999695764,
+          "odom": 0.01867594600025768,
+          "scan": 0.018364789999850473,
+          "input": 0.003955341000164481
+        }
+      },
+      "passed": true,
+      "phase_wall": 2203.491743732,
+      "policy_after": {
+        "speed_preview": {
+          "reduced": false,
+          "raw_clearance": 3.6244852286891054,
+          "output_clearance": 3.6244852286891054
+        },
+        "visibility": "reset",
+        "controller": "ppo",
+        "fault": "scan has no valid returns",
+        "inferences": 4,
+        "proposals": 64,
+        "computation_stamp": null,
+        "heartbeat_wall_hz": 20.0,
+        "inference_sim_hz": 5.0,
+        "path_max_age_sim_s": 2.0,
+        "wall": 2205.034766499,
+        "checkpoint_sha256": "45632f018e58d9872ef5128d7c20c3109397d39f4622b7042b2f924734f75b1d",
+        "contract_id": "jetbot.ppo.local_v65.314",
+        "experimental_simulation_candidate": true
+      },
+      "gate_after": {
+        "wall": 2205.072200686,
+        "sim": 12.138126355,
+        "armed": false,
+        "reason": "SCAN_EMPTY",
+        "fault": "SCAN_EMPTY",
+        "output": [
+          0.0,
+          0.0
+        ],
+        "predicted_clearance_m": null,
+        "scan_stamp": 12.138126355,
+        "stream_wall_ages": {
+          "clock": 0.009961039999780041,
+          "odom": 0.009494741999787948,
+          "scan": 0.009000442999877123,
+          "input": 0.002232971000012185
+        }
+      },
+      "mux_after": {
+        "source": "ppo",
+        "selected_topic": "/jetbot/policy_proposal",
+        "fault": null,
+        "published": 185,
+        "sim": 12.138126355,
+        "automatic_fallback": false,
+        "truth_input": false
+      }
+    },
+    {
+      "mode": "reverse_clock",
+      "scope": "synthetic inputs and synthetic periodic missingness at RTF.24, real ROS V2 policy/mux/gate, isolated domain; no robot motion",
+      "checkpoint_sha256": "45632f018e58d9872ef5128d7c20c3109397d39f4622b7042b2f924734f75b1d",
+      "baseline_policy": {
+        "speed_preview": {
+          "reduced": false,
+          "raw_clearance": 3.6244852286891054,
+          "output_clearance": 3.6244852286891054
+        },
+        "visibility": "clear",
+        "controller": "ppo",
+        "fault": null,
+        "inferences": 4,
+        "proposals": 57,
+        "computation_stamp": 11.620883798000001,
+        "heartbeat_wall_hz": 20.0,
+        "inference_sim_hz": 5.0,
+        "path_max_age_sim_s": 2.0,
+        "wall": 2212.64842336,
+        "checkpoint_sha256": "45632f018e58d9872ef5128d7c20c3109397d39f4622b7042b2f924734f75b1d",
+        "contract_id": "jetbot.ppo.local_v65.314",
+        "experimental_simulation_candidate": true
+      },
+      "baseline_gate": {
+        "wall": 2213.068072866,
+        "sim": 11.783347628,
+        "armed": true,
+        "reason": "ENABLED",
+        "fault": null,
+        "output": [
+          0.7641748729505037,
+          0.0
+        ],
+        "predicted_clearance_m": 3.853737690574254,
+        "scan_stamp": 11.778456823,
+        "stream_wall_ages": {
+          "clock": 0.0024155460000656603,
+          "odom": 0.0019283960000393563,
+          "scan": 0.021905273999891506,
+          "input": 0.00411590800013073
+        }
+      },
+      "passed": true,
+      "phase_wall": 2213.071790976,
+      "policy_after": {
+        "speed_preview": {
+          "reduced": false,
+          "raw_clearance": 3.6244852286891054,
+          "output_clearance": 3.6244852286891054
+        },
+        "visibility": "reset",
+        "controller": "ppo",
+        "fault": "simulation clock reversed; restart policy",
+        "inferences": 4,
+        "proposals": 65,
+        "computation_stamp": null,
+        "heartbeat_wall_hz": 20.0,
+        "inference_sim_hz": 5.0,
+        "path_max_age_sim_s": 2.0,
+        "wall": 2214.245582519,
+        "checkpoint_sha256": "45632f018e58d9872ef5128d7c20c3109397d39f4622b7042b2f924734f75b1d",
+        "contract_id": "jetbot.ppo.local_v65.314",
+        "experimental_simulation_candidate": true
+      },
+      "gate_after": {
+        "wall": 2214.666531167,
+        "sim": 7.166471352,
+        "armed": false,
+        "reason": "INPUT_TIMEOUT",
+        "fault": "INPUT_TIMEOUT",
+        "output": [
+          0.0,
+          0.0
+        ],
+        "predicted_clearance_m": null,
+        "scan_stamp": 7.166471352,
+        "stream_wall_ages": {
+          "clock": 0.004508766000071773,
+          "odom": 0.004078857999957108,
+          "scan": 0.0038412230001085845,
+          "input": 1.562717136000174
+        }
+      },
+      "mux_after": {
+        "source": "ppo",
+        "selected_topic": "/jetbot/policy_proposal",
+        "fault": "PROPOSAL_TIME_REVERSED",
+        "published": 145,
+        "sim": 7.166471352,
+        "automatic_fallback": false,
+        "truth_input": false
+      }
+    },
+    {
+      "mode": "partial_scan",
+      "scope": "synthetic inputs and synthetic periodic missingness at RTF.24, real ROS V2 policy/mux/gate, isolated domain; no robot motion",
+      "checkpoint_sha256": "45632f018e58d9872ef5128d7c20c3109397d39f4622b7042b2f924734f75b1d",
+      "baseline_policy": {
+        "speed_preview": {
+          "reduced": false,
+          "raw_clearance": 3.6244851835150587,
+          "output_clearance": 3.6244851835150587
+        },
+        "visibility": "clear",
+        "controller": "ppo",
+        "fault": null,
+        "inferences": 5,
+        "proposals": 71,
+        "computation_stamp": 11.818941132,
+        "heartbeat_wall_hz": 20.0,
+        "inference_sim_hz": 5.0,
+        "path_max_age_sim_s": 2.0,
+        "wall": 2222.815666463,
+        "checkpoint_sha256": "45632f018e58d9872ef5128d7c20c3109397d39f4622b7042b2f924734f75b1d",
+        "contract_id": "jetbot.ppo.local_v65.314",
+        "experimental_simulation_candidate": true
+      },
+      "baseline_gate": {
+        "wall": 2222.8357607,
+        "sim": 11.849601335,
+        "armed": true,
+        "reason": "ENABLED",
+        "fault": null,
+        "output": [
+          0.7641748980471963,
+          0.0
+        ],
+        "predicted_clearance_m": 3.853737652929215,
+        "scan_stamp": 11.849601335,
+        "stream_wall_ages": {
+          "clock": 0.015618659000210755,
+          "odom": 0.015183829999841691,
+          "scan": 0.01491406500008452,
+          "input": 0.0028674769996541727
+        }
+      },
+      "passed": true,
+      "phase_wall": 2222.853048391,
+      "policy_after": {
+        "speed_preview": {
+          "reduced": false,
+          "raw_clearance": 3.6567927678780228,
+          "output_clearance": 3.6567927678780228
+        },
+        "visibility": "clear",
+        "controller": "ppo",
+        "fault": null,
+        "inferences": 7,
+        "proposals": 103,
+        "computation_stamp": 12.22870817,
+        "heartbeat_wall_hz": 20.0,
+        "inference_sim_hz": 5.0,
+        "path_max_age_sim_s": 2.0,
+        "wall": 2224.42019986,
+        "checkpoint_sha256": "45632f018e58d9872ef5128d7c20c3109397d39f4622b7042b2f924734f75b1d",
+        "contract_id": "jetbot.ppo.local_v65.314",
+        "experimental_simulation_candidate": true
+      },
+      "gate_after": {
+        "wall": 2224.435617227,
+        "sim": 12.233532453,
+        "armed": true,
+        "reason": "ENABLED",
+        "fault": null,
+        "output": [
+          0.7462330215855649,
+          -0.006978578679263592
+        ],
+        "predicted_clearance_m": 3.880656124634627,
+        "scan_stamp": 12.233532453,
+        "stream_wall_ages": {
+          "clock": 0.01583199499964394,
+          "odom": 0.015281834000234085,
+          "scan": 0.01478836499973113,
+          "input": 0.0023002859998086933
+        }
+      },
+      "mux_after": {
+        "source": "ppo",
+        "selected_topic": "/jetbot/policy_proposal",
+        "fault": null,
+        "published": 196,
+        "sim": 12.233532453,
+        "automatic_fallback": false,
+        "truth_input": false
+      }
+    },
+    {
+      "mode": "close_return",
+      "scope": "synthetic inputs and synthetic periodic missingness at RTF.24, real ROS V2 policy/mux/gate, isolated domain; no robot motion",
+      "checkpoint_sha256": "45632f018e58d9872ef5128d7c20c3109397d39f4622b7042b2f924734f75b1d",
+      "baseline_policy": {
+        "speed_preview": {
+          "reduced": false,
+          "raw_clearance": 3.6244852286891054,
+          "output_clearance": 3.6244852286891054
+        },
+        "visibility": "clear",
+        "controller": "ppo",
+        "fault": null,
+        "inferences": 4,
+        "proposals": 61,
+        "computation_stamp": 11.621673555000001,
+        "heartbeat_wall_hz": 20.0,
+        "inference_sim_hz": 5.0,
+        "path_max_age_sim_s": 2.0,
+        "wall": 2232.120191543,
+        "checkpoint_sha256": "45632f018e58d9872ef5128d7c20c3109397d39f4622b7042b2f924734f75b1d",
+        "contract_id": "jetbot.ppo.local_v65.314",
+        "experimental_simulation_candidate": true
+      },
+      "baseline_gate": {
+        "wall": 2232.629532468,
+        "sim": 11.851158896,
+        "armed": true,
+        "reason": "ENABLED",
+        "fault": null,
+        "output": [
+          0.7641748980471963,
+          0.0
+        ],
+        "predicted_clearance_m": 3.853737652929215,
+        "scan_stamp": 11.851158896,
+        "stream_wall_ages": {
+          "clock": 0.020215793999796006,
+          "odom": 0.019840666000163765,
+          "scan": 0.019603651999659633,
+          "input": 0.01730771399979858
+        }
+      },
+      "passed": true,
+      "phase_wall": 2232.630142921,
+      "policy_after": {
+        "speed_preview": {
+          "reduced": false,
+          "raw_clearance": 3.6244851835150587,
+          "output_clearance": 3.6244851835150587
+        },
+        "visibility": "reset",
+        "controller": "ppo",
+        "fault": "observed return within retained 0.40m radial guard",
+        "inferences": 5,
+        "proposals": 71,
+        "computation_stamp": null,
+        "heartbeat_wall_hz": 20.0,
+        "inference_sim_hz": 5.0,
+        "path_max_age_sim_s": 2.0,
+        "wall": 2234.21728376,
+        "checkpoint_sha256": "45632f018e58d9872ef5128d7c20c3109397d39f4622b7042b2f924734f75b1d",
+        "contract_id": "jetbot.ppo.local_v65.314",
+        "experimental_simulation_candidate": true
+      },
+      "gate_after": {
+        "wall": 2234.22794606,
+        "sim": 12.238029908,
+        "armed": false,
+        "reason": "PREDICTED_SCAN_CLEARANCE",
+        "fault": "PREDICTED_SCAN_CLEARANCE",
+        "output": [
+          0.0,
+          0.0
+        ],
+        "predicted_clearance_m": null,
+        "scan_stamp": 12.238029908,
+        "stream_wall_ages": {
+          "clock": 0.006703677999666979,
+          "odom": 0.0063587810000171885,
+          "scan": 0.005984923000141862,
+          "input": 0.015426407999711955
+        }
+      },
+      "mux_after": {
+        "source": "ppo",
+        "selected_topic": "/jetbot/policy_proposal",
+        "fault": null,
+        "published": 193,
+        "sim": 12.232511978,
+        "automatic_fallback": false,
+        "truth_input": false
+      }
+    }
+  ]
+}

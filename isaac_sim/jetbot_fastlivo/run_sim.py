@@ -4,7 +4,9 @@ from pathlib import Path
 p=argparse.ArgumentParser();p.add_argument('--case',type=Path,required=True);p.add_argument('--duration',type=float,default=35.);a=p.parse_args()
 config=json.loads((a.case/'CASE.json').read_text());view=config.get('visualization',dict(headless=False,follow=True));headless=bool(view['headless'])
 from isaacsim import SimulationApp
-app=SimulationApp({'headless':headless,'width':1280 if not headless else 960,'height':720 if not headless else 540})
+display_size=config.get('navigation',{}).get('visualization',{}).get('viewport_size',[1280,720]if not headless else[960,540])
+if len(display_size)!=2 or any(type(v)is not int or not 240<=v<=3840 for v in display_size):raise ValueError('Invalid display viewport size')
+app=SimulationApp({'headless':headless,'width':display_size[0],'height':display_size[1]})
 import numpy as np
 import math
 import omni.usd

@@ -13,6 +13,8 @@ def load(case):
     for scope in ('global_costmap/global_costmap','local_costmap/local_costmap'):
         if cfg['navigation']['parameter_overrides'][scope+'/ros__parameters/robot_radius']!=semantic['planning_radius_m']:
             raise ValueError('Semantic geometry must match active navigation radius')
+    if type(semantic.get('approach_observer_fallback',False))is not bool:
+        raise ValueError('approach_observer_fallback must be boolean')
     policy=semantic.get('speed_policy')
     if policy:
         maximum=cfg['motion_limits']['max_linear_m_s']

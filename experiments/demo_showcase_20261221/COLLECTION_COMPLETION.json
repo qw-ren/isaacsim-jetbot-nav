@@ -1,0 +1,126 @@
+{
+  "scope": "Presentation asset collection for the agreed semantic-navigation and selected obstacle-comparison demo; not completion of unpassed PPO B/C functionality.",
+  "materials_complete": true,
+  "required_roles": 19,
+  "artifacts": [
+    {
+      "role": "offline_gallery",
+      "path": "展示入口.html",
+      "bytes": 10266,
+      "sha256": "284afdde78b8e7ff3bdb95b7535fe04b9fbc70027c1e30f9ccb6d814d8c487e3"
+    },
+    {
+      "role": "primary_reel",
+      "path": "materials_showcase/reel_native/WAREHOUSE_DEMO_REEL.mp4",
+      "bytes": 9507313,
+      "sha256": "b801a322121df5e965dfece06c60e6a800ca0622abda52d951e2f1dca488bfd0"
+    },
+    {
+      "role": "reel_chapters",
+      "path": "materials_showcase/reel_native/CHAPTERS_AND_VERIFICATION.json",
+      "bytes": 6571,
+      "sha256": "547c6acb51aac48aa4e7b858b097ab3adaa9fc2c6dfa7dbec9fdf7d6c55722be"
+    },
+    {
+      "role": "semantic_mapping",
+      "path": "materials_mapping/generated/SEMANTIC_MAPPING_HISTORY_4X.mp4",
+      "bytes": 3613507,
+      "sha256": "100aa5be8d4bc22063507c873832b8a3f8c7c0c360492ce14d707d018f545c2b"
+    },
+    {
+      "role": "semantic_native",
+      "path": "materials_mapping/native02/SEMANTIC_NAVIGATION_4X.mp4",
+      "bytes": 1916285,
+      "sha256": "50e04d7cd27fd0c154a98fd0d1da3beb85df691cbd6da997dc1dd12031e4dee8"
+    },
+    {
+      "role": "language_real_results",
+      "path": "materials_language/runtime02/RUNTIME_LANGUAGE_RESULTS.png",
+      "bytes": 431542,
+      "sha256": "269bbed0558c91568cdbf41fdab5c32553da71e7a682555d21e12c3933fdbf7d"
+    },
+    {
+      "role": "raw_ppo_native",
+      "path": "materials_static_native/ppo/OBSERVER_NATIVE_4X.mp4",
+      "bytes": 955963,
+      "sha256": "caf03e319fe0c5c23868c3ca9e01d1abfc9028dc460cf7438aed938e2d019d8f"
+    },
+    {
+      "role": "paired_static_history",
+      "path": "materials_static/generated/STATIC_PPO_DWB_HISTORY_4X.mp4",
+      "bytes": 197550,
+      "sha256": "ea28335e8e03ce87062d00ed68366974154cc99c88e5da2bdad23ae1e603f679"
+    },
+    {
+      "role": "paired_static_current",
+      "path": "materials_static_native/original_pair/ORIGINAL_NATIVE_PAIR.json",
+      "bytes": 4820,
+      "sha256": "3253bf6c4542cc5228514d3927aeab722ae75c7c428a13ed63ab32e7fd1505d0"
+    },
+    {
+      "role": "dynamic_b_native",
+      "path": "materials_showcase/native_b/DWB_B_NATIVE_REPLAN_4X.mp4",
+      "bytes": 2497903,
+      "sha256": "4f988a599c215a5010388932027223e490645f70a5cb531c696f9f621b0bb610"
+    },
+    {
+      "role": "seed_gallery",
+      "path": "materials_showcase/boards/SEED_LAYOUT_GALLERY.png",
+      "bytes": 165328,
+      "sha256": "bad861619787ed4afa28aae25aec9308370d3bbbad199d69d77f6a11ac46591f"
+    },
+    {
+      "role": "seed_paired_results",
+      "path": "materials_seed/analysis/SEED_3001_PAIR.json",
+      "bytes": 24178,
+      "sha256": "7b0ef0aff319070e9e5c8ae1966d68c9ae18fad103cbbcb913c1ee0c3bd55705"
+    },
+    {
+      "role": "localization_results",
+      "path": "materials_showcase/localization_sources/accuracy_summary.csv",
+      "bytes": 642,
+      "sha256": "1bf5012583dc53343bfe27ec14e7f93894c5f472874bc334eac7726c403eb3f3"
+    },
+    {
+      "role": "localization_figure",
+      "path": "materials_showcase/boards/LOCALIZATION_SAME_INPUT.png",
+      "bytes": 223753,
+      "sha256": "380109a8c413dc53677a4cc61b295c6ccf99bb694bac132fd78140ce4b2300ee"
+    },
+    {
+      "role": "system_diagram",
+      "path": "materials_showcase/boards/SYSTEM_CLOSED_LOOP.svg",
+      "bytes": 260308,
+      "sha256": "180949b6e5b0a809819dc6d4002961571b6782b7a8f4749b9a59825066488b8d"
+    },
+    {
+      "role": "coverage_csv",
+      "path": "materials_showcase/experiment_matrix/EXPERIMENT_COVERAGE.csv",
+      "bytes": 759,
+      "sha256": "eb0d4496e29afd1d3b720dffcd0c86207ad5c09850bcb347fbf0549bff952de2"
+    },
+    {
+      "role": "current_contract",
+      "path": "materials_showcase/current_contract/CURRENT_CONTRACT_SUMMARY.json",
+      "bytes": 1636,
+      "sha256": "e760cce2e7446ccb2430f85a93999b64e25d8d70473a90bae6d7b352166cef9f"
+    },
+    {
+      "role": "speaker_notes",
+      "path": "materials_showcase/讲解提纲与答辩口径.md",
+      "bytes": 5602,
+      "sha256": "24811aa7b8bacaf6878a631895e0d89e4cb9578651fafebe2668a4fd3c2e1d51"
+    },
+    {
+      "role": "raw_archive_index",
+      "path": "RAW_ARCHIVE_INDEX.json",
+      "bytes": 2651,
+      "sha256": "16eb9ed5881b6cabd45986091397258b267c73e0a411efe77de162692f5e1c3e"
+    }
+  ],
+  "primary_reel_seconds": 137.06666666666666,
+  "all_source_links_checked": true,
+  "current_native_timeline_audits_checked": true,
+  "latest_cloud_jobs_stopped": true,
+  "github_pushed": false
+}

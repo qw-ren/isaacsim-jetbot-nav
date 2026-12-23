@@ -1,0 +1,83 @@
+{
+  "case": "demo_semantic_phrases_20261222_02",
+  "task_id": "execute_far_heap",
+  "preview_task_id": "preview_far_heap",
+  "source_date": "from the supplied CASE; no historical substitution",
+  "single_execution_only": true,
+  "live_screen_capture_source": true,
+  "postproduction_map_overlay": true,
+  "observer_timebase": "completed_sim_s availability; requested/completed bracket is not an exact sensor timestamp",
+  "native_status": 4,
+  "native_passed": true,
+  "navigating_stamp": 16.629999628,
+  "succeeded_stamp": 86.749998061,
+  "clip_start": 16.129999628,
+  "clip_end": 86.749998061,
+  "boundary_limit_sim_s": 0.5,
+  "final_frame_hold_sim_s": 0.2799999937551121,
+  "maximum_allowed_tail_hold_sim_s": 0.4,
+  "initial_planned_path_m": 26.21946671844236,
+  "stored_region_count": 29,
+  "selected_object": {
+    "object_id": "vision-map:region:surface-map:0029",
+    "class_name": "box",
+    "source": "vision",
+    "geometry": "measured_point",
+    "position_reference": "visible_surface",
+    "identity_scope": "semantic_region",
+    "position_xy": [
+      -10.97612278660192,
+      23.15239254024631
+    ],
+    "observed_from_xy": [
+      -13.05381142871343,
+      21.587691779141434
+    ],
+    "confidence": 0.7193,
+    "position_uncertainty_m": 0.25,
+    "last_seen": 60.469998648,
+    "observation_count": 3,
+    "map_state": "confirmed",
+    "persistence": "stored_region",
+    "observation_session": "region_survey_20261216_02"
+  },
+  "goal": [
+    -12.797411894713033,
+    21.780785459236657,
+    0.6454801451469946
+  ],
+  "final_estimated_goal_error_m": 0.03376119854317655,
+  "observer_unique_frames": 177,
+  "output_frames": 213,
+  "fps": 12,
+  "speed": 4.0,
+  "video_seconds": 17.75,
+  "width": 1600,
+  "height": 900,
+  "codec": "avc1",
+  "no_truth": true,
+  "no_actuator_publisher": true,
+  "no_future_observer_frames": true,
+  "stages": [
+    {
+      "file": "NAV_STAGE_01.png",
+      "stamp": 16.129999628,
+      "state": "规划确认"
+    },
+    {
+      "file": "NAV_STAGE_02.png",
+      "stamp": 40.84699907955,
+      "state": "执行中"
+    },
+    {
+      "file": "NAV_STAGE_03.png",
+      "stamp": 65.5639985311,
+      "state": "执行中"
+    },
+    {
+      "file": "NAV_STAGE_04.png",
+      "stamp": 86.74999806100001,
+      "state": "到达成功"
+    }
+  ]
+}

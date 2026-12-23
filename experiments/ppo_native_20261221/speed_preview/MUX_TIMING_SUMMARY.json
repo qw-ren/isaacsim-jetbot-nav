@@ -1,0 +1,7 @@
+{
+  "accepted_proposal_count": 1518,
+  "max_proposal_callback_wall_gap_s": 0.16721882799993182,
+  "max_tick_wall_gap_s": 0.06747047399994699,
+  "fault_events": 0,
+  "scope": "successful readiness-gated A run only; does not diagnose prior uninstrumented startup fault"
+}

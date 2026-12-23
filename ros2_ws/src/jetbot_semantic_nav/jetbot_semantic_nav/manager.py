@@ -21,6 +21,7 @@ from nav2_msgs.srv import GetCostmap
 from nav2_msgs.msg import SpeedLimit
 from lifecycle_msgs.srv import GetState
 from tf2_ros import Buffer,TransformListener
+from .planar_objects import observer_retreat_approaches
 from .goal_bindings import validate_bindings,bound_goal
 from .grounding_execution import permitted,preview_trial_target
 from .config import load,write_json,claim
@@ -95,6 +96,12 @@ class Manager(Node):
                 from .planar_objects import validate_point
                 if packet.get('schema')!='jetbot.visual_object_map' or packet.get('source')!='vision':raise ValueError('Visual object map required')
                 rows=[validate_point(r)for r in packet['objects']]
+                if self.cfg.get('persistent_regions'):
+                    if self.cfg.get('map_backend')!='surface_region' or packet.get('map_binding')!=self.cfg['world_to_map']:
+                        raise ValueError('Persistent region coordinate binding mismatch')
+                    if any(r.get('persistence')!='stored_region' or r.get('map_state')!='confirmed' or
+                           r.get('identity_scope')!='semantic_region' or r.get('observation_count',0)<3 for r in rows):
+                        raise ValueError('Confirmed stored region evidence required')
             else:rows=[validate_observation(r)|{'last_seen':float(r['last_seen'])} for r in packet['objects']]
             if len({r['object_id']for r in rows})!=len(rows):raise ValueError('Duplicate id')
             with self.lock:
@@ -106,7 +113,8 @@ class Manager(Node):
         with self.lock:
             if time.monotonic()-self.rows_wall>self.cfg['object_ttl_s'] or not -.1<=now-self.rows_stamp<=self.cfg['object_ttl_s']:
                 return []
-            return copy.deepcopy([r for r in self.rows if -.1<=now-r['last_seen']<=self.cfg['object_ttl_s']])
+            return copy.deepcopy(self.rows if self.cfg.get('persistent_regions') else
+                [r for r in self.rows if -.1<=now-r['last_seen']<=self.cfg['object_ttl_s']])
 
     def check_stop(self):
         if self.stopping.is_set():raise MissionStopped('session_stopping')
@@ -371,30 +379,37 @@ class Manager(Node):
             for obj in candidates:
                 targets=([bound_goal(self.bindings,obj)] if self.bindings is not None else
                     approaches(obj,self.cfg['planning_radius_m'],self.cfg['footprint_padding_m'],self.cfg['approach_margin_m'],self.cfg['approach_samples']))
-                for target in targets:
-                    self.check_stop();self.target_valid(obj)
-                    for reference in references:self.target_valid(reference)
-                    if time.monotonic()>deadline:raise TimeoutError('Semantic query budget exceeded')
-                    audit=dict(object_id=obj['object_id'],goal=target);audits.append(audit)
-                    audit['goal_cost']=int(grid_cost(grid,target))
-                    audit['required_object_clearance_m']=clearance+self.cfg['approach_margin_m']-.001
-                    audit['object_clearances']=[dict(object_id=r['object_id'],distance_m=distance_to_object(target,r)) for r in objects]
-                    audit['blocking_object_ids']=[r['object_id'] for r in audit['object_clearances'] if r['distance_m']<audit['required_object_clearance_m']]
-                    if audit['goal_cost']>self.cfg.get('max_goal_cost',20) or audit['blocking_object_ids']:
-                        audit['rejected']='unsafe_goal';continue
-                    points=self.plan(target)
-                    if points is None:audit['rejected']='native_no_path_or_endpoint_tolerance';continue
-                    # Unknown/fatal cost or any registered object crossing rejects the whole path.
-                    unsafe=None
-                    for p in sample_path(points):
-                        cost=grid_cost(grid,p)
-                        crossing=[r['object_id']for r in objects if distance_to_object(p,r)<clearance]
-                        if cost>=253 or crossing:
-                            unsafe=dict(point=p,cost=cost,object_ids=crossing);break
-                    if unsafe:
-                        audit.update(rejected='unsafe_path',first_unsafe=unsafe);continue
-                    length=path_length(points);audit['path_length_m']=length
-                    ranked.append((length,obj['object_id'],target,obj,points))
+                count_before=len(ranked)
+                def inspect_targets(targets,stage):
+                    for target in targets:
+                        self.check_stop();self.target_valid(obj)
+                        for reference in references:self.target_valid(reference)
+                        if time.monotonic()>deadline:raise TimeoutError('Semantic query budget exceeded')
+                        audit=dict(object_id=obj['object_id'],goal=target,search_stage=stage);audits.append(audit)
+                        audit['goal_cost']=int(grid_cost(grid,target))
+                        audit['required_object_clearance_m']=clearance+self.cfg['approach_margin_m']-.001
+                        audit['object_clearances']=[dict(object_id=r['object_id'],distance_m=distance_to_object(target,r)) for r in objects]
+                        audit['blocking_object_ids']=[r['object_id'] for r in audit['object_clearances'] if r['distance_m']<audit['required_object_clearance_m']]
+                        if audit['goal_cost']>self.cfg.get('max_goal_cost',20) or audit['blocking_object_ids']:
+                            audit['rejected']='unsafe_goal';continue
+                        points=self.plan(target)
+                        if points is None:audit['rejected']='native_no_path_or_endpoint_tolerance';continue
+                        # Unknown/fatal cost or any registered object crossing rejects the whole path.
+                        unsafe=None
+                        for p in sample_path(points):
+                            cost=grid_cost(grid,p)
+                            crossing=[r['object_id']for r in objects if distance_to_object(p,r)<clearance]
+                            if cost>=253 or crossing:
+                                unsafe=dict(point=p,cost=cost,object_ids=crossing);break
+                        if unsafe:
+                            audit.update(rejected='unsafe_path',first_unsafe=unsafe);continue
+                        length=path_length(points);audit['path_length_m']=length
+                        ranked.append((length,obj['object_id'],target,obj,points))
+                inspect_targets(targets,'ordinary')
+                if (len(ranked)==count_before and self.cfg.get('approach_observer_fallback',False)
+                        and self.bindings is None and obj.get('geometry')=='measured_point'):
+                    inspect_targets(observer_retreat_approaches(obj,self.cfg['planning_radius_m'],
+                        self.cfg['footprint_padding_m'],self.cfg['approach_margin_m']),'observer_retreat')
             result['approach_audit']=audits
             if not ranked:state='UNREACHABLE';return
             ranked=rank_reachable(ranked,parsed['selection'])
