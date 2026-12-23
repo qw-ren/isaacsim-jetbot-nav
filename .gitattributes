@@ -3,3 +3,5 @@ experiments/ppo_native_20261210/source/** -text -whitespace
 experiments/ppo_native_20261221/received/** -text -whitespace
 # Generated plot path formatting is retained with its recorded SHA.
 experiments/**/*.svg -whitespace
+# Recorded CSV exports keep their original CRLF bytes and checksums.
+experiments/**/*.csv -text -whitespace
