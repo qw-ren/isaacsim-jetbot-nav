@@ -1,0 +1,44 @@
+{
+  "files": [
+    {
+      "path": "SEMANTIC_MAPPING_HISTORY_4X.mp4",
+      "bytes": 3613507,
+      "sha256": "100aa5be8d4bc22063507c873832b8a3f8c7c0c360492ce14d707d018f545c2b"
+    },
+    {
+      "path": "SOURCE_MANIFEST.json",
+      "bytes": 47531,
+      "sha256": "3b662b9b4ab010f56d58d89fd3b736aa61f15aa31f23e419dcc72f7a1e363b21"
+    },
+    {
+      "path": "STAGE_01.png",
+      "bytes": 326826,
+      "sha256": "49ad05adee34f7f06dbd83b73c0efb2b5ce9abd581e058f0effdec648c38056b"
+    },
+    {
+      "path": "STAGE_02.png",
+      "bytes": 280386,
+      "sha256": "50c641ff032c8fe2f144511d557e02445ea5f3f14db1de3ded03b36a4d99444e"
+    },
+    {
+      "path": "STAGE_03.png",
+      "bytes": 366895,
+      "sha256": "c3b3e9868b3e93a2b19707b740edefeca2c6ffb600965ec77331e695cfbb5f6e"
+    },
+    {
+      "path": "STAGE_04.png",
+      "bytes": 356719,
+      "sha256": "bea6d7fb6978afbd570bc504cde3b146481f96ae2ab1f40327eabc548b14564d"
+    },
+    {
+      "path": "TIMELINE_AUDIT.jsonl",
+      "bytes": 285509,
+      "sha256": "7a909daa147537ff17ef668b48537cf5bf0d8b0c77622d4d8ab71ff1afe9b8d6"
+    },
+    {
+      "path": "VERIFICATION.json",
+      "bytes": 1391,
+      "sha256": "a2f962bd59c41f92a9fce1f7c8cfb458e5d9a19d1be3861917e48ae5c14576ac"
+    }
+  ]
+}

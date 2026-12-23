@@ -1,0 +1,10 @@
+{
+  "processed": 189,
+  "errors": [],
+  "published_topics": [
+    "/semantic/objects/visual_map"
+  ],
+  "actuator_topics": [],
+  "tf_publisher": false,
+  "navigation_input": true
+}

@@ -1,0 +1,114 @@
+{
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 3970,
+      "sha256": "43ede1bc0db94987719a00c1750c25f26cc85929f28016266f3ec92e4235be70"
+    },
+    {
+      "path": "SEMANTIC_NAVIGATION_RENDERING.md",
+      "bytes": 2886,
+      "sha256": "9f6dba95f46be35ca424d1bf5ad169dadeb5d8615b53b102f5766412e5f3d2e6"
+    },
+    {
+      "path": "generated/MANIFEST.json",
+      "bytes": 1250,
+      "sha256": "e8bf83ced4131126c42832a7c606bb92ed2701bc19fa083340971aeee9b38122"
+    },
+    {
+      "path": "generated/SEMANTIC_MAPPING_HISTORY_4X.mp4",
+      "bytes": 3613507,
+      "sha256": "100aa5be8d4bc22063507c873832b8a3f8c7c0c360492ce14d707d018f545c2b"
+    },
+    {
+      "path": "generated/SOURCE_MANIFEST.json",
+      "bytes": 47531,
+      "sha256": "3b662b9b4ab010f56d58d89fd3b736aa61f15aa31f23e419dcc72f7a1e363b21"
+    },
+    {
+      "path": "generated/STAGE_01.png",
+      "bytes": 326826,
+      "sha256": "49ad05adee34f7f06dbd83b73c0efb2b5ce9abd581e058f0effdec648c38056b"
+    },
+    {
+      "path": "generated/STAGE_02.png",
+      "bytes": 280386,
+      "sha256": "50c641ff032c8fe2f144511d557e02445ea5f3f14db1de3ded03b36a4d99444e"
+    },
+    {
+      "path": "generated/STAGE_03.png",
+      "bytes": 366895,
+      "sha256": "c3b3e9868b3e93a2b19707b740edefeca2c6ffb600965ec77331e695cfbb5f6e"
+    },
+    {
+      "path": "generated/STAGE_04.png",
+      "bytes": 356719,
+      "sha256": "bea6d7fb6978afbd570bc504cde3b146481f96ae2ab1f40327eabc548b14564d"
+    },
+    {
+      "path": "generated/TIMELINE_AUDIT.jsonl",
+      "bytes": 285509,
+      "sha256": "7a909daa147537ff17ef668b48537cf5bf0d8b0c77622d4d8ab71ff1afe9b8d6"
+    },
+    {
+      "path": "generated/VERIFICATION.json",
+      "bytes": 1391,
+      "sha256": "a2f962bd59c41f92a9fce1f7c8cfb458e5d9a19d1be3861917e48ae5c14576ac"
+    },
+    {
+      "path": "native02/MANIFEST.json",
+      "bytes": 1272,
+      "sha256": "2bf83e4f4e5e5cc20d40ca32eab0a49f99b0096e6784a552db00e50729af2792"
+    },
+    {
+      "path": "native02/NAVIGATION_TIMELINE_AUDIT.jsonl",
+      "bytes": 111107,
+      "sha256": "608ce9831fd2daacb366fabe5c7a4e1d3b1b3dc4e234c49dbc27d4908101c928"
+    },
+    {
+      "path": "native02/NAV_STAGE_01.png",
+      "bytes": 382534,
+      "sha256": "89e94cda32191fd1848a60b4a2e574cfe51f7ea07150eab5d3f134a074aa195b"
+    },
+    {
+      "path": "native02/NAV_STAGE_02.png",
+      "bytes": 405608,
+      "sha256": "e887a2c79d710b962d22f3386e1d06317c2781bdaf46c9841a59a66ac748e05b"
+    },
+    {
+      "path": "native02/NAV_STAGE_03.png",
+      "bytes": 450252,
+      "sha256": "b8410a6e9deaaafdb10a786b07549f0521f3d5a71a859040e28cc5f0263569a2"
+    },
+    {
+      "path": "native02/NAV_STAGE_04.png",
+      "bytes": 426749,
+      "sha256": "294f5d6202a116db94118c8e7cf4ce24c560de7e4269ef2ac00c19595866cc85"
+    },
+    {
+      "path": "native02/SEMANTIC_NAVIGATION_4X.mp4",
+      "bytes": 1916285,
+      "sha256": "50e04d7cd27fd0c154a98fd0d1da3beb85df691cbd6da997dc1dd12031e4dee8"
+    },
+    {
+      "path": "native02/SOURCE_MANIFEST.json",
+      "bytes": 31437,
+      "sha256": "a42b41bc9d0cd44ee9e65f291101819600f37d6244f80401bf8ed8be21a98b8d"
+    },
+    {
+      "path": "native02/VERIFICATION.json",
+      "bytes": 2293,
+      "sha256": "8c4a90be0fa3937976ea1ed37724d8eb732aeed6931dbc40cec537beee6c8d0a"
+    },
+    {
+      "path": "render_mapping.py",
+      "bytes": 15831,
+      "sha256": "35be50c8de1c7c57299bbb389a33ed1242c6f69fe815e34864f74da49dace89e"
+    },
+    {
+      "path": "render_semantic_navigation.py",
+      "bytes": 21601,
+      "sha256": "e4d82e23580f17d269d900caeea37cfafa4dc8559a96c7bb6dd22f14d5ea1fcc"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "actual_selected_source": "ppo",
+  "proof": "CASE.navigation.extensions.control_source=ppo; raw records contain policy_proposal; supervisor starts candidate node",
+  "known_stale_field": "ppo_capture/RESULT.json capture_source contains hardcoded Nav2 drives; PPO not selected from earlier recorder version; this text is incorrect for these runs",
+  "truth": "Recorder has no truth subscription. Separate simulation truth_trajectory file, if present, is evaluation-only, never policy input."
+}

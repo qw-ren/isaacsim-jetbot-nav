@@ -1,0 +1,47 @@
+{
+  "contract_id": "jetbot.ppo.native_scan_fraction_v2",
+  "seed": 71,
+  "mask_bank_sha256": "f06e8c2c829dc9cbc02b6bcd93d2f6fd94bfe794cd494a1167e0cfcc058805d3",
+  "mask_run": {
+    "case_id": "ppo_inputs_seed1001_20261208_02",
+    "split": "train_candidate",
+    "geometry": {
+      "angle_min": -3.1415927410125732,
+      "angle_increment": 0.004363323096185923,
+      "range_min": 0.15000000596046448,
+      "range_max": 20.0
+    },
+    "source_raw_sha256": "0f9116d0e528f47361565ce065c84cb507ce46d3adb8171652b8d4b109617a40",
+    "source_aligned_sha256": "719e04c87a4084d8d6c7c95c87d93d2045d51f6fcd689f48df543399f4a97d64",
+    "sensor_source": "native simulated sensor bridge + FAST-LIVO/AMCL; no PhysX truth input",
+    "navigation_succeeded": false,
+    "native_status": 6
+  },
+  "complete_probability": 0.5,
+  "initial_checkpoint_sha256": "92ec05d0085a52a8e02985c39f9dc66149194f2382c9d91b544641534a18eb47",
+  "encoder_sha256": "41363651fe63c47432f8f9a30b1a771cca9721c94d84df09acd4421d672158d2",
+  "policy_sha256": "fdee0619b3123257236bdd844d186ea5150117f3986ace2ca43d577b7732a9b7",
+  "trainer_sha256": "e08a279f2bbffa771b22440dd2f64c889702838437d80549dcbecbe27a655978",
+  "rollout_steps": 256,
+  "training_sensor_mode": "physx_geometry_with_recorded_return_masks",
+  "training_pose": "PhysX only; NOT native estimated feedback",
+  "uses_holdout_for_training": false,
+  "action_training_radius_m": 0.1005,
+  "simulator_wheel_radius_m": 0.10086589826198145,
+  "learning_rates": {
+    "actor": 3e-06,
+    "critic": 3e-05,
+    "logstd": 3e-06
+  },
+  "training_step_seconds": 0.2,
+  "radial_protection_m": 0.4,
+  "model_selection": "complete plus masked development layouts; seed1001 masks only",
+  "native_estimated_feedback_acceptance": "PENDING",
+  "dependencies": {
+    "torch": "2.5.1+cu118",
+    "numpy": "1.26.0",
+    "device": "cuda"
+  },
+  "config_identity_sha256": "997370c7df77e4299045ced2bd16208163e2383837d9ed79b257f5cd786c3189",
+  "requested_steps": 4096
+}

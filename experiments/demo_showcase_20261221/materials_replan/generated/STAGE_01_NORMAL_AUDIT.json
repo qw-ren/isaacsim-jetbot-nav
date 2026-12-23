@@ -1,0 +1,11 @@
+{
+  "animation_stamp": 26.0,
+  "displayed_plan_stamp": 25.889999421,
+  "displayed_feedback_stamp": 25.984998701,
+  "obstacle_visible": false,
+  "obstacle_trigger_stamp": 29.0499993506819,
+  "alternate_route_visible": false,
+  "result_summary": false,
+  "final_result_exact_availability": "unknown; summary-only post-roll",
+  "truth_trajectory_used": false
+}

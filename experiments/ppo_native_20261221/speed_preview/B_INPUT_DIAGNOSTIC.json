@@ -1,0 +1,10 @@
+{
+  "scans_after_sim12": 169,
+  "central_fully_unknown_frames": 71,
+  "front_gap_ge4_frames": 169,
+  "zero_linear_proposals": 1601,
+  "proposals_after_sim12": 1601,
+  "estimated_max_displacement_after_sim12_m": 0.07465210025343089,
+  "obstacle_triggered": false,
+  "scope": "Scan statistics and estimated pose only; actual per-inference visibility mode not logged, no causal attribution beyond code/status evidence."
+}

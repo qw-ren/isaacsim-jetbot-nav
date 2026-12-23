@@ -1,0 +1,14 @@
+# Exploratory training only. val is unused when val=False; no independent validation route exists.
+path: /home/admin/datasets/human_review_export_20261209_v2
+train: images/annotation_pool
+val: images/annotation_pool
+names:
+  0: shelf
+  1: wall
+  2: box
+  3: pallet
+  4: barrier
+  5: cart
+  6: sign
+  7: person
+  8: forklift

@@ -1,0 +1,454 @@
+{
+  "schema_version": "1.6.0",
+  "seed": 2001,
+  "density": "easy",
+  "mode": "A_B_mixed",
+  "layout_version": "1.6.0",
+  "metadata": {
+    "mode": "A_B_mixed",
+    "aisle_pref": 1.4,
+    "num_blocked_aisles": 1,
+    "robot_radius_m": 0.42
+  },
+  "objects": [
+    {
+      "id": "blockage_0001",
+      "class": "blockage",
+      "kind": "B",
+      "asset_key": "box_A",
+      "region": "aisle",
+      "segment": 0,
+      "blockage_aisle": 0,
+      "blockage_station_y": 20.975,
+      "position": [
+        -24.325,
+        20.975,
+        0.0
+      ],
+      "yaw_rad": 0.0,
+      "size": [
+        0.7,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "blockage_0002",
+      "class": "blockage",
+      "kind": "B",
+      "asset_key": "box_B",
+      "region": "aisle",
+      "segment": 0,
+      "blockage_aisle": 0,
+      "blockage_station_y": 20.975,
+      "position": [
+        -23.725,
+        20.975,
+        0.0
+      ],
+      "yaw_rad": 0.0,
+      "size": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "blockage_0003",
+      "class": "blockage",
+      "kind": "B",
+      "asset_key": "box_B",
+      "region": "aisle",
+      "segment": 0,
+      "blockage_aisle": 0,
+      "blockage_station_y": 20.975,
+      "position": [
+        -23.225,
+        20.975,
+        0.0
+      ],
+      "yaw_rad": 0.0,
+      "size": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "blockage_0004",
+      "class": "blockage",
+      "kind": "B",
+      "asset_key": "box_B",
+      "region": "aisle",
+      "segment": 0,
+      "blockage_aisle": 0,
+      "blockage_station_y": 20.975,
+      "position": [
+        -22.725,
+        20.975,
+        0.0
+      ],
+      "yaw_rad": 0.0,
+      "size": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "blockage_0005",
+      "class": "blockage",
+      "kind": "B",
+      "asset_key": "box_B",
+      "region": "aisle",
+      "segment": 0,
+      "blockage_aisle": 0,
+      "blockage_station_y": 20.975,
+      "position": [
+        -22.225,
+        20.975,
+        0.0
+      ],
+      "yaw_rad": 0.0,
+      "size": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "blockage_0006",
+      "class": "blockage",
+      "kind": "B",
+      "asset_key": "box_B",
+      "region": "aisle",
+      "segment": 0,
+      "blockage_aisle": 0,
+      "blockage_station_y": 20.975,
+      "position": [
+        -21.725,
+        20.975,
+        0.0
+      ],
+      "yaw_rad": 0.0,
+      "size": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "blockage_0007",
+      "class": "blockage",
+      "kind": "B",
+      "asset_key": "box_B",
+      "region": "aisle",
+      "segment": 0,
+      "blockage_aisle": 0,
+      "blockage_station_y": 20.975,
+      "position": [
+        -21.225,
+        20.975,
+        0.0
+      ],
+      "yaw_rad": 0.0,
+      "size": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "id": "pallet_0001",
+      "class": "pallet",
+      "asset_key": "pallet_main",
+      "region": "aisle",
+      "segment": 1,
+      "position": [
+        -17.575,
+        21.475,
+        0.0
+      ],
+      "yaw_rad": 0.0,
+      "size": [
+        1.213,
+        0.802,
+        0.143
+      ],
+      "kind": "A"
+    },
+    {
+      "id": "pallet_0003",
+      "class": "pallet",
+      "asset_key": "pallet_prop",
+      "region": "aisle",
+      "segment": 2,
+      "position": [
+        -13.425,
+        9.575,
+        0.0
+      ],
+      "yaw_rad": 0.0,
+      "size": [
+        1.213,
+        1.003,
+        0.211
+      ],
+      "kind": "A"
+    },
+    {
+      "id": "box_0001",
+      "class": "box",
+      "asset_key": "box_A",
+      "region": "aisle",
+      "segment": 3,
+      "position": [
+        -8.825,
+        22.825,
+        0.0
+      ],
+      "yaw_rad": 0.0,
+      "size": [
+        0.7,
+        0.5,
+        0.5
+      ],
+      "kind": "A"
+    },
+    {
+      "id": "box_0002",
+      "class": "box",
+      "asset_key": "box_C",
+      "region": "aisle",
+      "segment": 4,
+      "position": [
+        0.725,
+        22.675,
+        0.0
+      ],
+      "yaw_rad": 0.0,
+      "size": [
+        0.5,
+        0.5,
+        0.25
+      ],
+      "kind": "A"
+    },
+    {
+      "id": "box_0004",
+      "class": "box",
+      "asset_key": "box_A",
+      "region": "aisle",
+      "segment": 5,
+      "position": [
+        -4.125,
+        22.625,
+        0.0
+      ],
+      "yaw_rad": 0.0,
+      "size": [
+        0.7,
+        0.5,
+        0.5
+      ],
+      "kind": "A"
+    },
+    {
+      "id": "box_0006",
+      "class": "box",
+      "asset_key": "box_C",
+      "region": "shelf_edge",
+      "segment": 6,
+      "position": [
+        -6.225,
+        8.075,
+        0.0
+      ],
+      "yaw_rad": 0.0,
+      "size": [
+        0.5,
+        0.5,
+        0.25
+      ],
+      "kind": "A"
+    },
+    {
+      "id": "box_0007",
+      "class": "box",
+      "asset_key": "box_A",
+      "region": "shelf_edge",
+      "segment": 7,
+      "position": [
+        -13.275,
+        27.025,
+        0.0
+      ],
+      "yaw_rad": 0.0,
+      "size": [
+        0.7,
+        0.5,
+        0.5
+      ],
+      "kind": "A"
+    },
+    {
+      "id": "barrier_0001",
+      "class": "barrier",
+      "asset_key": "barrier_wet_sign",
+      "region": "aisle",
+      "segment": 2,
+      "position": [
+        -13.425,
+        19.625,
+        0.0
+      ],
+      "yaw_rad": 0.0,
+      "size": [
+        0.267,
+        0.232,
+        0.644
+      ],
+      "kind": "A"
+    },
+    {
+      "id": "cart_0001",
+      "class": "cart",
+      "asset_key": "dolly",
+      "region": "open",
+      "segment": 12,
+      "position": [
+        -20.525,
+        -15.075,
+        0.0
+      ],
+      "yaw_rad": 0.0,
+      "size": [
+        0.865,
+        1.242,
+        0.495
+      ],
+      "kind": "A"
+    }
+  ],
+  "blockages": [
+    {
+      "ok": true,
+      "aisle": 0,
+      "station_y": 20.975,
+      "span_m": 3.75,
+      "covered_m": 3.7,
+      "left_gap_m": 0.0,
+      "right_gap_m": 0.05,
+      "pieces": 7,
+      "asset": "box_A",
+      "assets": [
+        "box_A",
+        "box_B"
+      ],
+      "piece_size": [
+        0.7,
+        0.5,
+        0.5
+      ],
+      "verify": {
+        "aisle": 0,
+        "before_passable": true,
+        "after_local_passable": false,
+        "global_alternative_exists": true,
+        "legal": true,
+        "problems": [],
+        "ok": true
+      }
+    }
+  ],
+  "blocked_aisles": [
+    0
+  ],
+  "B_requested": 1,
+  "a_stats": {
+    "requested": {
+      "box": 5,
+      "pallet": 2,
+      "barrier": 1,
+      "cart": 1
+    },
+    "placed": {
+      "pallet": 2,
+      "box": 5,
+      "barrier": 1,
+      "cart": 1
+    },
+    "by_region": {
+      "aisle": 6,
+      "shelf_edge": 2,
+      "open": 1
+    },
+    "connectivity_removed": [],
+    "target_total": 9
+  },
+  "aisle_state": {
+    "0": {
+      "passable": false,
+      "was_passable": true,
+      "blocked_by_design": true
+    },
+    "1": {
+      "passable": true,
+      "was_passable": true,
+      "blocked_by_design": false
+    },
+    "2": {
+      "passable": true,
+      "was_passable": true,
+      "blocked_by_design": false
+    },
+    "3": {
+      "passable": true,
+      "was_passable": true,
+      "blocked_by_design": false
+    },
+    "4": {
+      "passable": true,
+      "was_passable": true,
+      "blocked_by_design": false
+    },
+    "5": {
+      "passable": false,
+      "was_passable": false,
+      "blocked_by_design": false
+    }
+  },
+  "global_alternative_after_all": {
+    "0": true
+  },
+  "validation": {
+    "valid": true,
+    "A": {
+      "valid": true,
+      "checks": {
+        "in_bounds": 0,
+        "on_structure": 0,
+        "outside_placeable": 0,
+        "outside_interior": 0,
+        "in_keep_clear": 0,
+        "in_protected": 0,
+        "too_close": 0
+      },
+      "reasons": []
+    },
+    "B_legal": true,
+    "B_sealed_with_alternative": true,
+    "A_B_no_overlap": true,
+    "B_global_after_A": true
+  },
+  "object_count": 16,
+  "counts_by_class": {
+    "box": 5,
+    "pallet": 2,
+    "barrier": 1,
+    "cart": 1,
+    "blockage": 7
+  },
+  "scene_type": "A_B_mixed",
+  "layout_hash": "bde36bccd196b629f53aac304358ed41a1609ab68566b2b4ebf3db484a4d7d0e"
+}

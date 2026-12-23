@@ -1,0 +1,24 @@
+{
+  "counts": {
+    "tf_static": 1,
+    "clock": 1029,
+    "scan": 170,
+    "odom": 896,
+    "tf": 1043,
+    "gate_output": 1763,
+    "policy_proposal": 1323,
+    "gate_input": 1660,
+    "path": 63,
+    "nav2_proposal": 1283
+  },
+  "aligned_samples": 139,
+  "missing_tf_samples": 0,
+  "published_topics": [],
+  "truth_subscriptions": [],
+  "ros_domain_id": "51",
+  "python": "3.10.15",
+  "schema": "jetbot.ppo_capture.v1",
+  "ranges": "original float values; nonfinite null with per-beam invalid_encoding",
+  "capture_source": "actual sensor_bridge ROS topics; selected controller recorded from CASE",
+  "selected_control_source": "ppo"
+}

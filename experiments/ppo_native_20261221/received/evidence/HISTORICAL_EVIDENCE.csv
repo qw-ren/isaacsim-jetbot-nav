@@ -1,0 +1,19 @@
+version,task_suite,observation,successes,trials,notes
+V6.1,legacy_11_task_development,masked,7,11,旧开发集
+V6.1,legacy_11_task_development,complete,8,11,旧开发集
+V6.2,legacy_11_task_development,masked,8,11,旧开发集
+V6.2,legacy_11_task_development,complete,8,11,旧开发集
+V6.2,insertion_5,masked_seed681,5,5,同一训练掩码库来源
+V6.2,insertion_5,complete,5,5,旧专项插箱任务
+V6.3,legacy_11_task_development,masked,8,11,旧开发集
+V6.3,legacy_11_task_development,complete,8,11,旧开发集
+V6.3,insertion_5,masked,5,5,旧专项插箱任务
+V6.4,insertion_5,masked,5,5,旧专项插箱任务
+V6.5,project_ABC,masked_zero,3,3,新正式ABC套件
+V6.5,project_ABC,masked_6000,3,3,新正式ABC套件
+V6.5,project_ABC,complete_zero,3,3,新正式ABC套件
+V6.5,project_ABC,complete_6000,3,3,新正式ABC套件
+V6.7,project_ABC,masked_zero_this_run,2,3,同次运行的masked B碰撞
+V6.7,project_ABC,masked_selected_20000,3,3,严格选中候选
+V6.7,project_ABC,complete_selected_20000,3,3,严格选中候选
+V6.7,project_ABC,alternate_mask_selected_20000,3,3,不同masked序列

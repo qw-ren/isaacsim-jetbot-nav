@@ -1,0 +1,42 @@
+{
+  "localization_source": "/home/liswnux/isaac-go2-ros2/team_export/vision-map-20261216/experiments/jetbot_lio_livo_20261029",
+  "localization_comparison_sha256": "f1fb729b93bd5f307e94ef3e4c1eddb9759ae0881fa5296108e6ed763f667fc3",
+  "contact_sheet": [
+    {
+      "label": "建图过程 · RGB-D与区域积累",
+      "path": "materials_mapping/generated/STAGE_02.png",
+      "sha256": "50c641ff032c8fe2f144511d557e02445ea5f3f14db1de3ded03b36a4d99444e"
+    },
+    {
+      "label": "建图完成 · 29个确认区域",
+      "path": "materials_mapping/generated/STAGE_04.png",
+      "sha256": "bea6d7fb6978afbd570bc504cde3b146481f96ae2ab1f40327eabc548b14564d"
+    },
+    {
+      "label": "多种措辞 · 真实路径预览与执行",
+      "path": "materials_language/runtime02/RUNTIME_LANGUAGE_RESULTS.png",
+      "sha256": "269bbed0558c91568cdbf41fdab5c32553da71e7a682555d21e12c3933fdbf7d"
+    },
+    {
+      "label": "地图重载 · 同次原生导航实录",
+      "path": "materials_mapping/native02/NAV_STAGE_04.png",
+      "sha256": "294f5d6202a116db94118c8e7cf4ce24c560de7e4269ef2ac00c19595866cc85"
+    },
+    {
+      "label": "原始PPO · 新实录绕箱到达",
+      "path": "materials_static_native/ppo/STAGE_02.png",
+      "sha256": "63f857bf60c0b0f5bd9a6e33a3248f2c3ca6d338339d62c5e075533d6cb4799d"
+    },
+    {
+      "label": "动态B · 历史DWB换通道",
+      "path": "materials_replan/generated/STAGE_03_ALTERNATE_AISLE.png",
+      "sha256": "40d58879b66a337c656fbadea39026a712abd3aca74a4658d8847707717de8df"
+    }
+  ],
+  "architecture_sources": [
+    "docs/SEMANTIC_REGION_CLOSED_LOOP_20261216.md",
+    "docs/PERSISTENT_SEMANTIC_MAP_20261216.md",
+    "docs/JETBOT_SCALED_MODULE_HANDOFF_20261029.md",
+    "Current recorded CASE sensor/estimator/navigation/gate contracts; older interface docs treated as history."
+  ]
+}

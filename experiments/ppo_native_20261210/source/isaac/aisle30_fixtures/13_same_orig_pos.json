@@ -1,0 +1,61 @@
+{
+  "id": "13_same_orig_pos",
+  "start": [
+    -12.786601028693259,
+    12.508981098575065,
+    1.768301397853641
+  ],
+  "goal": [
+    -12.937915332672848,
+    19.296081747944726
+  ],
+  "boxes": [
+    [
+      -13.352931912088742,
+      14.372019975744369
+    ],
+    [
+      -13.335991915661413,
+      17.58957862587646
+    ]
+  ],
+  "reference": [
+    [
+      -12.786601028693259,
+      12.508981098575065
+    ],
+    [
+      -12.937915332672848,
+      19.296081747944726
+    ]
+  ],
+  "box_yaws_rad": [
+    0.0,
+    0.0
+  ],
+  "geometry_sha256": "ef36d34277163e927f381f0f4f9dbf5c37303bc76968aaf8a5a326b7d902130c",
+  "box_size_m": [
+    0.7,
+    0.5,
+    0.5
+  ],
+  "include_seeded_obstacles": false,
+  "group": "same",
+  "lane": "orig",
+  "travel_sign": 1,
+  "spacing": "regular",
+  "sampling": {
+    "seed": 973001,
+    "kind": "orig_regular_same",
+    "rejected_before_accept": 1
+  },
+  "validation": {
+    "all_centers_and_endpoints_in_aisle": true,
+    "box_footprints_in_aisle": true,
+    "box_footprints_free": true,
+    "same_aisle_start_goal_connected": true,
+    "planning_radius_m": 0.4,
+    "raster_margin_m": 0.035355339059327376,
+    "connectivity": 4
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "visibility": "blind_slow",
+  "controller": "align_yaw",
+  "fault": null,
+  "inferences": 86,
+  "proposals": 1405,
+  "computation_stamp": 22.389999500000002,
+  "heartbeat_wall_hz": 20.0,
+  "inference_sim_hz": 5.0,
+  "path_max_age_sim_s": 2.0,
+  "wall": 6497.706522878,
+  "checkpoint_sha256": "45632f018e58d9872ef5128d7c20c3109397d39f4622b7042b2f924734f75b1d",
+  "contract_id": "jetbot.ppo.local_v65.314",
+  "experimental_simulation_candidate": true
+}

@@ -1,0 +1,60 @@
+{
+  "source_base_commit": "ade652f",
+  "source_branch": "integration/jetbot-vision-ppo-20261207",
+  "handoff_branch": "handoff/ppo-runtime-20261208",
+  "source_hashes": {
+    "rl/deploy_ppo_policy.py": {
+      "sha256": "71f1019d1bc7a1fd5c25c2befdc68441b991c6efc62de30f7952064e0388d0dc",
+      "matches_last_cloud_timing_run": true
+    },
+    "rl/deployment/ppo_policy_core.py": {
+      "sha256": "92dbd77ddbe4773109e47f043afff68f5b4a062cdf06d55742a7b3b15fbeaa41",
+      "matches_last_cloud_timing_run": true
+    },
+    "rl/deployment/policy_transport.py": {
+      "sha256": "400c87c18c054d18a63daa9afcc573f18cfcb038e2e87305bf438893838fb9f3",
+      "matches_last_cloud_timing_run": true
+    },
+    "isaac_sim/jetbot_fastlivo/sensor_bridge.py": {
+      "sha256": "b803cf76d6fdef43e9c12c90bf7ecb7f2a174c441a7c8d143c03348d0ef7b636",
+      "matches_last_real_sensor09_source": true
+    },
+    "isaac_sim/jetbot_fastlivo/nav_odometry.py": {
+      "sha256": "385a277e601f568a2e76f9a1dadb5cb3472e787940bc072c4ae38b2b153bcf5c",
+      "matches_last_real_sensor09_source": true
+    },
+    "isaac_sim/jetbot_fastlivo/command_mux.py": {
+      "sha256": "a5d10ffa09ee25890eaa04ee9911617b09bcc8a698d0f1d5eca25ba2027e280d",
+      "matches_last_real_sensor09_source": true
+    },
+    "isaac_sim/jetbot_fastlivo/extension_core.py": {
+      "sha256": "10f4d48c6eb56734c505bb26285b0165d6c5e77a8cf885df482992ffa18e448d",
+      "matches_last_real_sensor09_source": true
+    },
+    "isaac_sim/jetbot_fastlivo/velocity_gate.py": {
+      "sha256": "ffd7854d0767fc560c17eecb8b836c573a556fb79a6f44fa52d0752b1a43b2e2",
+      "matches_last_real_sensor09_source": true
+    },
+    "isaac_sim/jetbot_fastlivo/scan_yaw_deskew.py": {
+      "sha256": "05ed5a2e6f6e1eb5c85d89228842fda3c2767705d2088cfed638c36321744962",
+      "matches_last_real_sensor09_source": true
+    },
+    "isaac_sim/jetbot_fastlivo/native_lidar_timing.py": {
+      "sha256": "f9813884656f5a6e2115351c089a807295c25c4f92ce51923a3aa725e3292cb6",
+      "matches_last_real_sensor09_source": true
+    }
+  },
+  "cases": {
+    "CASE_last_synthetic_ppo.json": {
+      "original_sha256": "78322b69bb6bbf7199b84d6e7c20a45e014ecfd0b83cf7128e4728e3892a236b",
+      "scope": "synthetic ROS timing/fault fixture, NOT real sensor route"
+    },
+    "CASE_last_real_sensor_visual09.json": {
+      "original_sha256": "95da98192cccb5edef3d41970717ab3ce9af96e3cf70a0ca8f9174fd8b991d32",
+      "scope": "actual sensor/Nav2 visual09 run; PPO NOT selected"
+    }
+  },
+  "online_cloud_checked_20261208": false,
+  "new_cloud_recording_performed": false,
+  "note": "Last retrieved evidence, not a claim of current live cloud state. Original integration worktree has unrelated uncommitted visual/IO changes excluded from this branch."
+}

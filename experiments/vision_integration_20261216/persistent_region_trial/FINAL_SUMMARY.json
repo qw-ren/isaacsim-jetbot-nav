@@ -1,0 +1,280 @@
+{
+  "survey_passed": true,
+  "reload_error": null,
+  "uses_robot_truth": false,
+  "full_warehouse_coverage": false,
+  "scope": "Two north rack aisles; persistent visual semantic layer on existing navigation prior",
+  "scan_delivery": {
+    "survey01": {
+      "messages": 1012,
+      "max_wall_gap_s": 0.9052380089997314
+    },
+    "survey02": {
+      "messages": 1173,
+      "max_wall_gap_s": 0.7533133179995275
+    },
+    "reload02": {
+      "messages": 74,
+      "max_wall_gap_s": 0.6322767740002746
+    },
+    "reload03": {
+      "messages": 710,
+      "max_wall_gap_s": 0.797495359000095
+    }
+  },
+  "reload_far_preview01": {
+    "state": "DRY_RUN_COMPLETE",
+    "passed": false,
+    "goal": [
+      -12.797411894713033,
+      21.780785459236657,
+      0.6454801451469946
+    ],
+    "native_status": null,
+    "path_length_m": 26.21946671844236,
+    "final_estimated_goal_error_m": 20.307163141096073,
+    "final_estimated_yaw_error_rad": 0.6409037745647771,
+    "disarmed": true,
+    "selected_object": {
+      "object_id": "vision-map:region:surface-map:0029",
+      "class_name": "box",
+      "source": "vision",
+      "geometry": "measured_point",
+      "position_reference": "visible_surface",
+      "identity_scope": "semantic_region",
+      "position_xy": [
+        -10.97612278660192,
+        23.15239254024631
+      ],
+      "observed_from_xy": [
+        -13.05381142871343,
+        21.587691779141434
+      ],
+      "confidence": 0.7193,
+      "position_uncertainty_m": 0.25,
+      "last_seen": 60.469998648,
+      "observation_count": 3,
+      "map_state": "confirmed",
+      "persistence": "stored_region",
+      "observation_session": "region_survey_20261216_02"
+    },
+    "grounding": {
+      "backend": "pretrained_language_planar_selection",
+      "confidence": 0.9926738142967224,
+      "margin": 0.9853476285934448,
+      "slots": {
+        "object_class": "box",
+        "reference_row": 0,
+        "selection": "farthest_euclidean"
+      },
+      "object_id": "vision-map:region:surface-map:0029",
+      "metric": "Euclidean distance to measured visible surface point; not object centre",
+      "state": "SELECTED"
+    }
+  },
+  "reload_near_preview01": {
+    "state": "UNREACHABLE",
+    "passed": false,
+    "goal": null,
+    "native_status": null,
+    "path_length_m": null,
+    "final_estimated_goal_error_m": null,
+    "final_estimated_yaw_error_rad": null,
+    "disarmed": true,
+    "selected_object": null,
+    "grounding": {
+      "backend": "pretrained_language_planar_selection",
+      "confidence": 0.9917441010475159,
+      "margin": 0.9834882616996765,
+      "slots": {
+        "object_class": "box",
+        "reference_row": 0,
+        "selection": "nearest_euclidean"
+      },
+      "object_id": "vision-map:region:surface-map:0083",
+      "metric": "Euclidean distance to measured visible surface point; not object centre",
+      "state": "SELECTED"
+    }
+  },
+  "far_preview03": {
+    "state": "DRY_RUN_COMPLETE",
+    "passed": false,
+    "goal": [
+      -12.797411894713033,
+      21.780785459236657,
+      0.6454801451469946
+    ],
+    "native_status": null,
+    "path_length_m": 26.21946671844236,
+    "final_estimated_goal_error_m": 20.29828928096253,
+    "final_estimated_yaw_error_rad": 0.6414969843345332,
+    "disarmed": true,
+    "selected_object": {
+      "object_id": "vision-map:region:surface-map:0029",
+      "class_name": "box",
+      "source": "vision",
+      "geometry": "measured_point",
+      "position_reference": "visible_surface",
+      "identity_scope": "semantic_region",
+      "position_xy": [
+        -10.97612278660192,
+        23.15239254024631
+      ],
+      "observed_from_xy": [
+        -13.05381142871343,
+        21.587691779141434
+      ],
+      "confidence": 0.7193,
+      "position_uncertainty_m": 0.25,
+      "last_seen": 60.469998648,
+      "observation_count": 3,
+      "map_state": "confirmed",
+      "persistence": "stored_region",
+      "observation_session": "region_survey_20261216_02"
+    },
+    "grounding": {
+      "backend": "pretrained_language_planar_selection",
+      "confidence": 0.9926738142967224,
+      "margin": 0.9853476285934448,
+      "slots": {
+        "object_class": "box",
+        "reference_row": 0,
+        "selection": "farthest_euclidean"
+      },
+      "object_id": "vision-map:region:surface-map:0029",
+      "metric": "Euclidean distance to measured visible surface point; not object centre",
+      "state": "SELECTED"
+    }
+  },
+  "far_execute03": {
+    "state": "SUCCEEDED",
+    "passed": true,
+    "goal": [
+      -12.797411894713033,
+      21.780785459236657,
+      0.6454801451469946
+    ],
+    "native_status": 4,
+    "path_length_m": 26.21946671844236,
+    "final_estimated_goal_error_m": 0.04077918715632177,
+    "final_estimated_yaw_error_rad": 0.049850464833190666,
+    "disarmed": true,
+    "selected_object": {
+      "object_id": "vision-map:region:surface-map:0029",
+      "class_name": "box",
+      "source": "vision",
+      "geometry": "measured_point",
+      "position_reference": "visible_surface",
+      "identity_scope": "semantic_region",
+      "position_xy": [
+        -10.97612278660192,
+        23.15239254024631
+      ],
+      "observed_from_xy": [
+        -13.05381142871343,
+        21.587691779141434
+      ],
+      "confidence": 0.7193,
+      "position_uncertainty_m": 0.25,
+      "last_seen": 60.469998648,
+      "observation_count": 3,
+      "map_state": "confirmed",
+      "persistence": "stored_region",
+      "observation_session": "region_survey_20261216_02"
+    },
+    "grounding": {
+      "backend": "pretrained_language_planar_selection",
+      "confidence": 0.9926738142967224,
+      "margin": 0.9853476285934448,
+      "slots": {
+        "object_class": "box",
+        "reference_row": 0,
+        "selection": "farthest_euclidean"
+      },
+      "object_id": "vision-map:region:surface-map:0029",
+      "metric": "Euclidean distance to measured visible surface point; not object centre",
+      "state": "SELECTED"
+    }
+  },
+  "reload_mapper": {
+    "processed": 0,
+    "errors": [],
+    "published_topics": [
+      "/semantic/objects/visual_map"
+    ],
+    "actuator_topics": [],
+    "tf_publisher": false,
+    "navigation_input": true,
+    "persistent_regions": true,
+    "loaded_from": "/home/admin/jetbot-warehouse/vision_map_20261216_01/persistent02/survey_map",
+    "max_observation_hz": 2.0,
+    "throttled_frames": 0
+  },
+  "reload_integrity": {
+    "geometry_and_appearance_equal": true,
+    "ids_anchors_observations_equal": true,
+    "arrays": 182,
+    "source_hypotheses": 91,
+    "new_detector_log_exists": false
+  },
+  "active_simulation_or_semantic_processes": [],
+  "survey_coverage": {
+    "region_count": 29,
+    "tentative_count": 62,
+    "by_class": {
+      "box": 29,
+      "pallet": 0,
+      "barrier": 0,
+      "sign": 0
+    },
+    "estimated_path_m": 76.78406681470639,
+    "estimated_start": [
+      -0.002708735505689397,
+      5.999950749832019
+    ],
+    "estimated_end": [
+      -0.028710020936546524,
+      5.98326562270153
+    ],
+    "physical_object_count": false,
+    "uses_truth": false,
+    "estimated_trace_source": "native action feedback",
+    "task_id": null
+  },
+  "camera_contracts": {
+    "survey01": {
+      "width": 320,
+      "height": 240
+    },
+    "survey02": {
+      "width": 320,
+      "height": 240
+    },
+    "reload02": {
+      "width": 320,
+      "height": 240
+    },
+    "reload03": {
+      "width": 320,
+      "height": 240
+    }
+  },
+  "candidate_sha256": "e076a11e921f7b9a5286a29718019c4858dcaa44c5fe1de36f5dcd7c84d7bce1",
+  "unchanged_safety_sources": {
+    "sensor_bridge.py": {
+      "sha256": "b803cf76d6fdef43e9c12c90bf7ecb7f2a174c441a7c8d143c03348d0ef7b636",
+      "all_equal": true,
+      "cases": 4
+    },
+    "velocity_gate.py": {
+      "sha256": "ffd7854d0767fc560c17eecb8b836c573a556fb79a6f44fa52d0752b1a43b2e2",
+      "all_equal": true,
+      "cases": 4
+    },
+    "nav_odometry.py": {
+      "sha256": "385a277e601f568a2e76f9a1dadb5cb3472e787940bc072c4ae38b2b153bcf5c",
+      "all_equal": true,
+      "cases": 4
+    }
+  }
+}

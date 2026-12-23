@@ -1,0 +1,13 @@
+{
+  "native_status": 4,
+  "ordinary_rejected": 8,
+  "fallback_accepted": 3,
+  "goal": [
+    -5.072939882082363,
+    7.327807805321289,
+    0.6278682570201598
+  ],
+  "surface_standoff_m": 4.905634468455791,
+  "estimated_goal_error_m": 0.026669897241956262,
+  "scope": "Navigation to a safe observation viewpoint, not close-range object approach or box localization accuracy."
+}

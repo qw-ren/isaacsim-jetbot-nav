@@ -1,0 +1,74 @@
+[
+  {
+    "case": "ppo_native_StaticRaw_20261221_01",
+    "path": "CASE.json",
+    "bytes": 5296,
+    "sha256": "56f82733061b135fe7b97631b05573b11d97bb95f788533ecd15bf410cf98c63"
+  },
+  {
+    "case": "ppo_native_StaticRaw_20261221_01",
+    "path": "NAVIGATION_RESULT.json",
+    "bytes": 1413,
+    "sha256": "e38fd4c815189ceaaeb8e2d4d3e194d77770696a51b985f50c4a00fbe6ba64c8"
+  },
+  {
+    "case": "ppo_native_StaticRaw_20261221_01",
+    "path": "GATE_RESULT.json",
+    "bytes": 164,
+    "sha256": "22af8e8277a55d0de72da0e86d14564d76ac28418e4cbf33a06d0e3813752d76"
+  },
+  {
+    "case": "ppo_native_StaticRaw_20261221_01",
+    "path": "gate_states.jsonl",
+    "bytes": 854751,
+    "sha256": "d9adc92da504b70e122d301e04d883017b28c419270294e6d7f5d209236f64eb"
+  },
+  {
+    "case": "ppo_native_StaticRaw_20261221_01",
+    "path": "navigation_feedback.jsonl",
+    "bytes": 988160,
+    "sha256": "9f43e818be987e0ec8c39909ed14dbe9c354ca724a8854eb63f5dee8c6fae169"
+  },
+  {
+    "case": "ppo_native_StaticRaw_20261221_01",
+    "path": "obstacle_events.jsonl",
+    "bytes": 888,
+    "sha256": "7da297f6ed3a05c02bd3f39a8c7ca440adc15acb37fffe6cfb22a4e0c74b58f7"
+  },
+  {
+    "case": "ppo_native_StaticDWB_20261221_01",
+    "path": "CASE.json",
+    "bytes": 5021,
+    "sha256": "69e1efce3dd0914e6ae148809baa02545e2ac10eb31eeff0b1144b19fb653163"
+  },
+  {
+    "case": "ppo_native_StaticDWB_20261221_01",
+    "path": "NAVIGATION_RESULT.json",
+    "bytes": 1363,
+    "sha256": "3a2e81b900cac2273433dec317ab2a5996d83b7d02c4e36b83d20b260910cd7d"
+  },
+  {
+    "case": "ppo_native_StaticDWB_20261221_01",
+    "path": "GATE_RESULT.json",
+    "bytes": 164,
+    "sha256": "22af8e8277a55d0de72da0e86d14564d76ac28418e4cbf33a06d0e3813752d76"
+  },
+  {
+    "case": "ppo_native_StaticDWB_20261221_01",
+    "path": "gate_states.jsonl",
+    "bytes": 1685291,
+    "sha256": "cd5d718c24014bd1a4bacd67422aa721be8bd48874d29a502a71a3b9cbef46fd"
+  },
+  {
+    "case": "ppo_native_StaticDWB_20261221_01",
+    "path": "navigation_feedback.jsonl",
+    "bytes": 1991287,
+    "sha256": "a1c859352b1e6d66d1cec023a4a002264daafec830b4bcffda331355903fab2e"
+  },
+  {
+    "case": "ppo_native_StaticDWB_20261221_01",
+    "path": "obstacle_events.jsonl",
+    "bytes": 888,
+    "sha256": "7da297f6ed3a05c02bd3f39a8c7ca440adc15acb37fffe6cfb22a4e0c74b58f7"
+  }
+]

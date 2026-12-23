@@ -1,0 +1,133 @@
+{
+  "invalid_seed1001": {
+    "passed": false,
+    "radius_m": 0.41,
+    "points": [
+      {
+        "name": "declared_spawn",
+        "xy": [
+          0.0,
+          6.0
+        ],
+        "inside_raster": true,
+        "pixel": 254,
+        "prior_clearance_m": 2.2,
+        "component": 2
+      },
+      {
+        "name": "goal_0",
+        "xy": [
+          4.5,
+          12
+        ],
+        "inside_raster": true,
+        "pixel": 0,
+        "prior_clearance_m": 0.0,
+        "component": 0
+      }
+    ],
+    "scope": "CAD prior only; generated props deliberately excluded from prior and handled online; native planner/costmaps/guards remain mandatory",
+    "controller_failure": false
+  },
+  "invalid_original_seed3001": {
+    "passed": false,
+    "radius_m": 0.41,
+    "points": [
+      {
+        "name": "declared_spawn",
+        "xy": [
+          0.0,
+          6.0
+        ],
+        "inside_raster": true,
+        "pixel": 254,
+        "prior_clearance_m": 2.2,
+        "component": 2
+      },
+      {
+        "name": "goal_0",
+        "xy": [
+          0,
+          12
+        ],
+        "inside_raster": true,
+        "pixel": 254,
+        "prior_clearance_m": 0.05,
+        "component": 0
+      }
+    ],
+    "scope": "CAD prior only; generated props deliberately excluded from prior and handled online; native planner/costmaps/guards remain mandatory",
+    "controller_failure": false
+  },
+  "corrected_aisle_route": {
+    "passed": true,
+    "radius_m": 0.41,
+    "points": [
+      {
+        "name": "declared_spawn",
+        "xy": [
+          0.0,
+          6.0
+        ],
+        "inside_raster": true,
+        "pixel": 254,
+        "prior_clearance_m": 2.2,
+        "component": 2
+      },
+      {
+        "name": "goal_0",
+        "xy": [
+          -8.1,
+          7
+        ],
+        "inside_raster": true,
+        "pixel": 254,
+        "prior_clearance_m": 2.5455844122715714,
+        "component": 2
+      },
+      {
+        "name": "goal_1",
+        "xy": [
+          -8.1,
+          22
+        ],
+        "inside_raster": true,
+        "pixel": 254,
+        "prior_clearance_m": 1.8,
+        "component": 2
+      }
+    ],
+    "scope": "CAD prior only; generated props deliberately excluded from prior and handled online; native planner/costmaps/guards remain mandatory",
+    "controller_failure": false
+  },
+  "passed_static_carton_route": {
+    "passed": true,
+    "radius_m": 0.41,
+    "points": [
+      {
+        "name": "declared_spawn",
+        "xy": [
+          0.0,
+          6.0
+        ],
+        "inside_raster": true,
+        "pixel": 254,
+        "prior_clearance_m": 2.2,
+        "component": 2
+      },
+      {
+        "name": "goal_0",
+        "xy": [
+          4.5,
+          6
+        ],
+        "inside_raster": true,
+        "pixel": 254,
+        "prior_clearance_m": 0.8,
+        "component": 2
+      }
+    ],
+    "scope": "CAD prior only; generated props deliberately excluded from prior and handled online; native planner/costmaps/guards remain mandatory",
+    "controller_failure": false
+  }
+}

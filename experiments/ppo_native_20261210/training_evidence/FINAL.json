@@ -1,0 +1,12 @@
+{
+  "ppo_steps": 4096,
+  "masked_actor_steps": 1270,
+  "best_source": "native_mask_ppo_step_1792",
+  "best_candidate_exists": true,
+  "scope": "Actual PPO transitions in Isaac PhysX with recorded return masks; native ROS acceptance pending",
+  "qualification": "NOT accepted for full native sensor navigation",
+  "models": {
+    "best_native_policy.pt": "1951372b935e8932083704b964c2d3daedb6b02cef202aacd77a31a8677a13a1",
+    "last_native_policy.pt": "47e971c2d79a6bd147d2ea1c7de83076a32966a6e6c3463f2493cb60235f4923"
+  }
+}

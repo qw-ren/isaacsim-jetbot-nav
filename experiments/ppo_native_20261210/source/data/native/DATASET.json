@@ -1,0 +1,56 @@
+{
+  "verified_manifest_files": 552,
+  "contract_id": "jetbot.ppo.native_scan_fraction_v2",
+  "runs": [
+    {
+      "case_id": "ppo_inputs_seed1001_20261208_02",
+      "split": "train_candidate",
+      "geometry": {
+        "angle_min": -3.1415927410125732,
+        "angle_increment": 0.004363323096185923,
+        "range_min": 0.15000000596046448,
+        "range_max": 20.0
+      },
+      "source_raw_sha256": "0f9116d0e528f47361565ce065c84cb507ce46d3adb8171652b8d4b109617a40",
+      "source_aligned_sha256": "719e04c87a4084d8d6c7c95c87d93d2045d51f6fcd689f48df543399f4a97d64",
+      "sensor_source": "native simulated sensor bridge + FAST-LIVO/AMCL; no PhysX truth input",
+      "navigation_succeeded": false,
+      "native_status": 6,
+      "scans": 307,
+      "aligned": 274,
+      "v1_known_min": 25,
+      "v1_known_max": 49,
+      "v2_observed_min": 33,
+      "v2_observed_max": 52,
+      "ray_fraction_min": 0.39652777777777776,
+      "ray_fraction_max": 0.7,
+      "frames_with_partial_close_return": 0,
+      "incomplete_frames": 307
+    },
+    {
+      "case_id": "ppo_inputs_seed2001_20261208_02",
+      "split": "holdout",
+      "geometry": {
+        "angle_min": -3.1415927410125732,
+        "angle_increment": 0.004363323096185923,
+        "range_min": 0.15000000596046448,
+        "range_max": 20.0
+      },
+      "source_raw_sha256": "c131e79339676ca4a0343993b18d537c63c44e8340545c82fdcff61fd8d5767e",
+      "source_aligned_sha256": "aa211125342024b6c447593bdfa23d69ee314764fc82e9c558b4f41075abe6e7",
+      "sensor_source": "native simulated sensor bridge + FAST-LIVO/AMCL; no PhysX truth input",
+      "navigation_succeeded": false,
+      "native_status": 6,
+      "scans": 326,
+      "aligned": 298,
+      "v1_known_min": 22,
+      "v1_known_max": 49,
+      "v2_observed_min": 32,
+      "v2_observed_max": 52,
+      "ray_fraction_min": 0.39652777777777776,
+      "ray_fraction_max": 0.7,
+      "frames_with_partial_close_return": 0,
+      "incomplete_frames": 326
+    }
+  ]
+}

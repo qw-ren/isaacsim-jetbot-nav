@@ -1,0 +1,32 @@
+{
+  "case": "ppo_native_VideoBDWB_20261223_01",
+  "native_status": 4,
+  "passed": true,
+  "estimated_goal_error_m": 0.04009657876037336,
+  "trigger_sim": 30.149999326094985,
+  "first_alternate_plan_sim": 30.549999317,
+  "publication_delta_sim_s": 0.39999999090501603,
+  "delta_scope": "Path publication only; not end-to-end response latency.",
+  "clip_start_sim": 3.764999866,
+  "clip_end_sim": 87.205001831,
+  "frames": 270,
+  "seconds": 22.5,
+  "fps": 12,
+  "speed": 4,
+  "postroll_result_summary_s": 1.5,
+  "source_capture_size": [
+    640,
+    360
+  ],
+  "size": [
+    1600,
+    900
+  ],
+  "codec": "H264 avc1",
+  "same_case_observer": true,
+  "no_future_frames": true,
+  "no_truth_trajectory": true,
+  "gate_fault": null,
+  "shutdown_zero_published": true,
+  "full_decode_passed": true
+}

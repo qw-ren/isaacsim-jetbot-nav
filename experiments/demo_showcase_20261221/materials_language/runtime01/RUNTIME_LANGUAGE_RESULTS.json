@@ -1,0 +1,457 @@
+{
+  "schema_version": 1,
+  "case_id": "demo_semantic_phrases_20261222_01",
+  "source": "actual semantic-manager artifacts",
+  "offline_probe_substituted": false,
+  "missing_task_ids": [],
+  "previews": [
+    {
+      "task_id": "preview_near_colloquial",
+      "collected": true,
+      "text": "带我去最近的箱子",
+      "request_dry_run": true,
+      "preview_task_id": null,
+      "manager_state": "DRY_RUN_COMPLETE",
+      "grounding_state": "SELECTED",
+      "grounding_object_id": "vision-map:region:surface-map:0083",
+      "selected_object_id": "vision-map:region:surface-map:0083",
+      "slots": {
+        "object_class": "box",
+        "reference_row": 0,
+        "selection": "nearest_euclidean"
+      },
+      "goal": [
+        -5.072939882082363,
+        7.327807805321289,
+        0.6278682570201598
+      ],
+      "path_length_m": 5.279927380169163,
+      "planned_path_points": 210,
+      "accepted_approach_count": 3,
+      "chosen_approach_accepted": true,
+      "costmap_frame_id": "map",
+      "costmap_source": {
+        "path": "query_costmap_preview_near_colloquial.json",
+        "bytes": 8685230,
+        "sha256": "be12a6fb853838998b4d2bca06fe8fb52f1422fb74631dc07a15b99675ca9d13"
+      },
+      "preview_path_verified": true,
+      "execution_verified": false,
+      "passed_field": false,
+      "native_status": null,
+      "disarmed": true,
+      "gate_fault_known": false,
+      "gate_fault": null,
+      "final_estimated_goal_error_m": 5.227947855995046,
+      "final_estimated_yaw_error_rad": 0.6234504924065278,
+      "error": null,
+      "reason": null,
+      "source": {
+        "path": "semantic_tasks/preview_near_colloquial.json",
+        "bytes": 84419,
+        "sha256": "f08cdd3bdd83c75a5143d0e8899f21fff9cfe17764ad2095a860274f424c3002"
+      },
+      "label": "最近 · 口语表达",
+      "expected_selection": "nearest_euclidean",
+      "selection_matches_expected": true
+    },
+    {
+      "task_id": "preview_near_paperbox",
+      "collected": true,
+      "text": "导航到最近的纸箱",
+      "request_dry_run": true,
+      "preview_task_id": null,
+      "manager_state": "DRY_RUN_COMPLETE",
+      "grounding_state": "SELECTED",
+      "grounding_object_id": "vision-map:region:surface-map:0083",
+      "selected_object_id": "vision-map:region:surface-map:0083",
+      "slots": {
+        "object_class": "box",
+        "reference_row": 0,
+        "selection": "nearest_euclidean"
+      },
+      "goal": [
+        -5.072939882082363,
+        7.327807805321289,
+        0.6278682570201598
+      ],
+      "path_length_m": 5.279927380169163,
+      "planned_path_points": 210,
+      "accepted_approach_count": 3,
+      "chosen_approach_accepted": true,
+      "costmap_frame_id": "map",
+      "costmap_source": {
+        "path": "query_costmap_preview_near_paperbox.json",
+        "bytes": 8685230,
+        "sha256": "be12a6fb853838998b4d2bca06fe8fb52f1422fb74631dc07a15b99675ca9d13"
+      },
+      "preview_path_verified": true,
+      "execution_verified": false,
+      "passed_field": false,
+      "native_status": null,
+      "disarmed": true,
+      "gate_fault_known": false,
+      "gate_fault": null,
+      "final_estimated_goal_error_m": 5.2267682447638855,
+      "final_estimated_yaw_error_rad": 0.6233400007446558,
+      "error": null,
+      "reason": null,
+      "source": {
+        "path": "semantic_tasks/preview_near_paperbox.json",
+        "bytes": 84413,
+        "sha256": "fbcbdf254f11b79b56fca21b904ea72e428881164cb02853f7549cafe87a565f"
+      },
+      "label": "最近 · 纸箱同义词",
+      "expected_selection": "nearest_euclidean",
+      "selection_matches_expected": true
+    },
+    {
+      "task_id": "preview_far_polite",
+      "collected": true,
+      "text": "请到离我最远的箱子旁边",
+      "request_dry_run": true,
+      "preview_task_id": null,
+      "manager_state": "DRY_RUN_COMPLETE",
+      "grounding_state": "SELECTED",
+      "grounding_object_id": "vision-map:region:surface-map:0029",
+      "selected_object_id": "vision-map:region:surface-map:0029",
+      "slots": {
+        "object_class": "box",
+        "reference_row": 0,
+        "selection": "farthest_euclidean"
+      },
+      "goal": [
+        -12.797411894713033,
+        21.780785459236657,
+        0.6454801451469946
+      ],
+      "path_length_m": 26.21946671844236,
+      "planned_path_points": 1048,
+      "accepted_approach_count": 6,
+      "chosen_approach_accepted": true,
+      "costmap_frame_id": "map",
+      "costmap_source": {
+        "path": "query_costmap_preview_far_polite.json",
+        "bytes": 8685230,
+        "sha256": "be12a6fb853838998b4d2bca06fe8fb52f1422fb74631dc07a15b99675ca9d13"
+      },
+      "preview_path_verified": true,
+      "execution_verified": false,
+      "passed_field": false,
+      "native_status": null,
+      "disarmed": true,
+      "gate_fault_known": false,
+      "gate_fault": null,
+      "final_estimated_goal_error_m": 20.303605476285423,
+      "final_estimated_yaw_error_rad": 0.6406069274205785,
+      "error": null,
+      "reason": null,
+      "source": {
+        "path": "semantic_tasks/preview_far_polite.json",
+        "bytes": 122093,
+        "sha256": "f1b96349b416a610af69a733718c2d8d22c88f41fe720041599772e48a7995e6"
+      },
+      "label": "最远 · 礼貌表达",
+      "expected_selection": "farthest_euclidean",
+      "selection_matches_expected": true
+    },
+    {
+      "task_id": "preview_ambiguous",
+      "collected": true,
+      "text": "去箱子那里",
+      "request_dry_run": true,
+      "preview_task_id": null,
+      "manager_state": "AMBIGUOUS",
+      "grounding_state": "AMBIGUOUS",
+      "grounding_object_id": null,
+      "selected_object_id": null,
+      "slots": {
+        "object_class": "box",
+        "reference_row": 0,
+        "selection": "unique"
+      },
+      "goal": null,
+      "path_length_m": null,
+      "planned_path_points": 0,
+      "accepted_approach_count": 0,
+      "chosen_approach_accepted": false,
+      "costmap_frame_id": null,
+      "costmap_source": null,
+      "preview_path_verified": false,
+      "execution_verified": false,
+      "passed_field": false,
+      "native_status": null,
+      "disarmed": true,
+      "gate_fault_known": false,
+      "gate_fault": null,
+      "final_estimated_goal_error_m": null,
+      "final_estimated_yaw_error_rad": null,
+      "error": null,
+      "reason": null,
+      "source": {
+        "path": "semantic_tasks/preview_ambiguous.json",
+        "bytes": 1019,
+        "sha256": "6318918c856020dffce039a736861dafa83ce85a83ddaf305e2a5247a2a7813f"
+      },
+      "label": "无最近 / 最远条件",
+      "expected_selection": null,
+      "selection_matches_expected": true
+    },
+    {
+      "task_id": "preview_negative",
+      "collected": true,
+      "text": "不要去箱子那里",
+      "request_dry_run": true,
+      "preview_task_id": null,
+      "manager_state": "NOT_FOUND",
+      "grounding_state": "NOT_FOUND",
+      "grounding_object_id": null,
+      "selected_object_id": null,
+      "slots": {
+        "object_class": "box",
+        "reference_row": 0,
+        "selection": "unique"
+      },
+      "goal": null,
+      "path_length_m": null,
+      "planned_path_points": 0,
+      "accepted_approach_count": 0,
+      "chosen_approach_accepted": false,
+      "costmap_frame_id": null,
+      "costmap_source": null,
+      "preview_path_verified": false,
+      "execution_verified": false,
+      "passed_field": false,
+      "native_status": null,
+      "disarmed": true,
+      "gate_fault_known": false,
+      "gate_fault": null,
+      "final_estimated_goal_error_m": null,
+      "final_estimated_yaw_error_rad": null,
+      "error": null,
+      "reason": null,
+      "source": {
+        "path": "semantic_tasks/preview_negative.json",
+        "bytes": 1024,
+        "sha256": "0c39ed662df0881fd04bf282a4e18830ba6898a4b451ddd9e33e8cb882f1431b"
+      },
+      "label": "否定，不导航",
+      "expected_selection": null,
+      "selection_matches_expected": true
+    },
+    {
+      "task_id": "preview_unsupported",
+      "collected": true,
+      "text": "去找叉车",
+      "request_dry_run": true,
+      "preview_task_id": null,
+      "manager_state": "NOT_FOUND",
+      "grounding_state": "NOT_FOUND",
+      "grounding_object_id": null,
+      "selected_object_id": null,
+      "slots": {
+        "object_class": "unsupported",
+        "reference_row": 0,
+        "selection": "unique"
+      },
+      "goal": null,
+      "path_length_m": null,
+      "planned_path_points": 0,
+      "accepted_approach_count": 0,
+      "chosen_approach_accepted": false,
+      "costmap_frame_id": null,
+      "costmap_source": null,
+      "preview_path_verified": false,
+      "execution_verified": false,
+      "passed_field": false,
+      "native_status": null,
+      "disarmed": true,
+      "gate_fault_known": false,
+      "gate_fault": null,
+      "final_estimated_goal_error_m": null,
+      "final_estimated_yaw_error_rad": null,
+      "error": null,
+      "reason": null,
+      "source": {
+        "path": "semantic_tasks/preview_unsupported.json",
+        "bytes": 1033,
+        "sha256": "74cf7756b4825391a1e8815bb7be3624c27ad34cb32aee5e80c91d3610432cd8"
+      },
+      "label": "不支持的目标类别",
+      "expected_selection": null,
+      "selection_matches_expected": true
+    },
+    {
+      "task_id": "preview_reference",
+      "collected": true,
+      "text": "去第二排货架旁边的箱子",
+      "request_dry_run": true,
+      "preview_task_id": null,
+      "manager_state": "REFERENCE_NOT_FOUND",
+      "grounding_state": "REFERENCE_NOT_FOUND",
+      "grounding_object_id": null,
+      "selected_object_id": null,
+      "slots": {
+        "object_class": "box",
+        "reference_row": 2,
+        "selection": "unique"
+      },
+      "goal": null,
+      "path_length_m": null,
+      "planned_path_points": 0,
+      "accepted_approach_count": 0,
+      "chosen_approach_accepted": false,
+      "costmap_frame_id": null,
+      "costmap_source": null,
+      "preview_path_verified": false,
+      "execution_verified": false,
+      "passed_field": false,
+      "native_status": null,
+      "disarmed": true,
+      "gate_fault_known": false,
+      "gate_fault": null,
+      "final_estimated_goal_error_m": null,
+      "final_estimated_yaw_error_rad": null,
+      "error": null,
+      "reason": null,
+      "source": {
+        "path": "semantic_tasks/preview_reference.json",
+        "bytes": 1121,
+        "sha256": "a813708ec0b833e400ab5b0ac2ff3578a44a0886706126ddad1505046231b2ce"
+      },
+      "label": "未建立的货架排号",
+      "expected_selection": null,
+      "selection_matches_expected": true
+    },
+    {
+      "task_id": "preview_far_heap",
+      "collected": true,
+      "text": "去离我最远的那堆箱子",
+      "request_dry_run": true,
+      "preview_task_id": null,
+      "manager_state": "DRY_RUN_COMPLETE",
+      "grounding_state": "SELECTED",
+      "grounding_object_id": "vision-map:region:surface-map:0029",
+      "selected_object_id": "vision-map:region:surface-map:0029",
+      "slots": {
+        "object_class": "box",
+        "reference_row": 0,
+        "selection": "farthest_euclidean"
+      },
+      "goal": [
+        -12.797411894713033,
+        21.780785459236657,
+        0.6454801451469946
+      ],
+      "path_length_m": 26.21946671844236,
+      "planned_path_points": 1048,
+      "accepted_approach_count": 6,
+      "chosen_approach_accepted": true,
+      "costmap_frame_id": "map",
+      "costmap_source": {
+        "path": "query_costmap_preview_far_heap.json",
+        "bytes": 8685230,
+        "sha256": "be12a6fb853838998b4d2bca06fe8fb52f1422fb74631dc07a15b99675ca9d13"
+      },
+      "preview_path_verified": true,
+      "execution_verified": false,
+      "passed_field": false,
+      "native_status": null,
+      "disarmed": true,
+      "gate_fault_known": false,
+      "gate_fault": null,
+      "final_estimated_goal_error_m": 20.30185811507551,
+      "final_estimated_yaw_error_rad": 0.6398940819729879,
+      "error": null,
+      "reason": null,
+      "source": {
+        "path": "semantic_tasks/preview_far_heap.json",
+        "bytes": 122089,
+        "sha256": "3389f1c138395b13ca95e99e0f4a3e3e3e63ca491128de59f92c09faf196642f"
+      },
+      "label": "最远 · 箱堆表达",
+      "expected_selection": "farthest_euclidean",
+      "selection_matches_expected": true
+    }
+  ],
+  "execution": {
+    "task_id": "execute_far_heap",
+    "collected": true,
+    "text": "去离我最远的那堆箱子",
+    "request_dry_run": false,
+    "preview_task_id": "preview_far_heap",
+    "manager_state": "FAILED",
+    "grounding_state": "SELECTED",
+    "grounding_object_id": "vision-map:region:surface-map:0029",
+    "selected_object_id": "vision-map:region:surface-map:0029",
+    "slots": {
+      "object_class": "box",
+      "reference_row": 0,
+      "selection": "farthest_euclidean"
+    },
+    "goal": [
+      -12.797411894713033,
+      21.780785459236657,
+      0.6454801451469946
+    ],
+    "path_length_m": 26.21946671844236,
+    "planned_path_points": 1048,
+    "accepted_approach_count": 6,
+    "chosen_approach_accepted": true,
+    "costmap_frame_id": "map",
+    "costmap_source": {
+      "path": "query_costmap_execute_far_heap.json",
+      "bytes": 8685230,
+      "sha256": "be12a6fb853838998b4d2bca06fe8fb52f1422fb74631dc07a15b99675ca9d13"
+    },
+    "preview_path_verified": false,
+    "execution_verified": false,
+    "passed_field": false,
+    "native_status": null,
+    "disarmed": true,
+    "gate_fault_known": false,
+    "gate_fault": null,
+    "final_estimated_goal_error_m": 20.30185811507551,
+    "final_estimated_yaw_error_rad": 0.6398940819729879,
+    "error": "RuntimeError('Gate refused enable: ODOM_TIMEOUT')",
+    "reason": null,
+    "source": {
+      "path": "semantic_tasks/execute_far_heap.json",
+      "bytes": 122353,
+      "sha256": "fe507b401413f5f9e651f6657bce1f7e4174cee8339c509cc80ddfe44884d5fc"
+    }
+  },
+  "groups": {
+    "nearest_euclidean": {
+      "expected_requests": 2,
+      "collected_requests": 2,
+      "selected_ids": [
+        "vision-map:region:surface-map:0083"
+      ],
+      "all_selected_same_region": true,
+      "all_preview_paths_verified": true
+    },
+    "farthest_euclidean": {
+      "expected_requests": 2,
+      "collected_requests": 2,
+      "selected_ids": [
+        "vision-map:region:surface-map:0029"
+      ],
+      "all_selected_same_region": true,
+      "all_preview_paths_verified": true
+    }
+  },
+  "far_heap_preview_to_execution_same_region": true,
+  "full_far_heap_chain_verified": false,
+  "caveats": [
+    "Preview passed=false is the manager default; inspect DRY_RUN_COMPLETE plus real audit/path instead",
+    "Selected region identity does not certify physical single-box identity",
+    "Final goal error is estimated localization convergence, not truth localization accuracy",
+    "A bounded native simulation example set is not statistical language generalization"
+  ],
+  "case_source": {
+    "path": "CASE.json",
+    "bytes": 9329,
+    "sha256": "d5609a8c3656440c558d8cef4a9eee7ddcb581f5058534b9f0a86f3dfceb5b9e"
+  }
+}

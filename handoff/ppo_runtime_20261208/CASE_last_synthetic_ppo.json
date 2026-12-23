@@ -1,0 +1,70 @@
+{
+  "duration_sim_s": 180.0,
+  "ros_domain_id": 52,
+  "simulation_only": true,
+  "backend": "FAST-LIVO2 migration",
+  "initial_mode": "native operator mission session",
+  "backend_enabled": true,
+  "motion_enabled": false,
+  "nav2_enabled": true,
+  "operator_enabled": true,
+  "navigation": {
+    "extensions": {
+      "command_mux": true,
+      "control_source": "ppo"
+    }
+  },
+  "runtime_wall_s": 600.0,
+  "robot_variant": {
+    "scale": 3.0,
+    "size_m": [
+      0.4907804698171059,
+      0.4002000212309973,
+      0.779753398419681
+    ],
+    "footprint_bound_radius_m": 0.34,
+    "physical_wheel_radius_m": 0.10086589826198145,
+    "physical_wheel_base_m": 0.28020000000000067,
+    "mass_changes": [
+      {
+        "path": "/World/jetbot/chassis",
+        "before_kg": 2.0,
+        "after_kg": 54.0
+      },
+      {
+        "path": "/World/jetbot/left_wheel",
+        "before_kg": 0.25,
+        "after_kg": 6.75
+      },
+      {
+        "path": "/World/jetbot/right_wheel",
+        "before_kg": 0.25,
+        "after_kg": 6.75
+      }
+    ],
+    "source_scene_unchanged": true
+  },
+  "motion_limits": {
+    "max_linear_m_s": 0.8,
+    "max_angular_rad_s": 0.6,
+    "wheel_radius_m": 0.10086589826198145,
+    "wheel_base_m": 0.28020000000000067,
+    "footprint_radius_m": 0.34,
+    "scan_clearance_m": 0.4,
+    "max_wheel_rad_s": 12.560000333031704,
+    "joint_limits_modified": false
+  },
+  "visualization": {
+    "headless": false,
+    "follow": true,
+    "record_video": false,
+    "observer_camera": "/World/JetbotObserverCamera",
+    "environment": {
+      "XDG_RUNTIME_DIR": "/run/user/1000",
+      "DISPLAY": ":1",
+      "XAUTHORITY": "/tmp/xauth_OktPgT"
+    },
+    "source_pid": 2874,
+    "source": "existing desktop session; paths only, no credential contents"
+  }
+}

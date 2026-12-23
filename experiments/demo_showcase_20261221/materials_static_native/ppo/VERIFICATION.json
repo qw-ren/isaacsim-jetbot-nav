@@ -1,0 +1,26 @@
+{
+  "case": "ppo_native_VideoRaw_20261223_01",
+  "label": "原始 V67 PPO",
+  "native_passed": true,
+  "native_status": 4,
+  "gate_fault": null,
+  "estimated_goal_error_m": 0.041203844881368835,
+  "clip_start_sim_s": 3.889999909,
+  "clip_end_sim_s": 20.089999550953507,
+  "output_seconds": 4.1,
+  "speed": 4,
+  "fps": 20,
+  "decoded_frames": 82,
+  "original_capture_size": [
+    640,
+    360
+  ],
+  "output_size": [
+    1280,
+    720
+  ],
+  "live_screen_capture_source": true,
+  "postproduction": "Time-preserving 4x observer sampling, resize and captions only",
+  "no_truth_input": true,
+  "all_observer_frames_completed_before_display": true
+}

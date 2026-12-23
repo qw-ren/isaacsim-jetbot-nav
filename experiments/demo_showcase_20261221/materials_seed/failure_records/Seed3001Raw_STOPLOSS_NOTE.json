@@ -1,0 +1,11 @@
+{
+  "reason": "persistent missing-scan visibility hold before completing first waypoint",
+  "simulation_window_s": [
+    13.305,
+    22.985
+  ],
+  "estimated_displacement_m": 0.018,
+  "gate_fault": null,
+  "passed": false,
+  "scope": "original V67 native seed3001; not counted as obstacle avoidance completion"
+}

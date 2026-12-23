@@ -1,0 +1,36 @@
+{
+  "contract_id": "jetbot.ppo.native_scan_fraction_v2",
+  "candidate_sha256": null,
+  "old_actor_run_on_v2": false,
+  "published_topics": [],
+  "ros_imported": false,
+  "runs": [
+    {
+      "split": "train_candidate",
+      "frames": 274,
+      "frozen_zero_frames": 274,
+      "frozen_faults": {
+        "scan has unknown sectors; checkpoint was trained on complete scans": 274
+      },
+      "v2_input_status": {
+        "encodable_no_radial_fault": 274
+      },
+      "nearest_return_preserved_frames": 274,
+      "candidate_nonzero_frames": 0
+    },
+    {
+      "split": "holdout",
+      "frames": 298,
+      "frozen_zero_frames": 298,
+      "frozen_faults": {
+        "scan has unknown sectors; checkpoint was trained on complete scans": 298
+      },
+      "v2_input_status": {
+        "encodable_no_radial_fault": 298
+      },
+      "nearest_return_preserved_frames": 298,
+      "candidate_nonzero_frames": 0
+    }
+  ],
+  "scope": "Encoding/replay validation only; nonzero candidate proposals would not prove navigation or safe traversal of unknown space."
+}

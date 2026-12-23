@@ -1,0 +1,54 @@
+{
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1190,
+      "sha256": "4deb998d235cb0a20dd6226a4d3c2b1907fafab025212e5a4da61335ffd2bf54"
+    },
+    {
+      "path": "generated/PERSISTENT_SEMANTIC_NAV_HISTORY_4X.mp4",
+      "bytes": 148485,
+      "sha256": "d53dc0c6b79cda809bddb17905e7dd0d602e0de70593084645faf41fecc33cc3"
+    },
+    {
+      "path": "generated/SOURCE_MANIFEST.json",
+      "bytes": 1667,
+      "sha256": "4b24c6eb10c99ee030a6724b55af8f617ee32f00630ef9ab75c2aede97c02f87"
+    },
+    {
+      "path": "generated/STAGE_01.png",
+      "bytes": 151085,
+      "sha256": "093634c6074b72aa12d57719062b3a5b762e5eed52d43c410eb3889be91dab90"
+    },
+    {
+      "path": "generated/STAGE_02.png",
+      "bytes": 151734,
+      "sha256": "ed3a22dd8d1c0c28bdfa8ffce8c72cfe79dcb25a93bab0b0323b3319b921718b"
+    },
+    {
+      "path": "generated/STAGE_03.png",
+      "bytes": 152999,
+      "sha256": "bc152e9a136ac951e9f661aa0a608b0e716b22b44c60511ec028b024d60229c6"
+    },
+    {
+      "path": "generated/STAGE_04.png",
+      "bytes": 150024,
+      "sha256": "b76a9fdd248218859eef3728c73e15622d701f97598ca88508efcfbcb4c29f04"
+    },
+    {
+      "path": "generated/TIMELINE_AUDIT.jsonl",
+      "bytes": 35467,
+      "sha256": "d274b304dbbf50588dbc1bc39ede1ea408d48d842c895d60706e782e3ba881bd"
+    },
+    {
+      "path": "generated/VERIFICATION.json",
+      "bytes": 447,
+      "sha256": "5273dcbc57cab77783cecde949a3afd664e61be69cd32ae22e50e8d12459d6d9"
+    },
+    {
+      "path": "render_history.py",
+      "bytes": 7391,
+      "sha256": "0ade0cb39de587906a3f0d32408ed7043b0a2b139a5451da95c9cb60d64c2582"
+    }
+  ]
+}

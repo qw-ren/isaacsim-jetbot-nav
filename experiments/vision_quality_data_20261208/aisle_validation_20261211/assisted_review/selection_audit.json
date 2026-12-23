@@ -1,0 +1,114 @@
+{
+  "total": 104,
+  "selected": 20,
+  "seed": 20261211,
+  "selection": [
+    {
+      "image": "raw/rgb_00008.png",
+      "reason": "模型分歧抽查",
+      "disagreement": 0.33333333333333337
+    },
+    {
+      "image": "raw/rgb_00010.png",
+      "reason": "叉车画面",
+      "disagreement": 0.19999999999999996
+    },
+    {
+      "image": "raw/rgb_00012.png",
+      "reason": "叉车画面",
+      "disagreement": 0.1333333333333333
+    },
+    {
+      "image": "raw/rgb_00017.png",
+      "reason": "随机抽查",
+      "disagreement": 0.1428571428571429
+    },
+    {
+      "image": "raw/rgb_00022.png",
+      "reason": "随机抽查",
+      "disagreement": 0.0
+    },
+    {
+      "image": "raw/rgb_00026.png",
+      "reason": "模型分歧抽查",
+      "disagreement": 0.4285714285714286
+    },
+    {
+      "image": "raw/rgb_00041.png",
+      "reason": "随机抽查",
+      "disagreement": 0.19999999999999996
+    },
+    {
+      "image": "raw/rgb_00055.png",
+      "reason": "随机抽查",
+      "disagreement": 0.05882352941176472
+    },
+    {
+      "image": "raw/rgb_00056.png",
+      "reason": "随机抽查",
+      "disagreement": 0.07692307692307687
+    },
+    {
+      "image": "raw/rgb_00058.png",
+      "reason": "模型分歧抽查",
+      "disagreement": 0.5
+    },
+    {
+      "image": "raw/rgb_00065.png",
+      "reason": "随机抽查",
+      "disagreement": 0.19999999999999996
+    },
+    {
+      "image": "raw/rgb_00070.png",
+      "reason": "模型分歧抽查",
+      "disagreement": 0.33333333333333337
+    },
+    {
+      "image": "raw/rgb_00074.png",
+      "reason": "模型分歧抽查",
+      "disagreement": 0.4545454545454546
+    },
+    {
+      "image": "raw/rgb_00078.png",
+      "reason": "模型分歧抽查",
+      "disagreement": 1.0
+    },
+    {
+      "image": "raw/rgb_00080.png",
+      "reason": "模型分歧抽查",
+      "disagreement": 0.6
+    },
+    {
+      "image": "raw/rgb_00082.png",
+      "reason": "模型分歧抽查",
+      "disagreement": 1.0
+    },
+    {
+      "image": "raw/rgb_00084.png",
+      "reason": "随机抽查",
+      "disagreement": 0.5
+    },
+    {
+      "image": "raw/rgb_00097.png",
+      "reason": "随机抽查",
+      "disagreement": 0.0
+    },
+    {
+      "image": "raw/rgb_00101.png",
+      "reason": "叉车画面",
+      "disagreement": 0.09090909090909094
+    },
+    {
+      "image": "raw/rgb_00103.png",
+      "reason": "叉车画面",
+      "disagreement": 0.19999999999999996
+    }
+  ],
+  "model_sha256": [
+    "e076a11e921f7b9a5286a29718019c4858dcaa44c5fe1de36f5dcd7c84d7bce1"
+  ],
+  "reference_sha256": "c3cfa02471c4aac2172be474481de06464f83f31d0f1f2ff309aa7eda4cd72b6",
+  "human_reviewed": 0,
+  "training_ready": false,
+  "note": "Targeted diagnostic review plus 8 random frames; not a full-route unbiased accuracy estimate. Model agreement does not establish truth."
+}

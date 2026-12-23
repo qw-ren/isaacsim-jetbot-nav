@@ -1,0 +1,46 @@
+[
+  {
+    "controller": "ppo",
+    "native_status": 6,
+    "success": false,
+    "estimated_path_length_m": 1.381097484827798,
+    "estimated_goal_error_m": 3.6529423764099445,
+    "first_fault": {
+      "wall": 1555.915899747,
+      "sim": 4.90999989,
+      "armed": false,
+      "reason": "PREDICTED_SCAN_CLEARANCE",
+      "fault": "PREDICTED_SCAN_CLEARANCE",
+      "output": [
+        0.0,
+        0.0
+      ],
+      "predicted_clearance_m": 0.38600106899211695,
+      "scan_stamp": 4.819998696,
+      "stream_wall_ages": {
+        "clock": 0.0925869780000994,
+        "odom": 0.10628212699998585,
+        "scan": 0.024249367000038546,
+        "input": 0.02397708400008014
+      },
+      "raw_candidate": [
+        0.7100986028972425,
+        -0.09156473278999329
+      ],
+      "clipped_candidate": [
+        0.7100986028972425,
+        -0.09156473278999329
+      ]
+    },
+    "collision": "not assessed; a prediction rejection is not a collision"
+  },
+  {
+    "controller": "dwb",
+    "native_status": 4,
+    "success": true,
+    "estimated_path_length_m": 6.576696483630876,
+    "estimated_goal_error_m": 0.042941823237799055,
+    "first_fault": null,
+    "collision": "not assessed; a prediction rejection is not a collision"
+  }
+]

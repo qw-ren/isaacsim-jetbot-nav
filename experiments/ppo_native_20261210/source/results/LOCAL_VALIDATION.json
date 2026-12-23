@@ -1,0 +1,53 @@
+{
+  "scope": "Windows offline checks only; no Isaac Sim or ROS navigation claim",
+  "python": "3.13.9",
+  "numpy": "2.4.4",
+  "torch": "2.11.0+cu128",
+  "isaacsim_available": false,
+  "rclpy_available": false,
+  "checks": [
+    {
+      "name": "new_adaptation_tests",
+      "passed": true,
+      "count": 15
+    },
+    {
+      "name": "frozen_model_and_transport_tests",
+      "passed": true,
+      "count": 13
+    },
+    {
+      "name": "existing_aisle_fixture_map_check",
+      "passed": true,
+      "translated_layouts": 256
+    },
+    {
+      "name": "lossless_raw_contexts_and_masks",
+      "passed": true,
+      "scans": 633,
+      "aligned_contexts": 572
+    },
+    {
+      "name": "handoff_source_integrity",
+      "passed": true,
+      "files": 552
+    },
+    {
+      "name": "candidate_node_dds_test",
+      "passed": false,
+      "status": "not_run_no_ros_environment"
+    },
+    {
+      "name": "real_physx_training",
+      "passed": false,
+      "status": "not_run_no_isaac_sim"
+    },
+    {
+      "name": "native_estimated_feedback_navigation",
+      "passed": false,
+      "status": "not_run"
+    }
+  ],
+  "original_policy_unchanged": true,
+  "new_navigation_checkpoint_delivered": false
+}

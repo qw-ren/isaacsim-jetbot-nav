@@ -1,0 +1,244 @@
+{
+  "arrays": [
+    {
+      "array": "points_0",
+      "shape": [
+        4000,
+        3
+      ],
+      "exactly_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "array": "feature_0",
+      "shape": [
+        48
+      ],
+      "exactly_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "array": "points_1",
+      "shape": [
+        4000,
+        3
+      ],
+      "exactly_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "array": "feature_1",
+      "shape": [
+        48
+      ],
+      "exactly_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "array": "points_2",
+      "shape": [
+        315,
+        3
+      ],
+      "exactly_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "array": "feature_2",
+      "shape": [
+        48
+      ],
+      "exactly_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "array": "points_3",
+      "shape": [
+        333,
+        3
+      ],
+      "exactly_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "array": "feature_3",
+      "shape": [
+        48
+      ],
+      "exactly_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "array": "points_4",
+      "shape": [
+        366,
+        3
+      ],
+      "exactly_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "array": "feature_4",
+      "shape": [
+        48
+      ],
+      "exactly_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "array": "points_5",
+      "shape": [
+        4000,
+        3
+      ],
+      "exactly_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "array": "feature_5",
+      "shape": [
+        48
+      ],
+      "exactly_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "array": "points_6",
+      "shape": [
+        748,
+        3
+      ],
+      "exactly_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "array": "feature_6",
+      "shape": [
+        48
+      ],
+      "exactly_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "array": "points_7",
+      "shape": [
+        321,
+        3
+      ],
+      "exactly_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "array": "feature_7",
+      "shape": [
+        48
+      ],
+      "exactly_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "array": "points_8",
+      "shape": [
+        4000,
+        3
+      ],
+      "exactly_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "array": "feature_8",
+      "shape": [
+        48
+      ],
+      "exactly_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "array": "points_9",
+      "shape": [
+        737,
+        3
+      ],
+      "exactly_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "array": "feature_9",
+      "shape": [
+        48
+      ],
+      "exactly_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "array": "points_10",
+      "shape": [
+        2469,
+        3
+      ],
+      "exactly_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "array": "feature_10",
+      "shape": [
+        48
+      ],
+      "exactly_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "array": "points_11",
+      "shape": [
+        756,
+        3
+      ],
+      "exactly_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "array": "feature_11",
+      "shape": [
+        48
+      ],
+      "exactly_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "array": "points_12",
+      "shape": [
+        4000,
+        3
+      ],
+      "exactly_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "array": "feature_12",
+      "shape": [
+        48
+      ],
+      "exactly_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "array": "points_13",
+      "shape": [
+        89,
+        3
+      ],
+      "exactly_equal": true,
+      "max_absolute_difference": 0.0
+    },
+    {
+      "array": "feature_13",
+      "shape": [
+        48
+      ],
+      "exactly_equal": true,
+      "max_absolute_difference": 0.0
+    }
+  ],
+  "all_exactly_equal": true,
+  "scope": "same recorded RGB-D consumed by offline and actual ROS node; numerical consistency, not localization accuracy"
+}

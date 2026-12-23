@@ -1,0 +1,23 @@
+{
+  "region_count": 29,
+  "tentative_count": 62,
+  "by_class": {
+    "box": 29,
+    "pallet": 0,
+    "barrier": 0,
+    "sign": 0
+  },
+  "estimated_path_m": 76.78406681470639,
+  "estimated_start": [
+    -0.002708735505689397,
+    5.999950749832019
+  ],
+  "estimated_end": [
+    -0.028710020936546524,
+    5.98326562270153
+  ],
+  "physical_object_count": false,
+  "uses_truth": false,
+  "estimated_trace_source": "native action feedback",
+  "task_id": null
+}

@@ -1,0 +1,19 @@
+{
+  "files": [
+    {
+      "path": "ORIGINAL_NATIVE_PAIR.json",
+      "bytes": 4820,
+      "sha256": "3253bf6c4542cc5228514d3927aeab722ae75c7c428a13ed63ab32e7fd1505d0"
+    },
+    {
+      "path": "ORIGINAL_NATIVE_PAIR.png",
+      "bytes": 269231,
+      "sha256": "18f53eb95606e688147e0b8b19fafa425e81bb8942a4f3ccaa7f647a7bf25baf"
+    },
+    {
+      "path": "ORIGINAL_NATIVE_PAIR.svg",
+      "bytes": 164305,
+      "sha256": "72011315ade0a6c5cbeb2d98223dafbaac16236dc6b0c63bb009774e13e89310"
+    }
+  ]
+}

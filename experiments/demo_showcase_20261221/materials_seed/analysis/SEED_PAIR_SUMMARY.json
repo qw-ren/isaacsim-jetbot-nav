@@ -1,0 +1,1684 @@
+{
+  "schema": "jetbot.seed_pair_pilot.v1",
+  "analysis_inputs": "estimated navigation feedback; retained gate commands; actual asset AABBs",
+  "prohibited_inferences": [
+    "statistical policy superiority",
+    "zero collisions from gate status",
+    "PhysX truth used as policy input"
+  ],
+  "pairs": [
+    {
+      "seed": 1001,
+      "audit": {
+        "checks": {
+          "exactly_two_variants_raw_ppo_and_dwb": true,
+          "same_seed": true,
+          "same_layout_hash": true,
+          "same_actual_asset_aabbs": true,
+          "same_actual_prior_image_sha256": true,
+          "same_prior_frame_resolution_origin": true,
+          "same_route_goals": true,
+          "same_motion_limits": true,
+          "same_robot_variant": true,
+          "neither_prior_contains_generated_obstacles": true,
+          "all_report_estimated_feedback_without_truth": true,
+          "all_recorded_prior_hashes_match_actual": true,
+          "all_runs_have_valid_configuration_and_no_exclusion_notes": false
+        },
+        "pair_invariants_verified": false,
+        "failed_or_missing_checks": [
+          "all_runs_have_valid_configuration_and_no_exclusion_notes"
+        ],
+        "scope": "Same-seed descriptive pilots. Newly placed static assets are excluded from the prior; this is not a test of a global planner already knowing their positions. Matching startup layout/route does not imply an incomplete run encountered the same obstacles."
+      },
+      "trials": [
+        {
+          "case": "ppo_native_Seed1001Raw_20261222_01",
+          "case_directory": "/home/liswnux/isaac-go2-ros2/data/cloud_warehouse/demo_showcase_20261222/seed/artifacts/ppo_native_Seed1001Raw_20261222_01",
+          "seed": 1001,
+          "variant": "Raw PPO",
+          "control_source": "ppo",
+          "outcome": "excluded: configuration/data issue",
+          "navigation_succeeded": null,
+          "native_status": null,
+          "reported_passed": false,
+          "estimated_goal_error_m": null,
+          "estimated_trace_length_m_including_localization_jitter": 0.0,
+          "enable_sim_stamp": null,
+          "terminal_sim_stamp": null,
+          "terminal_stamp_source": "last recorded gate sample; controlled-stop observation end, not an arrival time",
+          "enable_to_terminal_sim_s_including_endpoint_convergence": null,
+          "gate_fault_names": [],
+          "gate_output_linear_peak_m_s": null,
+          "gate_output_zero_fraction_by_sample": null,
+          "enabled_gate_samples": 0,
+          "active_gate_samples": 0,
+          "estimated_trace_samples": 6,
+          "gate_reason_samples": {},
+          "mux_fault_samples": {},
+          "ppo_final_status": {
+            "visibility": "reset",
+            "controller": "ppo",
+            "fault": "waiting for path",
+            "inferences": 0,
+            "proposals": 0,
+            "computation_stamp": null,
+            "heartbeat_wall_hz": 20.0,
+            "inference_sim_hz": 5.0,
+            "path_max_age_sim_s": 2.0,
+            "wall": 235.357947306,
+            "checkpoint_sha256": "45632f018e58d9872ef5128d7c20c3109397d39f4622b7042b2f924734f75b1d",
+            "contract_id": "jetbot.ppo.local_v65.314",
+            "experimental_simulation_candidate": true
+          },
+          "gate_final_result": {
+            "fault": null,
+            "last_reason": "DISARMED",
+            "runtime_error": null,
+            "shutdown_zero_published": true,
+            "automatic_rearm": false,
+            "simulation_only": true
+          },
+          "runner_final_result": {
+            "exit_code": 1,
+            "error": null,
+            "elapsed_wall_s": 100.36425181199999,
+            "children": [
+              {
+                "pid": 5148,
+                "exit_code": 0
+              },
+              {
+                "pid": 5703,
+                "exit_code": 0
+              },
+              {
+                "pid": 5704,
+                "exit_code": 0
+              },
+              {
+                "pid": 5705,
+                "exit_code": 0
+              },
+              {
+                "pid": 5918,
+                "exit_code": 0
+              },
+              {
+                "pid": 5919,
+                "exit_code": 0
+              },
+              {
+                "pid": 5920,
+                "exit_code": 0
+              },
+              {
+                "pid": 5921,
+                "exit_code": 0
+              },
+              {
+                "pid": 5922,
+                "exit_code": 0
+              },
+              {
+                "pid": 5925,
+                "exit_code": 0
+              },
+              {
+                "pid": 5931,
+                "exit_code": 0
+              },
+              {
+                "pid": 5934,
+                "exit_code": 0
+              },
+              {
+                "pid": 5936,
+                "exit_code": 0
+              },
+              {
+                "pid": 5942,
+                "exit_code": 0
+              },
+              {
+                "pid": 5945,
+                "exit_code": 0
+              },
+              {
+                "pid": 5947,
+                "exit_code": 0
+              },
+              {
+                "pid": 5950,
+                "exit_code": 0
+              }
+            ],
+            "power_operation": false
+          },
+          "navigation_error": "RuntimeError('PPO not ready within enable budget')",
+          "controlled_stop_note": null,
+          "goal_prior_audit": {
+            "checked": true,
+            "clearly_invalid": true,
+            "goals": [
+              {
+                "index": 0,
+                "goal": [
+                  4.5,
+                  12.0,
+                  1.5707963267948966
+                ],
+                "inside_prior": true,
+                "pixel_value": 0,
+                "free_cell": false,
+                "distance_to_nonfree_cell_m_approx": 0.0,
+                "robot_radius_m": 0.4,
+                "clearly_invalid": true,
+                "reason": "nonfree prior cell"
+              }
+            ],
+            "scope": "Prior geometry audit only; no assertion of current full-path feasibility"
+          },
+          "comparison_eligible": false,
+          "failure_notes": [
+            "Configuration issue: target [4.5,12] occupied in actual prior; PPO waiting-path readiness budget expired. Initial capture incomplete before recorder recovery; not a policy-performance failure.",
+            "Configured target is clearly invalid in the actual planning prior; not a policy-performance failure"
+          ],
+          "goals": [
+            [
+              4.5,
+              12.0,
+              1.5707963267948966
+            ]
+          ],
+          "layout_hash": "7594defff90702247d681a5b855e1965dd2dd0ca5531b702f84591d959147f8e",
+          "planning_map_sha256_recorded": "d42be37e98acac1017e473188ad1f69bd8f202818d985ed9976450a9e8aed4d0",
+          "planning_map_sha256_actual": "d42be37e98acac1017e473188ad1f69bd8f202818d985ed9976450a9e8aed4d0",
+          "seed_paint_prior": false,
+          "asset_parts": [
+            {
+              "path": "/World/RandomObjects/blockage_0001",
+              "min": [
+                -19.824999992176892,
+                13.725000005587935,
+                0.0
+              ],
+              "max": [
+                -19.12500000782311,
+                14.224999994412064,
+                0.4999999888241291
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/blockage_0002",
+              "min": [
+                -19.12499999217689,
+                13.725000005587935,
+                0.0
+              ],
+              "max": [
+                -18.425000007823108,
+                14.224999994412064,
+                0.4999999888241291
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/blockage_0003",
+              "min": [
+                -18.42499999217689,
+                13.725000005587935,
+                0.0
+              ],
+              "max": [
+                -17.72500000782311,
+                14.224999994412064,
+                0.4999999888241291
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/blockage_0004",
+              "min": [
+                -17.72499999217689,
+                13.725000005587935,
+                0.0
+              ],
+              "max": [
+                -17.02500000782311,
+                14.224999994412064,
+                0.4999999888241291
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/blockage_0005",
+              "min": [
+                -17.024999994412063,
+                13.725000005587935,
+                0.0
+              ],
+              "max": [
+                -16.525000005587934,
+                14.224999994412064,
+                0.4999999888241291
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/blockage_0006",
+              "min": [
+                -16.524999994412063,
+                13.725000005587935,
+                0.0
+              ],
+              "max": [
+                -16.025000005587934,
+                14.224999994412064,
+                0.4999999888241291
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/pallet_0002",
+              "min": [
+                -23.68007647115566,
+                9.775000008940697,
+                -7.32072134926548e-24
+              ],
+              "max": [
+                -22.46684155869838,
+                10.57729848343957,
+                0.14250568640636935
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/pallet_0004",
+              "min": [
+                -14.48007647115566,
+                20.925000008940696,
+                -7.32072134926548e-24
+              ],
+              "max": [
+                -13.26684155869838,
+                21.72729848343957,
+                0.14250568640636935
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/box_0001",
+              "min": [
+                -7.614999995753169,
+                19.30000004094094,
+                0.0
+              ],
+              "max": [
+                -7.235000004246831,
+                19.550000035353005,
+                0.1487499966751784
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/box_0002",
+              "min": [
+                1.935000004246831,
+                8.90000004094094,
+                0.0
+              ],
+              "max": [
+                2.314999995753169,
+                9.150000035353004,
+                0.1487499966751784
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/box_0003",
+              "min": [
+                -19.474999994412066,
+                7.225000005587935,
+                0.0
+              ],
+              "max": [
+                -18.975000005587937,
+                7.724999994412064,
+                0.4999999888241291
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/box_0004",
+              "min": [
+                -7.6749999921768906,
+                25.675000005587936,
+                0.0
+              ],
+              "max": [
+                -6.97500000782311,
+                26.174999994412065,
+                0.4999999888241291
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/barrier_0001",
+              "min": [
+                -2.992848526063967,
+                24.55802786246625,
+                0.0
+              ],
+              "max": [
+                -2.6571514739360333,
+                24.891972232901182,
+                0.46281219210895624
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/cart_0001",
+              "min": [
+                -17.80710756861923,
+                -17.797191422860518,
+                2.6495951596278063e-18
+              ],
+              "max": [
+                -16.942605014929065,
+                -16.554772692238405,
+                0.49450042054399945
+              ]
+            }
+          ],
+          "generated_object_count": 14,
+          "generated_counts_by_class": {
+            "box": 4,
+            "pallet": 2,
+            "barrier": 1,
+            "cart": 1,
+            "blockage": 6
+          },
+          "warnings": [],
+          "input_evidence": {
+            "CASE.json": {
+              "bytes": 5438,
+              "sha256": "abceab17c5bdd4b7a036fff5a76ac95645c1579b74bd579a55c6459f9f02d3d9"
+            },
+            "SEEDED_SCENE_PROVENANCE.json": {
+              "bytes": 4654,
+              "sha256": "b3a9cdaed655173930b3640dc4f49fe0672bf50748c32463f33d66668d3dfc67"
+            },
+            "SEEDED_LAYOUT.json": {
+              "bytes": 7481,
+              "sha256": "235a296733e42110746b2f197d18b062f4dc609c756bc7bfea3af53e10730709"
+            },
+            "NAVIGATION_RESULT.json": {
+              "bytes": 650,
+              "sha256": "ca866cbcd0ce86855130e22aa468bdb2de2a3b89300e66204fd7c60f5f4c92b6"
+            },
+            "GATE_RESULT.json": {
+              "bytes": 164,
+              "sha256": "22af8e8277a55d0de72da0e86d14564d76ac28418e4cbf33a06d0e3813752d76"
+            },
+            "RUNNER_RESULT.json": {
+              "bytes": 1027,
+              "sha256": "c1b6ecd6e9af8c2e81ec34fe1e59a8209f8fa372f9515b7297a83dcb2f20ef1e"
+            },
+            "navigation_feedback.jsonl": {
+              "bytes": 786,
+              "sha256": "407f6e38ec07c1e4ae141ea0863ff1641d109da84d0614b7a0b4eb06e91356ab"
+            },
+            "navigation_paths.jsonl": {
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "gate_states.jsonl": {
+              "bytes": 150828,
+              "sha256": "47cb1e609cdfe489bb0128f4d5cb91154c83d6f45d0101529ff99d99552a5eb9"
+            },
+            "PPO_NATIVE_CANDIDATE_STATUS.json": {
+              "bytes": 438,
+              "sha256": "b25b6653244456adbe430f48df9bc802e2db29a19196258207bb4b20507728c1"
+            },
+            "MUX_TIMING.jsonl": {
+              "bytes": 94501,
+              "sha256": "85117a86608ea212e06666924e438cd42caa59f34fe407921dee99a41292c653"
+            }
+          }
+        },
+        {
+          "case": "ppo_native_Seed1001DWB_20261222_01",
+          "case_directory": "/home/liswnux/isaac-go2-ros2/data/cloud_warehouse/demo_showcase_20261222/seed/artifacts/ppo_native_Seed1001DWB_20261222_01",
+          "seed": 1001,
+          "variant": "DWB",
+          "control_source": "nav2",
+          "outcome": "excluded: configuration/data issue",
+          "navigation_succeeded": null,
+          "native_status": null,
+          "reported_passed": false,
+          "estimated_goal_error_m": null,
+          "estimated_trace_length_m_including_localization_jitter": null,
+          "enable_sim_stamp": null,
+          "terminal_sim_stamp": null,
+          "terminal_stamp_source": "last recorded gate sample; controlled-stop observation end, not an arrival time",
+          "enable_to_terminal_sim_s_including_endpoint_convergence": null,
+          "gate_fault_names": [],
+          "gate_output_linear_peak_m_s": null,
+          "gate_output_zero_fraction_by_sample": null,
+          "enabled_gate_samples": 0,
+          "active_gate_samples": 0,
+          "estimated_trace_samples": 0,
+          "gate_reason_samples": {},
+          "mux_fault_samples": {},
+          "ppo_final_status": null,
+          "gate_final_result": {
+            "fault": null,
+            "last_reason": "DISARMED",
+            "runtime_error": null,
+            "shutdown_zero_published": true,
+            "automatic_rearm": false,
+            "simulation_only": true
+          },
+          "runner_final_result": {
+            "exit_code": 130,
+            "error": null,
+            "elapsed_wall_s": 83.175583251,
+            "children": [
+              {
+                "pid": 6584,
+                "exit_code": 0
+              },
+              {
+                "pid": 7161,
+                "exit_code": 0
+              },
+              {
+                "pid": 7162,
+                "exit_code": 0
+              },
+              {
+                "pid": 7163,
+                "exit_code": 0
+              },
+              {
+                "pid": 7365,
+                "exit_code": 0
+              },
+              {
+                "pid": 7366,
+                "exit_code": 0
+              },
+              {
+                "pid": 7371,
+                "exit_code": 0
+              },
+              {
+                "pid": 7376,
+                "exit_code": 0
+              },
+              {
+                "pid": 7380,
+                "exit_code": 0
+              },
+              {
+                "pid": 7384,
+                "exit_code": 0
+              },
+              {
+                "pid": 7385,
+                "exit_code": 0
+              },
+              {
+                "pid": 7386,
+                "exit_code": 250
+              },
+              {
+                "pid": 7389,
+                "exit_code": 0
+              },
+              {
+                "pid": 7390,
+                "exit_code": 0
+              },
+              {
+                "pid": 7391,
+                "exit_code": 0
+              },
+              {
+                "pid": 7392,
+                "exit_code": 0
+              }
+            ],
+            "power_operation": false
+          },
+          "navigation_error": "SystemError('<built-in method take_response of PyCapsule object at 0x7fc0d39772d0> returned a result with an exception set')",
+          "controlled_stop_note": null,
+          "goal_prior_audit": {
+            "checked": true,
+            "clearly_invalid": true,
+            "goals": [
+              {
+                "index": 0,
+                "goal": [
+                  4.5,
+                  12.0,
+                  1.5707963267948966
+                ],
+                "inside_prior": true,
+                "pixel_value": 0,
+                "free_cell": false,
+                "distance_to_nonfree_cell_m_approx": 0.0,
+                "robot_radius_m": 0.4,
+                "clearly_invalid": true,
+                "reason": "nonfree prior cell"
+              }
+            ],
+            "scope": "Prior geometry audit only; no assertion of current full-path feasibility"
+          },
+          "comparison_eligible": false,
+          "failure_notes": [
+            "Configuration issue: target [4.5,12] occupied in actual prior; controlled stop. Not a policy-performance failure.",
+            "Configured target is clearly invalid in the actual planning prior; not a policy-performance failure"
+          ],
+          "goals": [
+            [
+              4.5,
+              12.0,
+              1.5707963267948966
+            ]
+          ],
+          "layout_hash": "7594defff90702247d681a5b855e1965dd2dd0ca5531b702f84591d959147f8e",
+          "planning_map_sha256_recorded": "d42be37e98acac1017e473188ad1f69bd8f202818d985ed9976450a9e8aed4d0",
+          "planning_map_sha256_actual": "d42be37e98acac1017e473188ad1f69bd8f202818d985ed9976450a9e8aed4d0",
+          "seed_paint_prior": false,
+          "asset_parts": [
+            {
+              "path": "/World/RandomObjects/blockage_0001",
+              "min": [
+                -19.824999992176892,
+                13.725000005587935,
+                0.0
+              ],
+              "max": [
+                -19.12500000782311,
+                14.224999994412064,
+                0.4999999888241291
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/blockage_0002",
+              "min": [
+                -19.12499999217689,
+                13.725000005587935,
+                0.0
+              ],
+              "max": [
+                -18.425000007823108,
+                14.224999994412064,
+                0.4999999888241291
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/blockage_0003",
+              "min": [
+                -18.42499999217689,
+                13.725000005587935,
+                0.0
+              ],
+              "max": [
+                -17.72500000782311,
+                14.224999994412064,
+                0.4999999888241291
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/blockage_0004",
+              "min": [
+                -17.72499999217689,
+                13.725000005587935,
+                0.0
+              ],
+              "max": [
+                -17.02500000782311,
+                14.224999994412064,
+                0.4999999888241291
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/blockage_0005",
+              "min": [
+                -17.024999994412063,
+                13.725000005587935,
+                0.0
+              ],
+              "max": [
+                -16.525000005587934,
+                14.224999994412064,
+                0.4999999888241291
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/blockage_0006",
+              "min": [
+                -16.524999994412063,
+                13.725000005587935,
+                0.0
+              ],
+              "max": [
+                -16.025000005587934,
+                14.224999994412064,
+                0.4999999888241291
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/pallet_0002",
+              "min": [
+                -23.68007647115566,
+                9.775000008940697,
+                -7.32072134926548e-24
+              ],
+              "max": [
+                -22.46684155869838,
+                10.57729848343957,
+                0.14250568640636935
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/pallet_0004",
+              "min": [
+                -14.48007647115566,
+                20.925000008940696,
+                -7.32072134926548e-24
+              ],
+              "max": [
+                -13.26684155869838,
+                21.72729848343957,
+                0.14250568640636935
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/box_0001",
+              "min": [
+                -7.614999995753169,
+                19.30000004094094,
+                0.0
+              ],
+              "max": [
+                -7.235000004246831,
+                19.550000035353005,
+                0.1487499966751784
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/box_0002",
+              "min": [
+                1.935000004246831,
+                8.90000004094094,
+                0.0
+              ],
+              "max": [
+                2.314999995753169,
+                9.150000035353004,
+                0.1487499966751784
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/box_0003",
+              "min": [
+                -19.474999994412066,
+                7.225000005587935,
+                0.0
+              ],
+              "max": [
+                -18.975000005587937,
+                7.724999994412064,
+                0.4999999888241291
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/box_0004",
+              "min": [
+                -7.6749999921768906,
+                25.675000005587936,
+                0.0
+              ],
+              "max": [
+                -6.97500000782311,
+                26.174999994412065,
+                0.4999999888241291
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/barrier_0001",
+              "min": [
+                -2.992848526063967,
+                24.55802786246625,
+                0.0
+              ],
+              "max": [
+                -2.6571514739360333,
+                24.891972232901182,
+                0.46281219210895624
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/cart_0001",
+              "min": [
+                -17.80710756861923,
+                -17.797191422860518,
+                2.6495951596278063e-18
+              ],
+              "max": [
+                -16.942605014929065,
+                -16.554772692238405,
+                0.49450042054399945
+              ]
+            }
+          ],
+          "generated_object_count": 14,
+          "generated_counts_by_class": {
+            "box": 4,
+            "pallet": 2,
+            "barrier": 1,
+            "cart": 1,
+            "blockage": 6
+          },
+          "warnings": [],
+          "input_evidence": {
+            "CASE.json": {
+              "bytes": 5117,
+              "sha256": "697516e1dd105737975e422a32e3d942924bbfade9439e7c0b17f80da60d4d87"
+            },
+            "SEEDED_SCENE_PROVENANCE.json": {
+              "bytes": 4654,
+              "sha256": "b3a9cdaed655173930b3640dc4f49fe0672bf50748c32463f33d66668d3dfc67"
+            },
+            "SEEDED_LAYOUT.json": {
+              "bytes": 7481,
+              "sha256": "235a296733e42110746b2f197d18b062f4dc609c756bc7bfea3af53e10730709"
+            },
+            "NAVIGATION_RESULT.json": {
+              "bytes": 760,
+              "sha256": "0542aeff2bdfcac7b1b3b0577ccb9d9780edb3045798ec4d8585079e1b86156b"
+            },
+            "GATE_RESULT.json": {
+              "bytes": 164,
+              "sha256": "22af8e8277a55d0de72da0e86d14564d76ac28418e4cbf33a06d0e3813752d76"
+            },
+            "RUNNER_RESULT.json": {
+              "bytes": 972,
+              "sha256": "75d935b1a6eaa918579a6e3781615816b4d69bde4fc4bd15a755cffbb7c25861"
+            },
+            "navigation_feedback.jsonl": {
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "navigation_paths.jsonl": {
+              "bytes": 0,
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            "gate_states.jsonl": {
+              "bytes": 38719,
+              "sha256": "598b511986d94db58fe46c9852655716125a46236f317d9fbbba85d8080dcf7f"
+            },
+            "MUX_TIMING.jsonl": {
+              "bytes": 10189,
+              "sha256": "cb681d6a4c93e1d6275abc28aa7d8980007d816445d2991b45d8541dd862d51e"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "seed": 3001,
+      "audit": {
+        "checks": {
+          "exactly_two_variants_raw_ppo_and_dwb": true,
+          "same_seed": true,
+          "same_layout_hash": true,
+          "same_actual_asset_aabbs": true,
+          "same_actual_prior_image_sha256": true,
+          "same_prior_frame_resolution_origin": true,
+          "same_route_goals": true,
+          "same_motion_limits": true,
+          "same_robot_variant": true,
+          "neither_prior_contains_generated_obstacles": true,
+          "all_report_estimated_feedback_without_truth": true,
+          "all_recorded_prior_hashes_match_actual": true,
+          "all_runs_have_valid_configuration_and_no_exclusion_notes": true
+        },
+        "pair_invariants_verified": true,
+        "failed_or_missing_checks": [],
+        "scope": "Same-seed descriptive pilots. Newly placed static assets are excluded from the prior; this is not a test of a global planner already knowing their positions. Matching startup layout/route does not imply an incomplete run encountered the same obstacles."
+      },
+      "trials": [
+        {
+          "case": "ppo_native_Seed3001Raw_20261222_01",
+          "case_directory": "/home/liswnux/isaac-go2-ros2/data/cloud_warehouse/demo_showcase_20261222/seed/artifacts/ppo_native_Seed3001Raw_20261222_01",
+          "seed": 3001,
+          "variant": "Raw PPO",
+          "control_source": "ppo",
+          "outcome": "not passed",
+          "navigation_succeeded": null,
+          "native_status": null,
+          "reported_passed": false,
+          "estimated_goal_error_m": null,
+          "estimated_trace_length_m_including_localization_jitter": 2.2162418999477684,
+          "enable_sim_stamp": 4.189999906,
+          "terminal_sim_stamp": 25.889999421,
+          "terminal_stamp_source": "last recorded gate sample; controlled-stop observation end, not an arrival time",
+          "enable_to_terminal_sim_s_including_endpoint_convergence": 21.699999515,
+          "gate_fault_names": [],
+          "gate_output_linear_peak_m_s": 0.2350268087889019,
+          "gate_output_zero_fraction_by_sample": 0.6998175182481752,
+          "enabled_gate_samples": 2192,
+          "active_gate_samples": 2192,
+          "estimated_trace_samples": 8906,
+          "gate_reason_samples": {
+            "ENABLED": 2192
+          },
+          "mux_fault_samples": {},
+          "ppo_final_status": {
+            "visibility": "blind_hold",
+            "controller": "ppo",
+            "fault": null,
+            "inferences": 101,
+            "proposals": 1752,
+            "computation_stamp": 25.789999424,
+            "heartbeat_wall_hz": 20.0,
+            "inference_sim_hz": 5.0,
+            "path_max_age_sim_s": 2.0,
+            "wall": 503.228926142,
+            "checkpoint_sha256": "45632f018e58d9872ef5128d7c20c3109397d39f4622b7042b2f924734f75b1d",
+            "contract_id": "jetbot.ppo.local_v65.314",
+            "experimental_simulation_candidate": true
+          },
+          "gate_final_result": {
+            "fault": null,
+            "last_reason": "DISARMED",
+            "runtime_error": null,
+            "shutdown_zero_published": true,
+            "automatic_rearm": false,
+            "simulation_only": true
+          },
+          "runner_final_result": {
+            "exit_code": 130,
+            "error": null,
+            "elapsed_wall_s": 171.474390519,
+            "children": [
+              {
+                "pid": 7970,
+                "exit_code": 0
+              },
+              {
+                "pid": 8539,
+                "exit_code": 0
+              },
+              {
+                "pid": 8540,
+                "exit_code": 0
+              },
+              {
+                "pid": 8541,
+                "exit_code": 0
+              },
+              {
+                "pid": 8724,
+                "exit_code": 0
+              },
+              {
+                "pid": 8725,
+                "exit_code": 0
+              },
+              {
+                "pid": 8726,
+                "exit_code": 0
+              },
+              {
+                "pid": 8728,
+                "exit_code": 0
+              },
+              {
+                "pid": 8732,
+                "exit_code": 0
+              },
+              {
+                "pid": 8736,
+                "exit_code": 0
+              },
+              {
+                "pid": 8743,
+                "exit_code": 0
+              },
+              {
+                "pid": 8747,
+                "exit_code": 0
+              },
+              {
+                "pid": 8753,
+                "exit_code": 0
+              },
+              {
+                "pid": 8755,
+                "exit_code": 0
+              },
+              {
+                "pid": 8759,
+                "exit_code": 0
+              },
+              {
+                "pid": 8760,
+                "exit_code": 0
+              },
+              {
+                "pid": 8761,
+                "exit_code": -2
+              }
+            ],
+            "power_operation": false
+          },
+          "navigation_error": null,
+          "controlled_stop_note": {
+            "reason": "persistent missing-scan visibility hold before completing first waypoint",
+            "simulation_window_s": [
+              13.305,
+              22.985
+            ],
+            "estimated_displacement_m": 0.018,
+            "gate_fault": null,
+            "passed": false,
+            "scope": "original V67 native seed3001; not counted as obstacle avoidance completion"
+          },
+          "goal_prior_audit": {
+            "checked": true,
+            "clearly_invalid": false,
+            "goals": [
+              {
+                "index": 0,
+                "goal": [
+                  -8.1,
+                  7.0,
+                  3.141592653589793
+                ],
+                "inside_prior": true,
+                "pixel_value": 254,
+                "free_cell": true,
+                "distance_to_nonfree_cell_m_approx": 2.5455844122715714,
+                "robot_radius_m": 0.4,
+                "clearly_invalid": false,
+                "reason": "no obvious prior-geometry invalidity; native path still required"
+              },
+              {
+                "index": 1,
+                "goal": [
+                  -8.1,
+                  22.0,
+                  1.5707963267948966
+                ],
+                "inside_prior": true,
+                "pixel_value": 254,
+                "free_cell": true,
+                "distance_to_nonfree_cell_m_approx": 1.8,
+                "robot_radius_m": 0.4,
+                "clearly_invalid": false,
+                "reason": "no obvious prior-geometry invalidity; native path still required"
+              }
+            ],
+            "scope": "Prior geometry audit only; no assertion of current full-path feasibility"
+          },
+          "comparison_eligible": true,
+          "failure_notes": [],
+          "goals": [
+            [
+              -8.1,
+              7.0,
+              3.141592653589793
+            ],
+            [
+              -8.1,
+              22.0,
+              1.5707963267948966
+            ]
+          ],
+          "layout_hash": "d22ca642cdce08c59b44513a6aff956399709de50e23308c3eca3bf9c68ba16e",
+          "planning_map_sha256_recorded": "d42be37e98acac1017e473188ad1f69bd8f202818d985ed9976450a9e8aed4d0",
+          "planning_map_sha256_actual": "d42be37e98acac1017e473188ad1f69bd8f202818d985ed9976450a9e8aed4d0",
+          "seed_paint_prior": false,
+          "asset_parts": [
+            {
+              "path": "/World/RandomObjects/blockage_0001",
+              "min": [
+                -14.899999992176891,
+                18.125000005587935,
+                0.0
+              ],
+              "max": [
+                -14.20000000782311,
+                18.624999994412065,
+                0.4999999888241291
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/blockage_0002",
+              "min": [
+                -14.19999999217689,
+                18.125000005587935,
+                0.0
+              ],
+              "max": [
+                -13.50000000782311,
+                18.624999994412065,
+                0.4999999888241291
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/blockage_0003",
+              "min": [
+                -13.49999999217689,
+                18.125000005587935,
+                0.0
+              ],
+              "max": [
+                -12.80000000782311,
+                18.624999994412065,
+                0.4999999888241291
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/blockage_0004",
+              "min": [
+                -12.79999999217689,
+                18.125000005587935,
+                0.0
+              ],
+              "max": [
+                -12.100000007823109,
+                18.624999994412065,
+                0.4999999888241291
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/blockage_0005",
+              "min": [
+                -12.099999994412064,
+                18.125000005587935,
+                0.0
+              ],
+              "max": [
+                -11.600000005587935,
+                18.624999994412065,
+                0.4999999888241291
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/blockage_0006",
+              "min": [
+                -11.599999994412064,
+                18.125000005587935,
+                0.0
+              ],
+              "max": [
+                -11.100000005587935,
+                18.624999994412065,
+                0.4999999888241291
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/pallet_0002",
+              "min": [
+                -22.580076509302636,
+                12.125000011175871,
+                0.0
+              ],
+              "max": [
+                -21.366841558698383,
+                13.127873142446433,
+                0.21111953263462624
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/pallet_0003",
+              "min": [
+                -17.980076509302634,
+                16.67500001117587,
+                0.0
+              ],
+              "max": [
+                -16.76684155869838,
+                17.677873142446433,
+                0.21111953263462624
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/box_0001",
+              "min": [
+                -9.07499999217689,
+                8.775000005587936,
+                0.0
+              ],
+              "max": [
+                -8.37500000782311,
+                9.274999994412065,
+                0.4999999888241291
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/box_0002",
+              "min": [
+                0.585000004246831,
+                8.80000004094094,
+                0.0
+              ],
+              "max": [
+                0.9649999957531691,
+                9.050000035353005,
+                0.1487499966751784
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/box_0003",
+              "min": [
+                -0.5749999944120645,
+                7.475000005587935,
+                0.0
+              ],
+              "max": [
+                -0.07500000558793546,
+                7.974999994412064,
+                0.24999999441206455
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/box_0004",
+              "min": [
+                -0.17499999217689038,
+                26.775000005587934,
+                0.0
+              ],
+              "max": [
+                0.5249999921768904,
+                27.274999994412063,
+                0.4999999888241291
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/barrier_0001",
+              "min": [
+                -1.9428485260639667,
+                17.75802786246625,
+                0.0
+              ],
+              "max": [
+                -1.607151473936033,
+                18.09197223290118,
+                0.46281219210895624
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/cart_0001",
+              "min": [
+                -22.30710756861923,
+                -17.34719142286052,
+                2.6495951596278063e-18
+              ],
+              "max": [
+                -21.442605014929065,
+                -16.104772692238406,
+                0.49450042054399945
+              ]
+            }
+          ],
+          "generated_object_count": 14,
+          "generated_counts_by_class": {
+            "box": 4,
+            "pallet": 2,
+            "barrier": 1,
+            "cart": 1,
+            "blockage": 6
+          },
+          "warnings": [],
+          "input_evidence": {
+            "CASE.json": {
+              "bytes": 5613,
+              "sha256": "e3ae3d0d1e3853c5efc3cce73f286102bf823ce72acdac3ba10dacd7a8d5a05f"
+            },
+            "SEEDED_SCENE_PROVENANCE.json": {
+              "bytes": 4623,
+              "sha256": "e8e0cd29b6f52fd2871aa94d5ca3dab55bb8c5607a5a77b6e626b1654abb1f1f"
+            },
+            "SEEDED_LAYOUT.json": {
+              "bytes": 7469,
+              "sha256": "8d953e5f3deae7cc21b53f5d161fc2f6dc859234fbd20ea727560394f8af2ad0"
+            },
+            "NAVIGATION_RESULT.json": {
+              "bytes": 702,
+              "sha256": "cd2556ce58d2a185ed522f1cfb433ec4e2dd6979ff0c1404ad2e302a50f550a8"
+            },
+            "GATE_RESULT.json": {
+              "bytes": 164,
+              "sha256": "22af8e8277a55d0de72da0e86d14564d76ac28418e4cbf33a06d0e3813752d76"
+            },
+            "RUNNER_RESULT.json": {
+              "bytes": 1025,
+              "sha256": "01a7f8439b3b4a5780433d3d777689fabda2a31f785a2be63ad65413a512f64b"
+            },
+            "navigation_feedback.jsonl": {
+              "bytes": 1260478,
+              "sha256": "84f5b3210e968244c818f2b9a980347a6214d3e8f889f3359afca02190f5657f"
+            },
+            "navigation_paths.jsonl": {
+              "bytes": 6788728,
+              "sha256": "a0961f722fddc25fe057bc2a5d39b7903e9d01a3ba22ec37163a99e38345c8d0"
+            },
+            "gate_states.jsonl": {
+              "bytes": 1055352,
+              "sha256": "6865eb75968086bfeef41eb1d1c6cf4fefa0c7d34e4561c83874fb532a5b6e9f"
+            },
+            "PPO_NATIVE_CANDIDATE_STATUS.json": {
+              "bytes": 442,
+              "sha256": "4d34586ec037b79e77a8185b9c1598875ad3d29479d33591b738072f28737556"
+            },
+            "MUX_TIMING.jsonl": {
+              "bytes": 621505,
+              "sha256": "5f7abfcb550cab4ccf0dabe0a24b78163bbf73da17a9683d71e0aa35f0fdf5a5"
+            },
+            "STOPLOSS_NOTE.json": {
+              "bytes": 312,
+              "sha256": "acd61c9f8e53caa88f76decb3199c38ab3d90ef9b048e42bc81ae8f5dddf8f2a"
+            }
+          }
+        },
+        {
+          "case": "ppo_native_Seed3001DWB_20261222_01",
+          "case_directory": "/home/liswnux/isaac-go2-ros2/data/cloud_warehouse/demo_showcase_20261222/seed/artifacts/ppo_native_Seed3001DWB_20261222_01",
+          "seed": 3001,
+          "variant": "DWB",
+          "control_source": "nav2",
+          "outcome": "passed",
+          "navigation_succeeded": true,
+          "native_status": 4,
+          "reported_passed": true,
+          "estimated_goal_error_m": 0.03774688883330092,
+          "estimated_trace_length_m_including_localization_jitter": 25.797576976766486,
+          "enable_sim_stamp": 3.849999914,
+          "terminal_sim_stamp": 58.409998694,
+          "terminal_stamp_source": "native navigation result gate snapshot",
+          "enable_to_terminal_sim_s_including_endpoint_convergence": 54.55999878,
+          "gate_fault_names": [],
+          "gate_output_linear_peak_m_s": 0.7999999999999999,
+          "gate_output_zero_fraction_by_sample": 0.3058651562214508,
+          "enabled_gate_samples": 5473,
+          "active_gate_samples": 5473,
+          "estimated_trace_samples": 21818,
+          "gate_reason_samples": {
+            "DISARMED": 1,
+            "ENABLED": 5472
+          },
+          "mux_fault_samples": {},
+          "ppo_final_status": null,
+          "gate_final_result": {
+            "fault": null,
+            "last_reason": "DISARMED",
+            "runtime_error": null,
+            "shutdown_zero_published": true,
+            "automatic_rearm": false,
+            "simulation_only": true
+          },
+          "runner_final_result": {
+            "exit_code": 0,
+            "error": null,
+            "elapsed_wall_s": 299.905865703,
+            "children": [
+              {
+                "pid": 12196,
+                "exit_code": 0
+              },
+              {
+                "pid": 12768,
+                "exit_code": 0
+              },
+              {
+                "pid": 12769,
+                "exit_code": 0
+              },
+              {
+                "pid": 12770,
+                "exit_code": 0
+              },
+              {
+                "pid": 12936,
+                "exit_code": 0
+              },
+              {
+                "pid": 12937,
+                "exit_code": 0
+              },
+              {
+                "pid": 12938,
+                "exit_code": 0
+              },
+              {
+                "pid": 12939,
+                "exit_code": 0
+              },
+              {
+                "pid": 12942,
+                "exit_code": 0
+              },
+              {
+                "pid": 12944,
+                "exit_code": 0
+              },
+              {
+                "pid": 12947,
+                "exit_code": 0
+              },
+              {
+                "pid": 12949,
+                "exit_code": 0
+              },
+              {
+                "pid": 12951,
+                "exit_code": 0
+              },
+              {
+                "pid": 12953,
+                "exit_code": 0
+              },
+              {
+                "pid": 12955,
+                "exit_code": 0
+              },
+              {
+                "pid": 12960,
+                "exit_code": 0
+              }
+            ],
+            "power_operation": false
+          },
+          "navigation_error": null,
+          "controlled_stop_note": null,
+          "goal_prior_audit": {
+            "checked": true,
+            "clearly_invalid": false,
+            "goals": [
+              {
+                "index": 0,
+                "goal": [
+                  -8.1,
+                  7.0,
+                  3.141592653589793
+                ],
+                "inside_prior": true,
+                "pixel_value": 254,
+                "free_cell": true,
+                "distance_to_nonfree_cell_m_approx": 2.5455844122715714,
+                "robot_radius_m": 0.4,
+                "clearly_invalid": false,
+                "reason": "no obvious prior-geometry invalidity; native path still required"
+              },
+              {
+                "index": 1,
+                "goal": [
+                  -8.1,
+                  22.0,
+                  1.5707963267948966
+                ],
+                "inside_prior": true,
+                "pixel_value": 254,
+                "free_cell": true,
+                "distance_to_nonfree_cell_m_approx": 1.8,
+                "robot_radius_m": 0.4,
+                "clearly_invalid": false,
+                "reason": "no obvious prior-geometry invalidity; native path still required"
+              }
+            ],
+            "scope": "Prior geometry audit only; no assertion of current full-path feasibility"
+          },
+          "comparison_eligible": true,
+          "failure_notes": [],
+          "goals": [
+            [
+              -8.1,
+              7.0,
+              3.141592653589793
+            ],
+            [
+              -8.1,
+              22.0,
+              1.5707963267948966
+            ]
+          ],
+          "layout_hash": "d22ca642cdce08c59b44513a6aff956399709de50e23308c3eca3bf9c68ba16e",
+          "planning_map_sha256_recorded": "d42be37e98acac1017e473188ad1f69bd8f202818d985ed9976450a9e8aed4d0",
+          "planning_map_sha256_actual": "d42be37e98acac1017e473188ad1f69bd8f202818d985ed9976450a9e8aed4d0",
+          "seed_paint_prior": false,
+          "asset_parts": [
+            {
+              "path": "/World/RandomObjects/blockage_0001",
+              "min": [
+                -14.899999992176891,
+                18.125000005587935,
+                0.0
+              ],
+              "max": [
+                -14.20000000782311,
+                18.624999994412065,
+                0.4999999888241291
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/blockage_0002",
+              "min": [
+                -14.19999999217689,
+                18.125000005587935,
+                0.0
+              ],
+              "max": [
+                -13.50000000782311,
+                18.624999994412065,
+                0.4999999888241291
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/blockage_0003",
+              "min": [
+                -13.49999999217689,
+                18.125000005587935,
+                0.0
+              ],
+              "max": [
+                -12.80000000782311,
+                18.624999994412065,
+                0.4999999888241291
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/blockage_0004",
+              "min": [
+                -12.79999999217689,
+                18.125000005587935,
+                0.0
+              ],
+              "max": [
+                -12.100000007823109,
+                18.624999994412065,
+                0.4999999888241291
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/blockage_0005",
+              "min": [
+                -12.099999994412064,
+                18.125000005587935,
+                0.0
+              ],
+              "max": [
+                -11.600000005587935,
+                18.624999994412065,
+                0.4999999888241291
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/blockage_0006",
+              "min": [
+                -11.599999994412064,
+                18.125000005587935,
+                0.0
+              ],
+              "max": [
+                -11.100000005587935,
+                18.624999994412065,
+                0.4999999888241291
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/pallet_0002",
+              "min": [
+                -22.580076509302636,
+                12.125000011175871,
+                0.0
+              ],
+              "max": [
+                -21.366841558698383,
+                13.127873142446433,
+                0.21111953263462624
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/pallet_0003",
+              "min": [
+                -17.980076509302634,
+                16.67500001117587,
+                0.0
+              ],
+              "max": [
+                -16.76684155869838,
+                17.677873142446433,
+                0.21111953263462624
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/box_0001",
+              "min": [
+                -9.07499999217689,
+                8.775000005587936,
+                0.0
+              ],
+              "max": [
+                -8.37500000782311,
+                9.274999994412065,
+                0.4999999888241291
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/box_0002",
+              "min": [
+                0.585000004246831,
+                8.80000004094094,
+                0.0
+              ],
+              "max": [
+                0.9649999957531691,
+                9.050000035353005,
+                0.1487499966751784
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/box_0003",
+              "min": [
+                -0.5749999944120645,
+                7.475000005587935,
+                0.0
+              ],
+              "max": [
+                -0.07500000558793546,
+                7.974999994412064,
+                0.24999999441206455
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/box_0004",
+              "min": [
+                -0.17499999217689038,
+                26.775000005587934,
+                0.0
+              ],
+              "max": [
+                0.5249999921768904,
+                27.274999994412063,
+                0.4999999888241291
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/barrier_0001",
+              "min": [
+                -1.9428485260639667,
+                17.75802786246625,
+                0.0
+              ],
+              "max": [
+                -1.607151473936033,
+                18.09197223290118,
+                0.46281219210895624
+              ]
+            },
+            {
+              "path": "/World/RandomObjects/cart_0001",
+              "min": [
+                -22.30710756861923,
+                -17.34719142286052,
+                2.6495951596278063e-18
+              ],
+              "max": [
+                -21.442605014929065,
+                -16.104772692238406,
+                0.49450042054399945
+              ]
+            }
+          ],
+          "generated_object_count": 14,
+          "generated_counts_by_class": {
+            "box": 4,
+            "pallet": 2,
+            "barrier": 1,
+            "cart": 1,
+            "blockage": 6
+          },
+          "warnings": [],
+          "input_evidence": {
+            "CASE.json": {
+              "bytes": 5292,
+              "sha256": "7db2406e968153f09a9eeca57911e1bf8abc6720dc0304cf3505d310ec96fa6e"
+            },
+            "SEEDED_SCENE_PROVENANCE.json": {
+              "bytes": 4623,
+              "sha256": "e8e0cd29b6f52fd2871aa94d5ca3dab55bb8c5607a5a77b6e626b1654abb1f1f"
+            },
+            "SEEDED_LAYOUT.json": {
+              "bytes": 7469,
+              "sha256": "8d953e5f3deae7cc21b53f5d161fc2f6dc859234fbd20ea727560394f8af2ad0"
+            },
+            "NAVIGATION_RESULT.json": {
+              "bytes": 1516,
+              "sha256": "c0dafcd7849a1f2b89c80ca083444eb7a9362703f470e81670d35c7c2a8b7fed"
+            },
+            "GATE_RESULT.json": {
+              "bytes": 164,
+              "sha256": "22af8e8277a55d0de72da0e86d14564d76ac28418e4cbf33a06d0e3813752d76"
+            },
+            "RUNNER_RESULT.json": {
+              "bytes": 985,
+              "sha256": "c7a881a3005cde4091a9d33748b705ff2d80d7cba8e47ea7923f0c0700de7144"
+            },
+            "navigation_feedback.jsonl": {
+              "bytes": 3058876,
+              "sha256": "1df141e25134dde129bceff3b2f36cfc979d8315c59ff2ef3bbf5a011170bd5a"
+            },
+            "navigation_paths.jsonl": {
+              "bytes": 11148824,
+              "sha256": "1b87dc11885d31b4a580076ec311c05a4691ac1cecdffb169b13d4ad1d1f7479"
+            },
+            "gate_states.jsonl": {
+              "bytes": 2577899,
+              "sha256": "1d0f2eb0e36dc4b54edbd3930fd743cf15aa759c4f53e63062c108e04f7ace12"
+            },
+            "MUX_TIMING.jsonl": {
+              "bytes": 1508625,
+              "sha256": "683407dca72ff8cc347c6a72700e48807cdec3af4b645491dff39390dd65d8dd"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

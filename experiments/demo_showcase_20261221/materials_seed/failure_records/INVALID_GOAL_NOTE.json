@@ -1,0 +1,16 @@
+{
+  "seed1001_goal": [
+    4.5,
+    12,
+    1.5707963267948966
+  ],
+  "prior_cell": 0,
+  "seed3001_original_goal": [
+    0,
+    12,
+    1.5707963267948966
+  ],
+  "original_clearance_m": 0.05,
+  "reason": "generator base-map validity does not certify composite actual navigation prior",
+  "controller_failure": false
+}

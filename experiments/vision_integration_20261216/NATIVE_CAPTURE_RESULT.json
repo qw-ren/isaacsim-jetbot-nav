@@ -1,0 +1,188 @@
+{
+  "native": {
+    "error": null,
+    "case": "/home/admin/jetbot-warehouse/artifacts/vision_return_20261216_03",
+    "navigation": {
+      "passed": true,
+      "goal": [
+        0.5,
+        6.0,
+        0.0
+      ],
+      "goals": [
+        [
+          2.5,
+          6.0,
+          3.141592653589793
+        ],
+        [
+          0.5,
+          6.0,
+          0.0
+        ]
+      ],
+      "action": "NavigateToPose",
+      "route_mode": "sequential",
+      "truth_input": false,
+      "velocity_publisher": false,
+      "initial_pose_source": "declared CAD scene spawn, one initialization only",
+      "scope": "JetBot FAST-LIVO + AMCL + native Nav2 configured route",
+      "start_map_pose": [
+        -0.0008899308757948021,
+        6.000193791496557
+      ],
+      "legs": [
+        {
+          "index": 0,
+          "native_status": 4,
+          "final_map_pose": [
+            2.4722297500203294,
+            5.977015351642223
+          ]
+        },
+        {
+          "index": 1,
+          "native_status": 4,
+          "final_map_pose": [
+            0.5426644427696635,
+            5.9905541515845755
+          ]
+        }
+      ],
+      "native_status": 4,
+      "final_map_pose": [
+        0.5426644427696635,
+        5.9905541515845755
+      ],
+      "estimated_goal_error_m": 0.043697582646332646,
+      "gate": {
+        "wall": 1329.668108086,
+        "sim": 41.669999069,
+        "armed": true,
+        "reason": "ENABLED",
+        "fault": null,
+        "output": [
+          0.0,
+          0.031578947368420957
+        ],
+        "predicted_clearance_m": 2.865447521209717,
+        "scan_stamp": 41.529997873,
+        "stream_wall_ages": {
+          "odom": 0.02160377400014113,
+          "clock": 0.0017659339998772339,
+          "scan": 0.1622761440000886,
+          "input": 0.03693797400001131
+        },
+        "raw_candidate": [
+          0.0,
+          0.031578947368420957
+        ],
+        "clipped_candidate": [
+          0.0,
+          0.031578947368420957
+        ]
+      },
+      "expected_native_status": 4,
+      "navigation_succeeded": true
+    },
+    "runner": {
+      "exit_code": 0,
+      "error": null,
+      "elapsed_wall_s": 272.93013748399994,
+      "children": [
+        {
+          "pid": 8379,
+          "exit_code": 0
+        },
+        {
+          "pid": 8918,
+          "exit_code": 0
+        },
+        {
+          "pid": 8919,
+          "exit_code": 0
+        },
+        {
+          "pid": 8920,
+          "exit_code": 0
+        },
+        {
+          "pid": 9076,
+          "exit_code": 0
+        },
+        {
+          "pid": 9077,
+          "exit_code": 0
+        },
+        {
+          "pid": 9078,
+          "exit_code": 0
+        },
+        {
+          "pid": 9079,
+          "exit_code": 0
+        },
+        {
+          "pid": 9080,
+          "exit_code": 0
+        },
+        {
+          "pid": 9085,
+          "exit_code": 0
+        },
+        {
+          "pid": 9088,
+          "exit_code": 0
+        },
+        {
+          "pid": 9089,
+          "exit_code": 0
+        },
+        {
+          "pid": 9090,
+          "exit_code": 0
+        },
+        {
+          "pid": 9092,
+          "exit_code": 0
+        },
+        {
+          "pid": 9095,
+          "exit_code": 0
+        }
+      ],
+      "power_operation": false
+    },
+    "capture": {
+      "frames": 68,
+      "unmatched": 0,
+      "read_only": true
+    },
+    "candidate_sha256": "e076a11e921f7b9a5286a29718019c4858dcaa44c5fe1de36f5dcd7c84d7bce1",
+    "power_operation": false
+  },
+  "export_frames": 68,
+  "rejected_frames": [],
+  "exact_acquisition_tf_frames": 68,
+  "map": {
+    "frames": 68,
+    "objects": 14,
+    "objects_with_three_views": 7,
+    "rejected_components": 0,
+    "navigation_input": false,
+    "validated_physical_identity": false,
+    "instance_granularity": "detected depth-supported region; may contain a stack or multiple cartons",
+    "ros_imported": false,
+    "published_topics": [],
+    "missing": [
+      "independent physical-instance labels",
+      "navigation consumer qualification"
+    ],
+    "note": "Measured depth components + HSV + 3D surface overlap; not ConceptGraphs or an instance segmentation model"
+  },
+  "robot_truth_input": false,
+  "physical_instance_identity_qualified": false,
+  "navigation_consumer_connected": false,
+  "native_acquisition_only": true,
+  "safety_gate_or_watchdog_modified": false
+}

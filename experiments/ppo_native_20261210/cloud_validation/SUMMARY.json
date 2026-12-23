@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-10",
+  "verdict": "integration_candidate_only_navigation_not_accepted",
+  "checkpoint_sha256": "1951372b935e8932083704b964c2d3daedb6b02cef202aacd77a31a8677a13a1",
+  "transport": {
+    "passed": true,
+    "cases": {
+      "disconnect": true,
+      "pause_clock": true,
+      "scan_cutoff": true,
+      "unknown_scan": true,
+      "reverse_clock": true,
+      "partial_scan": true,
+      "close_return": true
+    },
+    "synthetic_inputs": true,
+    "actual_actuator": false
+  },
+  "native_runs": [
+    {
+      "case": "ppo_native_short_20261210_01",
+      "navigation_passed": false,
+      "native_status": 6,
+      "estimated_goal_error_m": 0.03404973812857509,
+      "policy_inferences": 81,
+      "gate_fault": null,
+      "capture_samples": 149,
+      "capture_missing_tf": 1
+    },
+    {
+      "case": "ppo_native_A_20261210_01",
+      "navigation_passed": false,
+      "native_status": 6,
+      "estimated_goal_error_m": 2.93686765714306,
+      "policy_inferences": 83,
+      "gate_fault": "PREDICTED_SCAN_CLEARANCE",
+      "capture_samples": 151,
+      "capture_missing_tf": 0
+    }
+  ],
+  "rejection_recheck": {
+    "sim": 12.009999732,
+    "scan_stamp": 11.889998536,
+    "raw_candidate": [
+      0.1985236406326294,
+      0.33520166873931884
+    ],
+    "clipped_candidate": [
+      0.1985236406326294,
+      0.33520166873931884
+    ],
+    "threshold": 0.4,
+    "current_min_distance": 0.5557787418365479,
+    "predicted_min_distance": 0.2664876816294969,
+    "point": [
+      0.5296768026569838,
+      0.17980097896850103
+    ],
+    "future_center": [
+      0.2853959047004138,
+      0.07329967684596402
+    ],
+    "prediction_time_s": 1.5
+  },
+  "not_tested": [
+    "B",
+    "C",
+    "long_route",
+    "multiple_seeds"
+  ],
+  "archive": {
+    "path": "PPO_VALIDATION_EVIDENCE_20261210.tgz",
+    "bytes": 17504482,
+    "sha256": "bb42c4efc0860f44b03cd50d89b5a25106b9dceaf21382237b1508faa69f7740",
+    "local_verified": true
+  },
+  "provenance_correction": "evidence/validation/CAPTURE_PROVENANCE_NOTE.json",
+  "all_experiments_stopped": true,
+  "power_operation": false,
+  "training": false,
+  "safety_gate_changed": false,
+  "github_pushed": false
+}

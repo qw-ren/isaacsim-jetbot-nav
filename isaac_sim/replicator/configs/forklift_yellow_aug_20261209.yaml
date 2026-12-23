@@ -1,0 +1,26 @@
+seed: 20261210
+num_frames: 120
+resolution: [320, 240]
+output_dir: /home/admin/datasets/forklift_yellow_aug_20261209
+train_val_split: 0.99
+image_format: png
+max_occlusion: 0.95
+scene:
+  ground_size: 30.0
+  area: [[-0.3, -0.3], [0.3, 0.3]]
+  min_gap: 1.0
+  camera:
+    distance: [1.2, 4.0]
+    height: [0.18, 0.45]
+    look_at_height: [0.3, 1.0]
+    focal_length: 6.687
+    horizontal_aperture: 20.955
+  light:
+    dome_intensity: 900.0
+    distant_intensity: 1200.0
+obstacles:
+  - class_name: forklift
+    usd: /home/admin/isaacsim_assets/Assets/Isaac/4.5/Isaac/Props/Forklift/forklift.usd
+    count: 1
+    scale: [[1.0, 1.0, 1.0], [1.0, 1.0, 1.0]]
+    z_offset: 0.0

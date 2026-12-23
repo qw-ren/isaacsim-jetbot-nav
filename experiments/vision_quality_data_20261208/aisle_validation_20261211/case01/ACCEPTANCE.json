@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "checks": {
+    "navigation": true,
+    "capture": true,
+    "frame_count": true,
+    "model": true,
+    "timestamp_order": true,
+    "synchronized": true,
+    "files": true,
+    "waypoint_coverage": true,
+    "final_image_coverage": true,
+    "final_position": true
+  },
+  "images": 108,
+  "missions": 7,
+  "estimated_path_length_m": 55.22749129787163,
+  "waypoint_min_distance_m": [
+    0.026955408291463586,
+    0.012293900772711298,
+    0.011800233843962145,
+    0.011800233843962145,
+    0.012293900772711298,
+    0.026955408291463586,
+    0.018554449726524924
+  ],
+  "model_sha256": "e076a11e921f7b9a5286a29718019c4858dcaa44c5fe1de36f5dcd7c84d7bce1",
+  "scope": "Navigation and evidence completeness only; no detector accuracy or permanent object identity claim"
+}

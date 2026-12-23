@@ -1,0 +1,14 @@
+{
+  "processed": 0,
+  "errors": [],
+  "published_topics": [
+    "/semantic/objects/visual_map"
+  ],
+  "actuator_topics": [],
+  "tf_publisher": false,
+  "navigation_input": true,
+  "persistent_regions": true,
+  "loaded_from": "/home/admin/jetbot-warehouse/vision_map_20261216_01/persistent02/survey_map",
+  "max_observation_hz": 2.0,
+  "throttled_frames": 0
+}

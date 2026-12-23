@@ -1,0 +1,44 @@
+{
+  "files": [
+    {
+      "path": "OBSERVER_NATIVE_4X.mp4",
+      "bytes": 955963,
+      "sha256": "caf03e319fe0c5c23868c3ca9e01d1abfc9028dc460cf7438aed938e2d019d8f"
+    },
+    {
+      "path": "SOURCE_MANIFEST.json",
+      "bytes": 7349,
+      "sha256": "a3ff68566629440c42f619ce740f7e5f1858a678bc14370cafb0fc6b0089626f"
+    },
+    {
+      "path": "STAGE_01.png",
+      "bytes": 628163,
+      "sha256": "fbd4cb52b96678a796cb39164ffe4873ffa65b6fe4574f3bda719a914541c429"
+    },
+    {
+      "path": "STAGE_02.png",
+      "bytes": 792114,
+      "sha256": "63f857bf60c0b0f5bd9a6e33a3248f2c3ca6d338339d62c5e075533d6cb4799d"
+    },
+    {
+      "path": "STAGE_03.png",
+      "bytes": 821623,
+      "sha256": "57d44af08a23e4e6fa54e042153650922721020e3ee080526c8a2523567a949d"
+    },
+    {
+      "path": "STAGE_04.png",
+      "bytes": 722040,
+      "sha256": "2f802c04417e1281f3f3b08508737acb29e05a71bcda2cb9b5eff73fde62df04"
+    },
+    {
+      "path": "TIMELINE_AUDIT.jsonl",
+      "bytes": 15149,
+      "sha256": "dcc2dac6bcb77f4048840445e338a095f601ddc5645e13dc100c56ca7c767dbf"
+    },
+    {
+      "path": "VERIFICATION.json",
+      "bytes": 645,
+      "sha256": "9c7338daa1d3a9c87a8ce19d1d7fccbaebbbad3e582b82d027adc2120701c902"
+    }
+  ]
+}

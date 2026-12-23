@@ -1,0 +1,56 @@
+{
+  "repository": "qw-ren/isaacsim-jetbot-nav",
+  "tag": "jetbot-demo-20261223",
+  "release_url": "https://github.com/qw-ren/isaacsim-jetbot-nav/releases/tag/jetbot-demo-20261223",
+  "assets": [
+    {
+      "name": "DEMO_MATERIALS_20261223_v3_COMPLETE.zip",
+      "bytes": 50966585,
+      "sha256": "2f79447a67c406782bb6e692d4f9ef266cb6f1b2fc5e926ad654b4c350c78fe8",
+      "url": "https://github.com/qw-ren/isaacsim-jetbot-nav/releases/download/jetbot-demo-20261223/DEMO_MATERIALS_20261223_v3_COMPLETE.zip"
+    },
+    {
+      "name": "PPO_HANDOFF_20261221.zip",
+      "bytes": 1280923,
+      "sha256": "0a544792d192dbf39bdeb5cfa4d57015b3087e98d754a9a18b6d25d3c291633e",
+      "url": "https://github.com/qw-ren/isaacsim-jetbot-nav/releases/download/jetbot-demo-20261223/PPO_HANDOFF_20261221.zip"
+    },
+    {
+      "name": "ARCHIVE_SEMANTIC_RETRY.tgz",
+      "bytes": 37459426,
+      "sha256": "b9fc6e3aa26c515b5a6912666d1989973dc7bf78221c9685ff9cc76c4d574cdd",
+      "url": "https://github.com/qw-ren/isaacsim-jetbot-nav/releases/download/jetbot-demo-20261223/ARCHIVE_SEMANTIC_RETRY.tgz"
+    },
+    {
+      "name": "ARCHIVE_NATIVE_B.tgz",
+      "bytes": 67539085,
+      "sha256": "8aa800751260a535a23d11c8e8190dd98956ef4e275b63948eabc256ac80a194",
+      "url": "https://github.com/qw-ren/isaacsim-jetbot-nav/releases/download/jetbot-demo-20261223/ARCHIVE_NATIVE_B.tgz"
+    },
+    {
+      "name": "ARCHIVE_VIDEO_TODAY.tgz",
+      "bytes": 32744478,
+      "sha256": "bcc2941a17b6a27a42c7be496c402b72a284b613a8cc8fbe6151a4d7d27082b6",
+      "url": "https://github.com/qw-ren/isaacsim-jetbot-nav/releases/download/jetbot-demo-20261223/ARCHIVE_VIDEO_TODAY.tgz"
+    },
+    {
+      "name": "ARCHIVE_SEED.tgz",
+      "bytes": 47599047,
+      "sha256": "6187d2a8209cc51ff93bc34a26885cf7e3652378706211c5ab279fd2bf62afe8",
+      "url": "https://github.com/qw-ren/isaacsim-jetbot-nav/releases/download/jetbot-demo-20261223/ARCHIVE_SEED.tgz"
+    },
+    {
+      "name": "ARCHIVE_DWB_GRID13.tgz",
+      "bytes": 20256387,
+      "sha256": "2e94cd9a3157e53f977b7316c68403a11ff1f0e6fd6f88797a0c79516b5ea9d4",
+      "url": "https://github.com/qw-ren/isaacsim-jetbot-nav/releases/download/jetbot-demo-20261223/ARCHIVE_DWB_GRID13.tgz"
+    },
+    {
+      "name": "ARCHIVE_SEMANTIC.tgz",
+      "bytes": 33287826,
+      "sha256": "6416d8014407f7fbf631ad6c59c0c00f2d457386a89f7d0d1bdf165c8f70b725",
+      "url": "https://github.com/qw-ren/isaacsim-jetbot-nav/releases/download/jetbot-demo-20261223/ARCHIVE_SEMANTIC.tgz"
+    }
+  ],
+  "scope": "Demo media, exact V67 checkpoint delivery, and complete selected raw simulation runs. Credentials and cloud image/assets are excluded."
+}

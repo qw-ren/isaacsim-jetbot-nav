@@ -1,0 +1,49 @@
+{
+  "scope": "Recorded costmap goal screening only; not native path acceptance",
+  "candidates": [
+    {
+      "goal": [
+        -4.17235739630719,
+        7.981499921771865,
+        0.6278682570201598
+      ],
+      "distance_to_surface": 3.792817234227895,
+      "cost": 31,
+      "blocking": [],
+      "screen_passed": false
+    },
+    {
+      "goal": [
+        -5.072939882082363,
+        7.327807805321289,
+        0.6278682570201598
+      ],
+      "distance_to_surface": 4.905634468455791,
+      "cost": 0,
+      "blocking": [],
+      "screen_passed": true
+    },
+    {
+      "goal": [
+        -5.973522367857535,
+        6.674115688870712,
+        0.6278682570201598
+      ],
+      "distance_to_surface": 6.018451702683686,
+      "cost": 0,
+      "blocking": [],
+      "screen_passed": true
+    },
+    {
+      "goal": [
+        -6.874104853632707,
+        6.0204235724201345,
+        0.6278682570201598
+      ],
+      "distance_to_surface": 7.131268936911582,
+      "cost": 0,
+      "blocking": [],
+      "screen_passed": true
+    }
+  ]
+}

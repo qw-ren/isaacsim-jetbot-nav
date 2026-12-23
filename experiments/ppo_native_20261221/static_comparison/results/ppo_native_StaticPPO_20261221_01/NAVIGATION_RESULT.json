@@ -1,0 +1,70 @@
+{
+  "passed": true,
+  "goal": [
+    4.5,
+    6.0,
+    0.0
+  ],
+  "goals": [
+    [
+      4.5,
+      6.0,
+      0.0
+    ]
+  ],
+  "action": "NavigateToPose",
+  "route_mode": "through",
+  "truth_input": false,
+  "velocity_publisher": false,
+  "initial_pose_source": "declared CAD scene spawn, one initialization only",
+  "scope": "JetBot FAST-LIVO + AMCL + native Nav2 configured route",
+  "start_map_pose": [
+    -0.0004408353124705645,
+    6.000561511429822
+  ],
+  "legs": [
+    {
+      "index": 0,
+      "native_status": 4,
+      "final_map_pose": [
+        4.475411494838268,
+        6.032569348266861
+      ]
+    }
+  ],
+  "native_status": 4,
+  "final_map_pose": [
+    4.475411494838268,
+    6.032569348266861
+  ],
+  "estimated_goal_error_m": 0.04080878621836965,
+  "gate": {
+    "wall": 6105.470506234,
+    "sim": 20.529999541,
+    "armed": true,
+    "reason": "ENABLED",
+    "fault": null,
+    "output": [
+      0.0,
+      0.10530077135988032
+    ],
+    "predicted_clearance_m": 0.9564211368560792,
+    "scan_stamp": 20.429998345,
+    "stream_wall_ages": {
+      "clock": 0.004959199999575503,
+      "odom": 0.03874049099977128,
+      "scan": 0.09734708499945555,
+      "input": 0.008620251000138524
+    },
+    "raw_candidate": [
+      0.0,
+      0.10530077135988032
+    ],
+    "clipped_candidate": [
+      0.0,
+      0.10530077135988032
+    ]
+  },
+  "expected_native_status": 4,
+  "navigation_succeeded": true
+}

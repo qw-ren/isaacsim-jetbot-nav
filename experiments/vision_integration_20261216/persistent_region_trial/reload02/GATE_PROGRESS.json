@@ -1,0 +1,1 @@
+{"wall": 5346.45248943, "sim": 11.62999974, "armed": false, "reason": "DISARMED", "fault": null, "output": [0.0, 0.0], "predicted_clearance_m": null, "scan_stamp": 11.489998545, "stream_wall_ages": {"odom": 0.047162425000351504, "clock": 0.03296710899940081, "scan": 0.2048663720006516}, "raw_candidate": [0.0, 0.0], "clipped_candidate": null}

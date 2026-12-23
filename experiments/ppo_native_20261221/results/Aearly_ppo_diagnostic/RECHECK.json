@@ -1,0 +1,15 @@
+{
+  "raw_candidate": [
+    0.7100986028972425,
+    -0.09156473278999329
+  ],
+  "clipped_candidate": [
+    0.7100986028972425,
+    -0.09156473278999329
+  ],
+  "sim": 4.90999989,
+  "scan_stamp": 4.819998696,
+  "threshold": 0.4,
+  "min_predicted_center_clearance_m": 0.38600106899211695,
+  "nearest_current_return_m": 1.4414464235305786
+}

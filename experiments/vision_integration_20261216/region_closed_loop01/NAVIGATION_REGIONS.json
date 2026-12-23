@@ -1,0 +1,126 @@
+{
+  "schema": "jetbot.visual_object_map",
+  "version": 1,
+  "source": "vision",
+  "frame_id": "map",
+  "stamp": 28.389999365,
+  "identity_scope": "semantic_region",
+  "world_to_map": {
+    "method": "same_usd_world_as_map_raster",
+    "translation": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation_xyzw": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "source_scene_sha256": "3d2fbe4238e2652572c5a5ee68749caf165adf47648c2b140b65cc9dfd20eec0",
+    "planning_map_sha256": "d42be37e98acac1017e473188ad1f69bd8f202818d985ed9976450a9e8aed4d0"
+  },
+  "objects": [
+    {
+      "object_id": "vision-map:region:surface-map:0001",
+      "class_name": "box",
+      "source": "vision",
+      "geometry": "measured_point",
+      "position_reference": "visible_surface",
+      "identity_scope": "semantic_region",
+      "position_xy": [
+        3.8608235290704336,
+        9.611120705410436
+      ],
+      "observed_from_xy": [
+        0.1384527934056324,
+        5.997348715818633
+      ],
+      "confidence": 0.6513,
+      "position_uncertainty_m": 0.25,
+      "last_seen": 28.389999365,
+      "observation_count": 137
+    },
+    {
+      "object_id": "vision-map:region:surface-map:0002",
+      "class_name": "box",
+      "source": "vision",
+      "geometry": "measured_point",
+      "position_reference": "visible_surface",
+      "identity_scope": "semantic_region",
+      "position_xy": [
+        3.9235837347173717,
+        9.827803791894425
+      ],
+      "observed_from_xy": [
+        0.1384527934056324,
+        5.997348715818633
+      ],
+      "confidence": 0.7437,
+      "position_uncertainty_m": 0.25,
+      "last_seen": 28.389999365,
+      "observation_count": 188
+    },
+    {
+      "object_id": "vision-map:region:surface-map:0003",
+      "class_name": "box",
+      "source": "vision",
+      "geometry": "measured_point",
+      "position_reference": "visible_surface",
+      "identity_scope": "semantic_region",
+      "position_xy": [
+        -0.10535072097714382,
+        11.797194165168268
+      ],
+      "observed_from_xy": [
+        1.8547979815265054,
+        7.413243167026459
+      ],
+      "confidence": 0.6805,
+      "position_uncertainty_m": 0.25,
+      "last_seen": 24.109999461,
+      "observation_count": 44
+    },
+    {
+      "object_id": "vision-map:region:surface-map:0004",
+      "class_name": "box",
+      "source": "vision",
+      "geometry": "measured_point",
+      "position_reference": "visible_surface",
+      "identity_scope": "semantic_region",
+      "position_xy": [
+        -0.08507788430232788,
+        11.417100098382013
+      ],
+      "observed_from_xy": [
+        1.9817405870280895,
+        7.859018889244144
+      ],
+      "confidence": 0.7695,
+      "position_uncertainty_m": 0.25,
+      "last_seen": 23.70999947,
+      "observation_count": 6
+    },
+    {
+      "object_id": "vision-map:region:surface-map:0007",
+      "class_name": "box",
+      "source": "vision",
+      "geometry": "measured_point",
+      "position_reference": "visible_surface",
+      "identity_scope": "semantic_region",
+      "position_xy": [
+        -0.036865058657635785,
+        13.211610922728601
+      ],
+      "observed_from_xy": [
+        2.032802772602534,
+        7.8546746576781254
+      ],
+      "confidence": 0.652,
+      "position_uncertainty_m": 0.25,
+      "last_seen": 24.669999449,
+      "observation_count": 3
+    }
+  ]
+}

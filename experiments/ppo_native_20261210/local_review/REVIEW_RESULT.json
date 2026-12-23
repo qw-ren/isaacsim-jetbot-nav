@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-10",
+  "archive_sha256": "251fdf3f34c44c134f267364e8b17da1e44bb2eb97dc8a3f387a8db1639c993b",
+  "outer_manifest_files_verified": 132,
+  "source_manifest_files_verified": 115,
+  "local_tests_passed": 28,
+  "candidate_sha256": "1951372b935e8932083704b964c2d3daedb6b02cef202aacd77a31a8677a13a1",
+  "replay": {
+    "contract_id": "jetbot.ppo.native_scan_fraction_v2",
+    "candidate_sha256": "1951372b935e8932083704b964c2d3daedb6b02cef202aacd77a31a8677a13a1",
+    "old_actor_run_on_v2": false,
+    "published_topics": [],
+    "ros_imported": false,
+    "runs": [
+      {
+        "split": "train_candidate",
+        "frames": 274,
+        "frozen_zero_frames": 274,
+        "frozen_faults": {
+          "scan has unknown sectors; checkpoint was trained on complete scans": 274
+        },
+        "v2_input_status": {
+          "encodable_no_radial_fault": 274
+        },
+        "nearest_return_preserved_frames": 274,
+        "candidate_nonzero_frames": 273
+      },
+      {
+        "split": "holdout",
+        "frames": 298,
+        "frozen_zero_frames": 298,
+        "frozen_faults": {
+          "scan has unknown sectors; checkpoint was trained on complete scans": 298
+        },
+        "v2_input_status": {
+          "encodable_no_radial_fault": 298
+        },
+        "nearest_return_preserved_frames": 298,
+        "candidate_nonzero_frames": 298
+      }
+    ],
+    "scope": "Encoding/replay validation only; nonzero candidate proposals would not prove navigation or safe traversal of unknown space."
+  },
+  "training_evidence": "delivered logs/history/smoke inspected; not independently retrained",
+  "decision": "accept pinned experimental candidate for isolated ROS integration; native navigation not yet accepted",
+  "cloud_executed": false,
+  "deployment_changed": false
+}
