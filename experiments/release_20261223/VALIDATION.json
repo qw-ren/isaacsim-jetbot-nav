@@ -26,5 +26,14 @@
   "notes": [
     "Initial pytest collection lacked perception PYTHONPATH; existing component runner then passed.",
     "Local Python environments lack Torch; candidate validated in existing cloud Isaac Python without installing software."
-  ]
+  ],
+  "clean_checkout_validation": {
+    "source_commit": "7f8d450bf4dbea8c8b39e5671810904857c95817",
+    "component_checks_reported": 236,
+    "asset_checks_skipped": 3,
+    "tools_tests_passed": 28,
+    "release_media_and_model_restore_passed": true,
+    "restored_ppo_profile_generation_passed": true,
+    "scope": "Detached clean Git worktree; no ignored assets before explicit Release restoration; no simulation launch"
+  }
 }
